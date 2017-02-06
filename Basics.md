@@ -78,6 +78,7 @@ output:
 ```
 
 ***
+Print out in one line using Puts
 ```
 first_name = "Mehdi"
 last_name = "Zebarjadan"
