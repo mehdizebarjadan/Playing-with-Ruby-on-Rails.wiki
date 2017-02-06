@@ -76,3 +76,19 @@ output:
 ```
 40
 ```
+
+***
+```
+first_name = "Mehdi"
+last_name = "Zebarjadan"
+
+puts "Your Name is "+first_name+" "+last_name
+puts "First name is #{first_name} and last name is #{last_name}"
+puts "First name is %s and last name is %s" % [first_name, last_name]
+```
+output:
+```
+Your Name is Mehdi Zebarjadan
+First name is Mehdi and last name is Zebarjadan
+First name is Mehdi and last name is Zebarjadan
+```
