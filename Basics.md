@@ -21,12 +21,18 @@ nil.class              # => NilClass
 echo out with new line
 
 **Print**: echo out without new line
-
+```
 mkdir fileName.rb
 ```
-put "hi" #=> hi
+
+```
+put "hi"
 ```
 execute ruby file:
 ```
 ruby fileName.rb
 ``` 
+output:
+```
+hi
+```
