@@ -16,14 +16,14 @@ nil.class              # => NilClass
 24 + 8                 # => 32
 ```
 
-# Puts / Print
+# Puts
 
 echo out with new line
+**Print**: echo out without new line
 
 mkdir fileName.rb
 ```
 put "hi" #=> hi
-print "echo out without new line"
 ```
 execute ruby file:
 ```
