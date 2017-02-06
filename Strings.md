@@ -80,3 +80,18 @@ Y is empty
 ```
 "string".length # => 6
 ```
+**exclamation point (!)**
+
+On some of the methods, we can append the method call with an exclamation point (!). These methods are used when we want to have the method make permanent changes to the particular instance of a String.
+```
+irb(main):008:0> name = "mehdi"
+=> "mehdi"
+irb(main):009:0> name.capitalize
+=> "Mehdi"
+irb(main):010:0> name
+=> "mehdi"
+irb(main):011:0> name.capitalize!
+=> "Mehdi"
+irb(main):012:0> name
+=> "Mehdi"
+```
