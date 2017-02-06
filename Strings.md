@@ -13,3 +13,4 @@ puts a.include?("Test")   #=> true
 puts "This word has the word 'Test'" if a.include?("Test")  #=> This word has the word 'Test'
 puts "This word has the word 'Test'" if a.include? "Test"   #=> This word has the word 'Test'
 ```
+# Split
