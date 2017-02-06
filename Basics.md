@@ -86,6 +86,8 @@ puts "Your Name is "+first_name+" "+last_name
 puts "First name is #{first_name} and last name is #{last_name}"
 puts "First name is %s and last name is %s" % [first_name, last_name]
 ```
+%s (string) %d (decimal) %f (float)
+
 output:
 ```
 Your Name is Mehdi Zebarjadan
