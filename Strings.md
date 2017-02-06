@@ -5,6 +5,10 @@ Anything in single quotes or double quotes is an instance of the class String.
 "I am a string"
 'I am also a string'
 ```
+We can create a String this way:
+```
+String.new("I am an instance of the String class")
+```
 A String object holds and manipulates an arbitrary sequence of bytes, typically representing characters.
 
 sending an instance of the message to check the class
