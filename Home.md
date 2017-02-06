@@ -1,1 +1,2 @@
-Welcome to understanding of MVC, ORM, and OOP!
+Welcome to Ruby on Rail.
+
