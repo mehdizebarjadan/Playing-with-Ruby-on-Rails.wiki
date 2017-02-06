@@ -70,6 +70,10 @@ Using variables:
 a = 29
 b = 11
 c = a + b
+
+# you can write all in one line 
+# a = 29; b = 11; c = a + b
+
 puts c
 ```
 output:
