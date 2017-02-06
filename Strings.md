@@ -83,6 +83,8 @@ Y is empty
 **exclamation point (!)**
 
 On some of the methods, we can append the method call with an exclamation point (!). These methods are used when we want to have the method make permanent changes to the particular instance of a String.
+
+capitalize:
 ```
 irb(main):008:0> name = "mehdi"
 => "mehdi"
@@ -94,4 +96,17 @@ irb(main):011:0> name.capitalize!
 => "Mehdi"
 irb(main):012:0> name
 => "Mehdi"
+```
+downcase
+```
+irb(main):013:0> name = "mEhDi"
+=> "mEhDi"
+irb(main):014:0> name.downcase
+=> "mehdi"
+irb(main):015:0> name
+=> "mEhDi"
+irb(main):016:0> name.downcase!
+=> "mehdi"
+irb(main):017:0> name
+=> "mehdi"
 ```
