@@ -29,6 +29,14 @@ mkdir fileName.rb
 add following code and save
 ```
 put "hi"
+
+BEGIN {
+ puts "this is the begin block"
+}
+
+END {
+ puts "this is the end block"
+}
 ```
 execute the ruby file
 ```
