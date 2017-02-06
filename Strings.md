@@ -32,7 +32,7 @@ puts x.split(",").to_s
 ```
 output
 ```
-["mehdi", " hush", " mathew", " mike"]
+["mehdi", "hush", "mathew", "mike"]
 => nil
 ```
 
