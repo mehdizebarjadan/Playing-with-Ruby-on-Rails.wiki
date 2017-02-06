@@ -31,8 +31,6 @@ puts a.include?("Test")   #=> true
 puts "This word has the word 'Test'" if a.include?("Test")  #=> This word has the word 'Test'
 puts "This word has the word 'Test'" if a.include? "Test"   #=> This word has the word 'Test'
 ```
-String.ancestors
-=> [String, JSON::Ext::Generator::GeneratorMethods::String, Comparable, Object, PP::ObjectMixin, ActiveSupport::Dependencies::Loadable, JSON::Ext::Generator::GeneratorMethods::Object, Kernel, BasicObject]
 # Split
 ```
 x = "mehdi,hush,mathew,mike"
