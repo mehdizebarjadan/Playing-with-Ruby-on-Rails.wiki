@@ -1,2 +1,2 @@
 **irb**
-is a place where we get instant feedback from the Ruby interpreter.
+is a place where we get instant feedback from the Ruby interpreter. open up irb by typing 'irb' in console.
