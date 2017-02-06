@@ -18,6 +18,18 @@ for long comment
 **irb** :
 
 is a place where we get instant feedback from the Ruby interpreter. open up irb by typing 'irb' in console.
+```
+irb(main):019:0> def hi(name = "World")
+irb(main):020:1> puts "Hello #{name.capitalize}!"
+irb(main):021:1> end
+=> :hi
+irb(main):022:0> hi "chris"
+Hello Chris!
+=> nil
+irb(main):023:0> hi
+Hello World!
+=> nil
+```
 ***
 **Welcome to the World of Objects** 
 ```
