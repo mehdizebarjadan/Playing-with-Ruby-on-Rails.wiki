@@ -1,5 +1,10 @@
 [String class documentation](http://ruby-doc.org/core-2.2.2/String.html)
 
+Anything in single quotes or double quotes is an instance of the class String.
+```
+"I am a string"
+'I am also a string'
+```
 A String object holds and manipulates an arbitrary sequence of bytes, typically representing characters.
 ```	
 a = "This is a Test"
@@ -16,6 +21,8 @@ puts a.include?("Test")   #=> true
 puts "This word has the word 'Test'" if a.include?("Test")  #=> This word has the word 'Test'
 puts "This word has the word 'Test'" if a.include? "Test"   #=> This word has the word 'Test'
 ```
+String.ancestors
+=> [String, JSON::Ext::Generator::GeneratorMethods::String, Comparable, Object, PP::ObjectMixin, ActiveSupport::Dependencies::Loadable, JSON::Ext::Generator::GeneratorMethods::Object, Kernel, BasicObject]
 # Split
 ```
 x = "mehdi,hush,mathew,mike"
