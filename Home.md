@@ -1,6 +1,6 @@
 #  [🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails)
 
-Welcome to Ruby on Rail.
+# Welcome to Ruby on Rail.
 
 The Ruby on Rails split up into two main sections: Ruby language, Rails framework.
 
