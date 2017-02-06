@@ -1,6 +1,7 @@
 #  [🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails)
 
-Welcome to Ruby on Rail
+Welcome to Ruby on Rail.
+The Ruby on Rails split up into two main sections.
 
 #Ruby
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
