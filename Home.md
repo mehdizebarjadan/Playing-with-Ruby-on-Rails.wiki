@@ -7,4 +7,4 @@ Welcome to Ruby on Rail
 
 #Rails
 #TDD
-
+process: write the tests, make it pass, refactor, and repeat.
