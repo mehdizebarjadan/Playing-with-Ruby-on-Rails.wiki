@@ -38,7 +38,10 @@ output
 ["mehdi", "hush", "mathew", "mike"]
 => nil
 ```
-
+```
 y = ""
-puts "Y is empty" if y.empty? # to check if Y is empty
+```
+to check if Y is empty
+```
+puts "Y is empty" if y.empty?  
 ```
