@@ -85,9 +85,9 @@ last_name = "Zebarjadan"
 puts "Your Name is "+first_name+" "+last_name
 puts "First name is #{first_name} and last name is #{last_name}"
 puts "First name is %s and last name is %s" % [first_name, last_name]
-     # %d = decimal, %f = float, %s = string
+#    %d = decimal, %f = float, %s = string
 puts "\t\tI am\n 5'10\" tall"
-     # \t = tab, \n = new line, 
+#    \t = tab, \n = new line, 
 ```
 
 
