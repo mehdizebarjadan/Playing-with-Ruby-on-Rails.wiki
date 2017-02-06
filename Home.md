@@ -3,7 +3,7 @@
 Welcome to Ruby on Rail
 
 #Ruby
-![](images/Ruby.png)
+![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
 #Rails
 #TDD
