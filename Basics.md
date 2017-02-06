@@ -16,6 +16,8 @@ nil.class              # => NilClass
 24 + 8                 # => 32
 ```
 
+# Puts
+
 mkdir fileName.rb
 ```
 put "echo out with new line"
