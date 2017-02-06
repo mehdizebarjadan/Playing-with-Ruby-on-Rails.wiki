@@ -74,7 +74,7 @@ output
 Y is empty
 => nil
 ```
-**length**
+**.length**
 ```
 "string".length # => 6
 ```
