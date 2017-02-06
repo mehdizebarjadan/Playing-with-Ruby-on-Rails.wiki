@@ -1,6 +1,6 @@
 **Puts**: echo out with new line
-
 **Print**: echo out without new line
+
 
 Create a ruby file
 ```
