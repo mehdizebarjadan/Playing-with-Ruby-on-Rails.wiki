@@ -1,6 +1,6 @@
 # Ruby language
 **Ruby**
-* [Installation](#URL)
+* [Installation](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Installation)
 * [One-2](#Topic one-2)
 * [One-3](#Topic one-3)
 
