@@ -8,7 +8,7 @@ The Ruby on Rails split up into two main sections: Ruby language & Rails framewo
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
 #Rails
-![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Rails.png)
+![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
 ##TDD (Test Driven Development)
 process: write the tests, make it pass, refactor, and repeat.
