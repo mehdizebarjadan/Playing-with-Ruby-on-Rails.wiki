@@ -1,0 +1,1 @@
+One key difference is that Ruby uses the term '**elsif**' instead of 'else if'
