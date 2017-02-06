@@ -3,6 +3,8 @@
 Welcome to Ruby on Rail
 
 #Ruby
+![](images/Ruby.png)
+
 #Rails
 #TDD
 
