@@ -1,4 +1,4 @@
-**Comment out**
+**Comment out** :
 
 a line
 ```
@@ -12,7 +12,7 @@ a paragraph
  another comment 
 =end
 ```
-**irb**
+**irb** :
 
 is a place where we get instant feedback from the Ruby interpreter. open up irb by typing 'irb' in console.
 
