@@ -50,7 +50,7 @@ unless false
 end
 ```
 **Inline Conditionals**   
-We can write an if/unless statement in one line. So beautiful.
+We can write an if/unless statement in one line:
 ```
 puts "I am positive" if "hello"
 puts "I am positive" if 24
