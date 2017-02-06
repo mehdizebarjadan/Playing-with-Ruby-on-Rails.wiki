@@ -1,4 +1,5 @@
 # Ruby language
+* [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)
 **Ruby**
 * [Installation](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Installation)
 * [One-2](#Topic one-2)
