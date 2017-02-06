@@ -26,7 +26,7 @@ else
   puts "You are under age babe!"
 end
 ```
-If statements let positive energy in, while unless statements let negative energy in.
+**If** statements let positive energy in, while **unless** statements let negative energy in.
 
 **nil**
 We combine if and else statements with an expression that evaluates to true or false. In Ruby, only two things are false: nil and false. What does this mean? This means that an empty string returns true.
