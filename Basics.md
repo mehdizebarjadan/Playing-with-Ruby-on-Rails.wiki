@@ -1,5 +1,5 @@
 [Help and documentation for the Ruby programming language](http://ruby-doc.org/)
-
+***
 **Comment** :
 
 use sharp/number_sign/pound/hash(#)
@@ -14,6 +14,7 @@ for long comment
  another comment 
 =end
 ```
+***
 **irb** :
 
 is a place where we get instant feedback from the Ruby interpreter. open up irb by typing 'irb' in console.
