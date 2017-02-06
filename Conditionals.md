@@ -32,19 +32,23 @@ end
 We combine if and else statements with an expression that evaluates to true or false. In Ruby, only two things are false: nil and false. What does this mean? This means that an empty string returns true.
 
 **Positive energy**
+```
 if ""
   puts "I am positive"
 end
 if 0
   puts "I am positive"
 end
+```
 **Negative energy**
+```
 unless nil
   puts "I am negative"
 end
 unless false
   puts "I am negative"
 end
+```
 **Inline Conditionals**
 We can write an if/unless statement in one line. So beautiful.
 
