@@ -1,5 +1,7 @@
 #  [🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails)
 
+![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/practicing-rails.png)
+
 # Welcome to Ruby on Rail
 
 The Ruby on Rails split up into two main sections: Ruby language & Rails framework.
