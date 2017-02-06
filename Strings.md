@@ -46,3 +46,8 @@ to check if Y is empty
 ```
 puts "Y is empty" if y.empty?  
 ```
+output
+```
+Y is empty
+=> nil
+```
