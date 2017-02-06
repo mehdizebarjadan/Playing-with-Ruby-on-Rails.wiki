@@ -1,3 +1,16 @@
+**Comment out**
+a line
+```
+# comment
+```
+a paragraph
+```
+=begin
+ long comment
+ another comment
+ another comment 
+=end
+```
 **irb**
 
 is a place where we get instant feedback from the Ruby interpreter. open up irb by typing 'irb' in console.
