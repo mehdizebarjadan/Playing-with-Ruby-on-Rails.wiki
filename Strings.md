@@ -1,15 +1,15 @@
 ```	
-x = "CodingDojo"
+a = "This is a Test"
 
-puts x
-puts x.length
-puts x.class
-puts x.capitalize
-puts x.upcase
-puts x.downcase
-puts x[2]
-puts x.include?("dojo")
-puts x.include?("Dojo")
-puts "This word has the word 'Dojo'" if x.include?("Dojo")
-puts "This word has the word 'Dojo'" if x.include? "Dojo"
+puts a                    #=> This is a Test
+puts a.length             #=> 14
+puts a.class              #=> String
+puts a.capitalize         #=> This is a test
+puts a.upcase             #=> THIS IS A TEST
+puts a.downcase           #=> this is a test
+puts a[2]                 #=> i
+puts a.include?("test")   #=> false
+puts a.include?("Test")   #=> true
+puts "This word has the word 'Test'" if a.include?("Test")  #=> This word has the word 'Test'
+puts "This word has the word 'Test'" if a.include? "Test"   #=> This word has the word 'Test'
 ```
