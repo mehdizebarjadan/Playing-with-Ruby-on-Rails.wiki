@@ -37,6 +37,7 @@ Hello World!
 24.class               # => Fixnum
 true.class             # => TrueClass
 nil.class              # => NilClass
+"abc".class            # => String
 "string".reverse       # => "gnirts"
 23.odd?                # => true
 "abc".upcase           # => "ABC" 
