@@ -14,3 +14,20 @@ puts "This word has the word 'Test'" if a.include?("Test")  #=> This word has th
 puts "This word has the word 'Test'" if a.include? "Test"   #=> This word has the word 'Test'
 ```
 # Split
+```
+x = "mehdi,hush,mathew,mike"
+puts x.split(",")
+```
+output:
+```
+mehdi
+hush
+mathew
+mike
+=> nil
+```
+```
+puts x.split(",").to_s # returns in array
+y = ""
+puts "Y is empty" if y.empty? # to check if Y is empty
+```
