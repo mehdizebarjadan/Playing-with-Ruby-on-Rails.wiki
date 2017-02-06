@@ -58,6 +58,7 @@ output
 => nil
 ```
 **.empty?**
+In Ruby, methods that end in a question mark returns a Boolean value. It's true that we can create a method that does not follow this convention but stick to this convention so that developers can expect a Boolean behavior when they use a method appended with a question mark.
 ```
 "".empty?     # => true
 "string".empty?     # => false
