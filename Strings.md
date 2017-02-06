@@ -97,7 +97,7 @@ irb(main):011:0> name.capitalize!
 irb(main):012:0> name
 => "Mehdi"
 ```
-downcase
+downcase:
 ```
 irb(main):013:0> name = "mEhDi"
 => "mEhDi"
