@@ -15,7 +15,7 @@ The ancestors of the String class
 ```
 String.ancestors #=> [String, Comparable, Object, Kernel, BasicObject]
 ```
-
+echo out a string
 ```	
 a = "This is a Test"
 
