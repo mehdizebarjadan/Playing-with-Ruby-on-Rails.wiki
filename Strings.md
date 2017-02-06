@@ -13,11 +13,11 @@ A String object holds and manipulates an arbitrary sequence of bytes, typically 
 
 sending an instance of the message to check the class
 ```
-"I am an instance of".class **#=> String**
+"I am an instance of".class #=> String
 ```
 The ancestors of the String class
 ```
-String.ancestors **#=> [String, Comparable, Object, Kernel, BasicObject]**
+String.ancestors #=> [String, Comparable, Object, Kernel, BasicObject]
 ```
 echo out a string
 ```	
