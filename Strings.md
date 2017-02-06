@@ -38,6 +38,7 @@ output
 ["mehdi", "hush", "mathew", "mike"]
 => nil
 ```
+**.empty?**
 ```
 y = ""
 ```
