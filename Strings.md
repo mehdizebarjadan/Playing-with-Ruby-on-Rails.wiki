@@ -1,3 +1,5 @@
+[Documentation](https://ruby-doc.org/core-2.2.0/String.html)
+A String object holds and manipulates an arbitrary sequence of bytes, typically representing characters.
 ```	
 a = "This is a Test"
 
