@@ -56,9 +56,23 @@ execute the ruby file
 ```
 ruby fileName.rb
 ``` 
-output would be
+output:
 ```
 this is the begin block
 hi
 this is the end block
+```
+
+***
+
+Using variables:
+```
+a = 29
+b = 11
+c = a + b
+puts c
+```
+output:
+```
+40
 ```
