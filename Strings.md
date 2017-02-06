@@ -14,7 +14,6 @@ puts "This word has the word 'Test'" if a.include?("Test")  #=> This word has th
 puts "This word has the word 'Test'" if a.include? "Test"   #=> This word has the word 'Test'
 ```
 # Split
-.octicon-code
 ```
 x = "mehdi,hush,mathew,mike"
 puts x.split(",")
@@ -27,8 +26,16 @@ mathew
 mike
 => nil
 ```
+**.to_s** returns in array
 ```
-puts x.split(",").to_s # returns in array
+puts x.split(",").to_s 
+```
+output
+```
+["mehdi", " hush", " mathew", " mike"]
+=> nil
+```
+
 y = ""
 puts "Y is empty" if y.empty? # to check if Y is empty
 ```
