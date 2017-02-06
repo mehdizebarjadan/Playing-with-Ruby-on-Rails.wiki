@@ -3,11 +3,11 @@ One key difference is that Ruby uses the term '**elsif**' instead of '**else if*
 ```
 number = 15
 if number % 3 == 0 && number % 5 == 0
-  puts "FizzBuzz"
+  puts "both conditions are met"
 elsif number % 3 == 0
-  puts "Fizz"
+  puts "Number % 3 = 0"
 elsif number % 5 == 0
-  puts "Buzz"
+  puts "Number % 5 = 0"
 end
 ```
 Sometimes we want to do something if something is not true:
