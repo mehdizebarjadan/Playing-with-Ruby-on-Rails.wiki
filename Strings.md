@@ -19,7 +19,7 @@ The ancestors of the String class
 ```
 String.ancestors #=> [String, Comparable, Object, Kernel, BasicObject]
 ```
-**The difference between the class String & an instance of a string** : 
+**The difference between the class String & an instance of a string**:   
 Methods that we can send to an instance of a string are called  instance methods.   
 Methods that we can send to a class are called class methods.
 ```
