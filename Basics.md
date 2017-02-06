@@ -1,10 +1,10 @@
-**Comment out** :
+**Comment** :
 
-a line
+use sharp/number_sign/pound/hash(#)
 ```
 # comment
 ```
-a paragraph
+for long comment
 ```
 =begin
  long comment
