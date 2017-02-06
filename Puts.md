@@ -1,4 +1,4 @@
-**Puts**: echo out with new line
+**Puts**: echo out with new line.
 (**Print**: echo out without new line)
 
 
