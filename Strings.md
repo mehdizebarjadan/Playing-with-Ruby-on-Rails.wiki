@@ -6,6 +6,16 @@ Anything in single quotes or double quotes is an instance of the class String.
 'I am also a string'
 ```
 A String object holds and manipulates an arbitrary sequence of bytes, typically representing characters.
+
+sending an instance of the message to check the class
+```
+"I am an instance of".class #=> String
+```
+The ancestors of the String class
+```
+String.ancestors #=> [String, Comparable, Object, Kernel, BasicObject]
+```
+
 ```	
 a = "This is a Test"
 
