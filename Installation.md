@@ -2,4 +2,4 @@
 
 [WINDOWS](http://railsinstaller.org/en)
 
-[Help and documentation for the Ruby programming language](http://ruby-doc.org/)
+
