@@ -37,6 +37,10 @@ puts "This word has the word 'Test'" if a.include? "Test"   #=> This word has th
 ```
 # Split
 ```
+"mehdi".split   # => ["mehdi"] 
+"mehdi".split("")  # => ["m", "e", "d", "i"]
+```
+```
 x = "mehdi,hush,mathew,mike"
 puts x.split(",")
 ```
