@@ -1,10 +1,16 @@
 [String class documentation](http://ruby-doc.org/core-2.2.2/String.html)
 
-Anything in single quotes or double quotes is an instance of the class String.
+Anything in single quotes or double quotes is an instance of the class String.   
 ```
 "I am a string"
 'I am also a string'
 ```
+One key difference is that we cannot perform string interpolation on single quotes.It is a way to inject bits of Ruby into an instance of a String:
+```
+"99 plus 1 is #{99 + 1}" # => "99 plus 1 is 100"
+'99 plus 1 is #{99 + 1}' # => "99 plus 1 is \#{99 + 1}"
+```
+
 We can create a String this way:
 ```
 String.new("I am an instance of the String class")
