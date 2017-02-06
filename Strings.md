@@ -59,6 +59,10 @@ output
 ```
 **.empty?**
 ```
+"".empty?     # => true
+"string".empty?     # => false
+```
+```
 y = ""
 ```
 to check if Y is empty
@@ -69,4 +73,8 @@ output
 ```
 Y is empty
 => nil
+```
+**length**
+```
+"string".length # => 6
 ```
