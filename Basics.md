@@ -15,3 +15,13 @@ nil.class              # => NilClass
 24.+ (8)               # => 32
 24 + 8                 # => 32
 ```
+
+mkdir fileName.rb
+```
+put "echo out with new line"
+print "echo out without new line"
+```
+execute ruby file:
+```
+ruby fileName.rb
+``` 
