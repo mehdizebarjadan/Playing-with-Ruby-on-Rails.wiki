@@ -19,6 +19,7 @@ nil.class              # => NilClass
 # Puts
 
 echo out with new line
+
 **Print**: echo out without new line
 
 mkdir fileName.rb
