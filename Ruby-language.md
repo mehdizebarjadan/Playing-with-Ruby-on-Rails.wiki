@@ -2,6 +2,6 @@
 
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
-* [**Intro**]()
+* [**Intro**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Intro)
 * [**Fundamentals**]()
 * [**OOP**]()
