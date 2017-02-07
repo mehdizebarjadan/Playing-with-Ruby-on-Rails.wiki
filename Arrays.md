@@ -118,7 +118,9 @@ f
 **.pop**
 ```
 a = [ "a", "b", "c", "d","e","f","g" ]
+
 a.pop     #=> g
+
 a.pop(3)  #=> d 
               e
               f
@@ -181,11 +183,9 @@ num = digits.at(6)
 puts "Array:#{digits}"                   #=> Array:[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 puts "The value of index 6 is: #{num}"   #=> The value of index 6 is: 6
 ```
-
+[Learn more about Array](http://www.tutorialspoint.com/ruby/ruby_arrays.htm)
 ```
 .sort
 .slice
-
 .insert
-
 ```
