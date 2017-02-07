@@ -4,6 +4,6 @@
 
 The Ruby on Rails split up into two main sections: Ruby language & Rails framework.
 
-* [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)   
-* [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
+* [Ruby language](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)   
+* [Rails framework](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
 
