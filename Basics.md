@@ -1,7 +1,7 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki) > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > Basics
 
 [Help and documentation for the Ruby programming language](http://ruby-doc.org/)
-***
+
 **Comment** :
 
 use sharp/number_sign/pound/hash(#)
