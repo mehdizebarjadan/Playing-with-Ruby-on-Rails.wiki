@@ -1,4 +1,5 @@
-[Ruby Array documentation](http://www.tutorialspoint.com/ruby/ruby_arrays.htm)
+[Array documentation](https://ruby-doc.org/core-2.2.2/Array.html)
+
 ```
 a = ["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy"]
 b = [5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
