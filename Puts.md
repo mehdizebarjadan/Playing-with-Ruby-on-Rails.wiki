@@ -1,3 +1,5 @@
+###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki) > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > Puts
+
 **Puts**: echo out with new line.
 (**Print**: echo out without new line)
 
