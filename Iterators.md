@@ -43,7 +43,7 @@ puts (1..10).detect { |i| i %5 == 0 and i % 7 == 0 } #=> nil
 puts (1..100).detect { |i| i %5 == 0 and i % 7 == 0 } #=> 35
 ```
 ***
-### `.find_all {|obj| block} or .select {|obj| block} ; `   
+### `.find_all {|obj| block}` or `.select {|obj| block}  `   
 _returns an array containing all elements of enum for which block is not false_
 ```
 puts (1..10).find_all { |i| i % 3 == 0 }
