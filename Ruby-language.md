@@ -1,4 +1,5 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   
+***
 **Intro**
 * [Installation](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Installation)  
 
