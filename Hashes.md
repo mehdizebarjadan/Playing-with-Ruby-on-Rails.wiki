@@ -1,7 +1,38 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [Fundamentals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals) > Hashes
 
 [ [+] ](https://ruby-doc.org/core-2.2.2/Hash.html) [Hash documentation](https://ruby-doc.org/core-2.2.2/Hash.html)
+***
+###`delete(key)`    
+_-> deletes and returns a value associated with the key_
+```
+h = {:first_name => "Coding", :last_name => "Dojo"} 
+h.delete(:last_name) 
+print h                                         #=> [:first_name, "Coding"]
 
+h = { "a" => 100, "b" => 200 }
+puts h.delete("a")                              #=> 100
+puts h.delete("z")                              #=> nil
+puts h.delete("z") { |el| "#{el} not found" }   #=> "z not found"
+```
+###`.empty?`    
+_-> returns true if hash contains no key-value pairs_
+```
+puts y = {}.empty?   #=> true
+```
+###`.has_key?(key)`    
+_-> true or false_
+```
+h = { "a" => 100, "b" => 200 }
+puts h.has_key?("a")   #=> true
+puts h.has_key?("z")   #=> false
+```
+###`.has_value?(value)`    
+_-> true or false_
+```
+h = { "a" => 100, "b" => 200 }
+puts h.has_value?(100)   #=> true
+puts h.has_value?(999)   #=> false
+```
 ***
 ```
 x = {"first_name" => "Coding", "last_name" => "Dojo"}
