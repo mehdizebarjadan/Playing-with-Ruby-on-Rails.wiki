@@ -71,7 +71,7 @@ puts (1..10).reject { |i| i % 3 == 0 }  #=> 1
 ```
 ***
 ### `.upto(limit)`    
-_-> iterates block up to the int number _
+_-> iterates block up to the int number_
 ```
 puts 5.upto(10) { |i| print i, " " }  #=> 5 6 7 8 9 10 5
 ```
