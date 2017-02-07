@@ -123,6 +123,36 @@ puts "Length of \"a\" is #{a.length}"  #=> Length of "a" is 5
 puts [ 1, 2, 3, 4, 5 ].length          #=> 5
 ```
 ***
+**Alternative way of creating an array**
+```
+puts a = %s{Matz Guide Dojo Choi John}  #=> Matz Guide Dojo Choi John
+```
+
+```
+puts a = %w{Matz Guide Dojo Choi John}
+```
+Output
+```
+Matz
+Guide
+Dojo
+Choi
+John
+```
+```
+puts nums = Array.[](1, 2, 3, 4,5)
+puts nums = Array[1, 2, 3, 4,5]
+```
+Output
+```
+1
+2
+3
+4
+5
+```
+
+***
 # Challenge
 Try the following methods at least once either on a separate Ruby file or on irb.
 ```
