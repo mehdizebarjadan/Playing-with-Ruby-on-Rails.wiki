@@ -1,6 +1,6 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [Fundamentals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals) > Arrays
 
-[Array documentation](https://ruby-doc.org/core-2.2.2/Array.html)
+[ [+] ](https://ruby-doc.org/core-2.2.2/Array.html) [Array documentation](https://ruby-doc.org/core-2.2.2/Array.html)
 
 ```
 a = ["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy"]
