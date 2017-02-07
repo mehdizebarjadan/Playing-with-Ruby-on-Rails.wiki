@@ -1,3 +1,9 @@
+```
+a = ["Mehdi", "Hush", "Ruby", "Angular", "Eddie"]
+b = [5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
+c = ["Ruby", 9]
+```
+
 # Challenge
 Try the following methods at least once either on a separate Ruby file or on irb.
 ```
