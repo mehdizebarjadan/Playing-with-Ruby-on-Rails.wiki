@@ -1,6 +1,6 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [Fundamentals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals) > Strings
 
-[String class documentation](http://ruby-doc.org/core-2.2.2/String.html)
+[ [+] ](http://ruby-doc.org/core-2.2.2/String.html) [String class documentation](http://ruby-doc.org/core-2.2.2/String.html)
 
 Anything in single quotes or double quotes is an instance of the class String.   
 ```
