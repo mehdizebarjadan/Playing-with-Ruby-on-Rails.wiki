@@ -141,6 +141,7 @@ Dojo
 Choi
 John
 ```
+***
 ```
 Array.[](...)   [or]   Array[...]   [or]   [...]
 ```
@@ -156,6 +157,7 @@ Output
 4
 5
 ```
+***
 **.values_at()**  
 Returns an array with values specified in the param
 ```
