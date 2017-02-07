@@ -1,4 +1,4 @@
-## any? {|obj| block} -> true or false
+### any? {|obj| block} -> true or false
 ```
 puts ["ant", "bear", "cat"].any? {|word| word.length >= 3} #==>true
 puts %w[ant bear cat].any? { |word| word.length >= 3 } #=> true
