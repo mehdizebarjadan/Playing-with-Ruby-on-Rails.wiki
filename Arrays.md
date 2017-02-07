@@ -99,6 +99,16 @@ Kennedy
 Teddy
 Remedy
 ```
+```
+h = { "a" => 100, "b" => 200 }
+
+puts h.delete("a")                              #=> 100
+puts h.delete("z")                              #=> nil
+puts h.delete("z") { |el| "#{el} not found" }   #=> "z not found"
+
+h = { "a" => 100, "b" => 200, "c" => 300, "d" => 400, "e" => 500 }
+puts h.delete_if {|key, value| key >= "c" }    #=> {"a"=>100, "b"=>200}
+```
 ***
 **.push**
 ```
@@ -174,6 +184,13 @@ Returns an array with values specified in the param
 ```
 a = %w{cat dog bear} 
 puts a.values_at(1,2).join(' and ') #=> "dog and bear"
+```
+```
+a = %w{ a b c d e f }
+puts a.values_at(1, 3, 5)          # => ["b", "d", "f"]
+puts a.values_at(1, 3, 5, 7)       # => ["b", "d", "f", nil]
+puts a.values_at(-1, -2, -2, -7)   # => ["f", "e", "e", nil]
+puts a.values_at(4..6, 3...6)      # => ["e", "f", nil, "d", "e", "f"]
 ```
 ***
 **.at or .fetch**
