@@ -3,5 +3,5 @@
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
 * [**Intro**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Intro)
-* [**Fundamentals**]()
+* [**Fundamentals**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)
 * [**OOP**]()
