@@ -119,7 +119,7 @@ a.pop(2)  #=> ["b", "c"]
 puts a    #=> ["a"]
 ```
 ***
-.length
+**.length**
 ```
 puts "Length of \"a\" is #{a.length}"  #=> Length of "a" is 5
 puts [ 1, 2, 3, 4, 5 ].length          #=> 5
