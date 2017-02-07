@@ -1,6 +1,6 @@
 * [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)
 
-# [Ruby language](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Installation)
+# [Ruby language]()
 
 **Intro**
 * [Installation](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Installation)  
