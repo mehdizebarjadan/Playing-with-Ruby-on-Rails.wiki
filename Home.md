@@ -9,7 +9,7 @@ The Ruby on Rails split up into two main sections: Ruby language & Rails framewo
 # [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
-# {Rails}(https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
+# [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Rails.png)
 
 ##TDD (Test Driven Development)
