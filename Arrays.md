@@ -117,10 +117,15 @@ f
 ***
 **.pop**
 ```
-a = [ "a", "b", "c", "d" ]
-a.pop     #=> "d"
-a.pop(2)  #=> ["b", "c"]
-puts a    #=> ["a"]
+a = [ "a", "b", "c", "d","e","f","g" ]
+a.pop     #=> g
+a.pop(3)  #=> d 
+              e
+              f
+
+puts a    #=> a
+              b
+              c
 ```
 ***
 **.length**
