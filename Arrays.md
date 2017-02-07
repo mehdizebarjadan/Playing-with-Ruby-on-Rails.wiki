@@ -156,20 +156,25 @@ Output
 4
 5
 ```
-
-***
-# Challenge
-Try the following methods at least once either on a separate Ruby file or on irb.
+**values_at() **   
+Returns an array with values specified in the param
 ```
-.at or .fetch
-.delete
-.reverse
-.length
+a = %w{cat dog bear} 
+puts a.values_at(1,2).join(' and ') #=> "dog and bear"
+```
+***
+**.at or .fetch**
+```
+digits = Array(0..9)
+num = digits.at(6)
+puts "Array:#{digits}"                   #=> Array:[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+puts "The value of index 6 is: #{num}"   #=> The value of index 6 is: 6
+```
+
+```
 .sort
 .slice
-.shuffle
-.join
+
 .insert
-values_at() -> returns an array with values specified in the param
-e.g. a = %w{cat dog bear}; puts a.values_at(1,2).join(' and ') #=> "dog and bear"
+
 ```
