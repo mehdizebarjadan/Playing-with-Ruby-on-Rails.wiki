@@ -5,6 +5,7 @@
 ***
 ```
 x = {"first_name" => "Coding", "last_name" => "Dojo"}
+
 puts x["first_name"] , x["last_name"]                          #=> Coding
                                                                    Dojo
 
@@ -12,6 +13,7 @@ puts "Your last name is Dojo" if x["last_name"].eql? "Dojo"    #=> Your last nam
 ```
 ```
 y = {:first_name => "Coding", :last_name => "Dojo"}
+
 puts "Y is ", y                                                #=> Y is 
                                                                    {:first_name=>"Coding", :last_name=>"Dojo"}
 
