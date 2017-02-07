@@ -44,3 +44,9 @@ Inside the loop i = 4
 $i is not 3
 ```
 # For Loop
+for i in 0..5
+  puts "Value of local variable is #{i}"
+
+  puts "i is now 3!!!" if i==3
+
+end
