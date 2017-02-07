@@ -63,6 +63,19 @@ Mehdi
 Teddy
 Kennedy
 ```
+```
+puts a = [ 1, 2, 3 ]        
+```
+Output
+```
+1
+2
+3
+```
+**.to_s**
+```
+puts a.shuffle.to_s                 #=> [2, 3, 1]
+```
 **.join**
 ```
 puts a.shuffle.join(", ") #=> Eddie, Teddy, Kennedy, Mehdi, Remedy
