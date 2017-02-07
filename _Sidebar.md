@@ -1,4 +1,4 @@
-* [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)
+[Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)
 
 # [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)
 
