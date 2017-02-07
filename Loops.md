@@ -7,6 +7,7 @@ begin
   $i +=1
 
   puts "$i is now 3" if $i==3
+
 end while $i < $num
 ```
 Output
