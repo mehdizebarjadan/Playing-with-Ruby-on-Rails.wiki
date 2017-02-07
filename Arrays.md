@@ -156,7 +156,7 @@ Output
 4
 5
 ```
-**values_at() **   
+**.values_at()**  
 Returns an array with values specified in the param
 ```
 a = %w{cat dog bear} 
