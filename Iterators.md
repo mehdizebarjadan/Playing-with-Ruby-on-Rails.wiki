@@ -1,3 +1,5 @@
+###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki) > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > Iterators
+
 ### any? {|obj| block} -> true or false
 ```
 puts ["ant", "bear", "cat"].any? {|word| word.length >= 3} #==>true
