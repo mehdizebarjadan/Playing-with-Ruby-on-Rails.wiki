@@ -1,5 +1,6 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > Ruby
 ***
+![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 **Intro**
 * [Installation](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Installation)  
 
