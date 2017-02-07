@@ -1,6 +1,6 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [Fundamentals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals) > Loops
 
-# While Loop
+### While Loop
 **if**
 ```
 $i = 0
@@ -45,7 +45,7 @@ Inside the loop i = 3
 Inside the loop i = 4
 $i is not 3
 ```
-# For Loop
+### For Loop
 ```
 for i in 0..5
   puts "Value of local variable is #{i}"
