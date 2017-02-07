@@ -36,6 +36,7 @@ We combine if and else statements with an expression that evaluates to true or f
 if ""
   puts "I am positive"
 end
+
 if 0
   puts "I am positive"
 end
@@ -45,6 +46,7 @@ end
 unless nil
   puts "I am negative"
 end
+
 unless false
   puts "I am negative"
 end
