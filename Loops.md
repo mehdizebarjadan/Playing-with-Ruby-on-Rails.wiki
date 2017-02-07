@@ -31,4 +31,15 @@ begin
 end while $i < $num
 ```
 Output
+```
+Inside the loop i = 0
+$i is not 3
+Inside the loop i = 1
+$i is not 3
+Inside the loop i = 2
+$i is not 3
+Inside the loop i = 3
+Inside the loop i = 4
+$i is not 3
+```
 # For Loop
