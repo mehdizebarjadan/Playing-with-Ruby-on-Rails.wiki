@@ -5,9 +5,9 @@
 ###`delete(key)`    
 _-> deletes and returns a value associated with the key_
 ```
-h = {:first_name => "Coding", :last_name => "Dojo"} 
+h = {:first_name => "Mehdi", :last_name => "Zebarjadan"} 
 h.delete(:last_name) 
-print h                                         #=> [:first_name, "Coding"]
+print h                                         #=> [:first_name, "Mehdi"]
 
 h = { "a" => 100, "b" => 200 }
 puts h.delete("a")                              #=> 100
@@ -35,26 +35,26 @@ puts h.has_value?(999)   #=> false
 ```
 ***
 ```
-x = {"first_name" => "Coding", "last_name" => "Dojo"}
+x = {"first_name" => "Mehdi", "last_name" => "Zebarjadan"}
 
-puts x["first_name"] , x["last_name"]                          #=> Coding
-                                                                   Dojo
+puts x["first_name"] , x["last_name"]                          #=> Mehdi
+                                                                   Zebarjadan
 
-puts "Your last name is Dojo" if x["last_name"].eql? "Dojo"    #=> Your last name is Dojo
+puts "Your last name is Zebarjadan" if x["last_name"].eql? "Zebarjadan"    #=> Your last name is Zebarjadan
 ```
 ```
-y = {:first_name => "Coding", :last_name => "Dojo"}
+y = {:first_name => "Mehdi", :last_name => "Zebarjadan"}
 
 puts "Y is ", y                                                #=> Y is 
-                                                                   {:first_name=>"Coding", :last_name=>"Dojo"}
+                                                                   {:first_name=>"Mehdi", :last_name=>"Zebarjadan"}
 
-puts y[:first_name], y[:last_name]                             #=> Coding
-                                                                   Dojo
+puts y[:first_name], y[:last_name]                             #=> Mehdi
+                                                                   Zebarjadan
 
 puts "DELETING :first_name"                                    #=> DELETING :first_name
 y.delete :first_name
 puts "Y is now", y                                             #=> Y is now
-                                                                   {:last_name=>"Dojo"} 
+                                                                   {:last_name=>"Zebarjadan"} 
 
 if y.has_key? :first_name
 	puts "Y has a key called :first_name"
@@ -62,9 +62,9 @@ else
 	puts "Y does not have a key called :first_name"        #=> Y does not have a key called :first_name
 end
 
-if y.has_value? "Dojo"
-	puts "Y has a value called Dojo"                       #=> Y has a value called Dojo
+if y.has_value? "Zebarjadan"
+	puts "Y has a value called Zebarjadan"                       #=> Y has a value called Zebarjadan
 else
-	puts "Y does not have a value called Dojo"
+	puts "Y does not have a value called Zebarjadan"
 end
 ```
