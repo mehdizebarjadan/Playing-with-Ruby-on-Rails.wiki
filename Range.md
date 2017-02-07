@@ -22,7 +22,7 @@ Output
 ["j", "n", "z", "x", "l", "m", "a", "k", "s", "e", "o", "f", "h", "i", "q", "d", "v", "p", "b", "t", "u", "y", "r", "c", "w", "g"]
 ```
 ### **`.size`** 
-_-> returns the minimum value in range_
+_-> Returns the number of elements in the range_
 ```
 puts (10..20).size        #=> 11
 puts (10...20).size	      #=> 10
