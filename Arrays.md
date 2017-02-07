@@ -46,9 +46,56 @@ x = a+b
 puts x.to_s #=> ["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy", 5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
 ```
 ***
+.class
 ```
 puts b.class #=> Array
 ```
+***
+.shuffle
+```
+puts a.shuffle
+```
+Output
+```
+Eddie
+Remedy
+Mehdi
+Teddy
+Kennedy
+```
+.join
+```
+puts a.shuffle.join(", ") #=> Eddie, Teddy, Kennedy, Mehdi, Remedy
+```
+***
+.delete
+```
+a.delete("Mehdi")
+puts a
+```
+Output
+```
+Eddie
+Kennedy
+Teddy
+Remedy
+```
+***
+.push
+```
+a = [ "a", "b", "c" ]
+puts a.push("d", "e", "f")
+```
+Output
+```
+a
+b
+c
+d
+e
+f
+```
+
 ***
 # Challenge
 Try the following methods at least once either on a separate Ruby file or on irb.
