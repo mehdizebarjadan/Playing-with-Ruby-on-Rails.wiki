@@ -32,14 +32,20 @@ puts (1..4).collect { "cat" }  #=> cat
 ### `.map {|obj| block}`   
  _-> enumerator; returns a new array with the results of running block once for every element in enum. it's exactly like **`.collect`**_
 ```
-puts (1..4).map {|i| i*i}
-puts (1..4).map { "cat" }
+puts (1..4).map {|i| i*i}      #==> 1
+                                    4
+                                    9
+                                    16
+puts (1..4).map { "cat" }      #=> cat
+                                   cat
+                                   cat
+                                   cat
 ```
 ***
 ### `.detect/.find`    
 _-> enumerator; returns the first for which block is not false._
 ```
-puts (1..10).detect { |i| i %5 == 0 and i % 7 == 0 } #=> nil
+puts (1..10).detect { |i| i %5 == 0 and i % 7 == 0 }  #=> nil
 puts (1..100).detect { |i| i %5 == 0 and i % 7 == 0 } #=> 35
 ```
 ***
