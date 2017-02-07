@@ -8,7 +8,7 @@ x = (1..5)
 puts "Class Name: #{x.class}"                               #=> Class Name: Range
 puts "It does include 3!" if x.include? 3                   #=> It does include 3!
 puts "The last number of this range is " + x.last.to_s      #=> The last number of this range is 5
-puts "The maximum number of this range is " + x.last.to_s   #=> The maximum number of this range is 5
+puts "The maximum number of this range is " + x.max.to_s   #=> The maximum number of this range is 5
 puts "The minimum number of this range is " + x.min.to_s    #=> The minimum number of this range is 1
 ```
 ***
@@ -26,4 +26,8 @@ _-> returns the minimum value in range_
 ```
 puts (10..20).size       #=> 11
 puts (10...20).size	 #=> 10
+```
+***
+```
+.member?(val) => true or false
 ```
