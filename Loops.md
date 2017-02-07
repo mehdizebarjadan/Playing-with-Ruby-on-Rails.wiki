@@ -19,4 +19,16 @@ $i is now 3
 Inside the loop i = 3
 Inside the loop i = 4
 ```
+
+```
+$i = 0
+$num = 5
+begin
+  puts "Inside the loop i = #{$i}"
+  puts "$i is not 3" unless $i==3
+  $i +=1
+
+end while $i < $num
+```
+Output
 # For Loop
