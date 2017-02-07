@@ -1,6 +1,7 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [Fundamentals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals) > Range 
 
 [ [+] ](https://ruby-doc.org/core-2.2.2/Range.html) [Range documentation](https://ruby-doc.org/core-2.2.2/Range.html)
+***
 ```
 x = (1..5)
 
