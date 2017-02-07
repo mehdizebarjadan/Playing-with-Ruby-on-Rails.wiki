@@ -8,3 +8,4 @@
 * [Arrays](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Arrays)
 * [Iterators](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Iterators)
 * [Range](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Range)
+* [Hashes](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Hashes)
