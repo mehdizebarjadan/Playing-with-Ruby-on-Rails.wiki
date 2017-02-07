@@ -36,6 +36,7 @@ puts (1..4).map {|i| i*i}      #==> 1
                                     4
                                     9
                                     16
+
 puts (1..4).map { "cat" }      #=> cat
                                    cat
                                    cat
@@ -52,19 +53,27 @@ puts (1..100).detect { |i| i %5 == 0 and i % 7 == 0 } #=> 35
 ### `.find_all {|obj| block}` or `.select {|obj| block}  `   
 _returns an array containing all elements of enum for which block is not false_
 ```
-puts (1..10).find_all { |i| i % 3 == 0 }
+puts (1..10).find_all { |i| i % 3 == 0 }  #=> 3
+                                              6
+                                              9
 ```
 ***
 ### `.reject {|obj| block}`    
 _-> opposite of **`.find_all`**_
 ```
-puts (1..10).reject { |i| i % 3 == 0 }
+puts (1..10).reject { |i| i % 3 == 0 }  #=> 1
+                                            2
+                                            4
+                                            5
+                                            7
+                                            8
+                                            10
 ```
 ***
 ### `.upto(limit)`    
 _-> iterates block up to the int number _
 ```
-puts 5.upto(10) { |i| print i, " " }
+puts 5.upto(10) { |i| print i, " " }  #=> 5 6 7 8 9 10 5
 ```
 ***
 ### `.has_key?(key)`    
