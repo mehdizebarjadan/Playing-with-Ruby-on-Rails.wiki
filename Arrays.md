@@ -266,5 +266,5 @@ a.insert(2, 99)         #=> ["a", "b", 99, "c", "d"]
 a.insert(-2, 1, 2, 3)   #=> ["a", "b", 99, "c", 1, 2, 3, "d"]
 ```
 ***
-[Learn more about Array](http://www.tutorialspoint.com/ruby/ruby_arrays.htm)
+[ [+] ](http://www.tutorialspoint.com/ruby/ruby_arrays.htm) [Learn more about Array](http://www.tutorialspoint.com/ruby/ruby_arrays.htm)
 ***
