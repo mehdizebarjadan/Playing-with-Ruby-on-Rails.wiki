@@ -183,6 +183,18 @@ num = digits.at(6)
 puts "Array:#{digits}"                   #=> Array:[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 puts "The value of index 6 is: #{num}"   #=> The value of index 6 is: 6
 ```
+```
+h = { "a" => 100, "b" => 200 }
+puts h.fetch("a")                            #=> 100
+puts h.fetch("z", "go fish")                 #=> go fish
+puts h.fetch("z") { |el| "go fish, #{el}"}   #=> go fish, z
+```
+```
+puts Time.at(628232400)        #=> 1989-11-28 00:00:00 -0500
+t = Time.new(1989, 11, 28, 0, 0, 0, "-05:00") # Working with an instance of Time
+puts t.to_i                    #=> 628232400
+```
+
 ***
 ```
 names = Array.new
