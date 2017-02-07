@@ -12,6 +12,7 @@
 * [Conditionals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Conditionals)
 * [Loops](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Loops)
 * [Arrays](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Arrays)
+* [Iterators](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Iterators)
 
 **OOP**
 
