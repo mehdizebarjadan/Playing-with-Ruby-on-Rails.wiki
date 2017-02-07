@@ -8,6 +8,7 @@
 * [Puts](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Puts)
 * [Strings](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Strings)
 * [Conditionals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Conditionals)
+* [Loops](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Loops)
 
 
 # Rails framework
