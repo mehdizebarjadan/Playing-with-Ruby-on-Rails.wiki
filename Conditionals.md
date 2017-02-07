@@ -55,7 +55,7 @@ end
 We can write an if/unless statement in one line:
 ```
 puts "I am positive" if "hello"
-puts "I am positive" if 24
+puts "I am positive" if 29
 puts "I am negative" unless nil
 puts "I am negative" unless false
 ```
