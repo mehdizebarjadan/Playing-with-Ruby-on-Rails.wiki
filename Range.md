@@ -24,8 +24,8 @@ Output
 ### **`.size`** 
 _-> returns the minimum value in range_
 ```
-puts (10..20).size       #=> 11
-puts (10...20).size	 #=> 10
+puts (10..20).size        #=> 11
+puts (10...20).size	      #=> 10
 ```
 ***
 
