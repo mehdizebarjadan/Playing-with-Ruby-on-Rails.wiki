@@ -1,8 +1,57 @@
 ```
-a = ["Mehdi", "Hush", "Ruby", "Angular", "Eddie"]
+a = ["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy"]
 b = [5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
-c = ["Ruby", 9]
+c = ["Mehdi", 9]
 ```
+
+```
+Returns the first value or 0th index of the array
+puts a[0] #=> Mehdi
+
+puts a[4] #=> Remedy
+```
+
+First combine and then subtract
+```
+x = (a+b)-c
+puts x.to_s
+```
+Output
+```
+["Eddie", "Kennedy", "Teddy", "Remedy", 5, 6, 3, 1, 2, 4, 7, 8, 10]
+```
+```
+puts a+b
+```
+Output
+```
+Mehdi
+Eddie
+Kennedy
+Teddy
+Remedy
+5
+6
+9
+3
+1
+2
+4
+7
+8
+9
+10
+```
+Convert to string
+```
+x = a+b
+puts x.to_s
+```
+Output
+```
+["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy", 5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
+```
+
 
 # Challenge
 Try the following methods at least once either on a separate Ruby file or on irb.
