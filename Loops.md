@@ -7,4 +7,12 @@ begin
   $i +=1
 end while $i < $num
 ```
+Output
+```
+Inside the loop i = 0
+Inside the loop i = 1
+Inside the loop i = 2
+Inside the loop i = 3
+Inside the loop i = 4
+```
 # For Loop
