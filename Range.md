@@ -28,6 +28,6 @@ puts (10..20).size       #=> 11
 puts (10...20).size	 #=> 10
 ```
 ***
-```
-.member?(val) => true or false
-```
+
+`.member?(val)` 
+_-> true or false. same as **`.include`**_
