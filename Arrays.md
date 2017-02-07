@@ -45,7 +45,11 @@ Remedy
 **Convert to string**
 ```
 x = a+b
-puts x.to_s #=> ["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy", 5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
+puts x.to_s 
+```
+Output
+```
+["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy", 5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
 ```
 ***
 **.class**
