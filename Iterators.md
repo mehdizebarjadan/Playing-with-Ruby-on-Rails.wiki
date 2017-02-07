@@ -1,12 +1,14 @@
 ### any? {|obj| block} -> true or false
 ```
 puts ["ant", "bear", "cat"].any? {|word| word.length >= 3} #==>true
-puts %w[ant bear cat].any? { |word| word.length >= 3 } #=> true
-puts %w[ant bear cat].any? { |word| word.length >= 4 } #=> true
-puts [nil, true, 99].any?                              #=> true
+puts %w[ant bear cat].any? { |word| word.length >= 3 }     #=> true
+puts %w[ant bear cat].any? { |word| word.length >= 4 }     #=> true
+puts [nil, true, 99].any?                                  #=> true
 ```
-.each -> calls block once for each element in self, passing that element as a parameter.
+### .each -> calls block once for each element in `self`, passing that element as a parameter.
+```
 ["ant", "bear", "cat"].each {|word| print word, "--"}  #==>ant--bear--cat--
+```
 
 .collect {|obj| block} -> array; returns a new array with the results of running block once for every element in enum 
 puts (1..4).collect {|i| i*i}
