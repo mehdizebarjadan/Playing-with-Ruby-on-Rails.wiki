@@ -52,3 +52,13 @@ for i in 0..5
 
 end
 ```
+Output
+```
+Value of local variable is 0
+Value of local variable is 1
+Value of local variable is 2
+Value of local variable is 3
+i is now 3!!!
+Value of local variable is 4
+Value of local variable is 5
+```
