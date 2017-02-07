@@ -95,7 +95,20 @@ d
 e
 f
 ```
-
+***
+**.pop**
+```
+a = [ "a", "b", "c", "d" ]
+a.pop     #=> "d"
+a.pop(2)  #=> ["b", "c"]
+puts a    #=> ["a"]
+```
+***
+.length
+```
+puts "Length of \"a\" is #{a.length}"  #=> Length of "a" is 5
+puts [ 1, 2, 3, 4, 5 ].length          #=> 5
+```
 ***
 # Challenge
 Try the following methods at least once either on a separate Ruby file or on irb.
