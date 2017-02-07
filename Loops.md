@@ -45,6 +45,7 @@ Inside the loop i = 3
 Inside the loop i = 4
 $i is not 3
 ```
+***
 ### For Loop
 ```
 for i in 0..5
