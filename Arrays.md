@@ -209,10 +209,29 @@ digits = Array(0..9)
 puts "#{digits}"                          #=> [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
 ***
+**.sort**
+```
+a = [ "d", "a", "e", "c", "b" ]
+
+puts a.sort                     #=> a
+                                    b
+                                    c
+                                    d
+                                    e
+```
+***
+**.slice**
+```
+a = [ "a", "b", "c" ]
+puts a.slice(1)     #=> b
+puts a.slice(-1)    #=> c
+puts a.slice(100)   #=> nil
+```
+***
+**.insert**
+```
+
+```
+***
 [Learn more about Array](http://www.tutorialspoint.com/ruby/ruby_arrays.htm)
 ***
-```
-.sort
-.slice
-.insert
-```
