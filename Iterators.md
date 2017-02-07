@@ -43,7 +43,7 @@ puts (1..4).map { "cat" }      #=> cat
                                    cat
 ```
 ***
-### `.detect/.find`    
+### `.detect` or `.find`    
 _-> enumerator; returns the first for which block is not false._
 ```
 puts (1..10).detect { |i| i %5 == 0 and i % 7 == 0 }  #=> nil
