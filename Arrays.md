@@ -186,6 +186,9 @@ puts "The value of index 6 is: #{num}"   #=> The value of index 6 is: 6
 ***
 ```
 names = Array.new
+puts names.size   #=>  0
+puts names.length #=>  0
+
 names = Array.new(20)
 puts names.size   #=>  20
 puts names.length #=>  20
