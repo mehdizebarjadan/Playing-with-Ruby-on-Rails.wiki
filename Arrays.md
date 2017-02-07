@@ -1,13 +1,13 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [Fundamentals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals) > Arrays
 
 [ [+] ](https://ruby-doc.org/core-2.2.2/Array.html) [Array documentation](https://ruby-doc.org/core-2.2.2/Array.html)
-
+***
 ```
 a = ["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy"]
 b = [5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
 c = ["Mehdi", 9]
 ```
-***
+
 Returns the first value or 0th index of the array
 ```
 puts a[0] #=> Mehdi
