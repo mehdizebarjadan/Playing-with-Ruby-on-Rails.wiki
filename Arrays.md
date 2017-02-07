@@ -40,18 +40,18 @@ Remedy
 10
 ```
 ***
-Convert to string
+**Convert to string**
 ```
 x = a+b
 puts x.to_s #=> ["Mehdi", "Eddie", "Kennedy", "Teddy", "Remedy", 5, 6, 9, 3, 1, 2, 4, 7, 8, 9, 10]
 ```
 ***
-.class
+**.class**
 ```
 puts b.class #=> Array
 ```
 ***
-.shuffle
+**.shuffle**
 ```
 puts a.shuffle
 ```
@@ -63,12 +63,12 @@ Mehdi
 Teddy
 Kennedy
 ```
-.join
+**.join**
 ```
 puts a.shuffle.join(", ") #=> Eddie, Teddy, Kennedy, Mehdi, Remedy
 ```
 ***
-.delete
+**.delete**
 ```
 a.delete("Mehdi")
 puts a
@@ -81,7 +81,7 @@ Teddy
 Remedy
 ```
 ***
-.push
+**.push**
 ```
 a = [ "a", "b", "c" ]
 puts a.push("d", "e", "f")
