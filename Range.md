@@ -29,5 +29,5 @@ puts (10...20).size	 #=> 10
 ```
 ***
 
-`.member?(val)` 
+### `.member?(val)`    
 _-> true or false. same as **`.include`**_
