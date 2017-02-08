@@ -1,8 +1,6 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > Ruby
 [🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails)    
 
-![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
-
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Intro) [**Intro**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Intro)   
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)[**Fundamentals**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)     
 [ [+] ]()[**OOP**]()
