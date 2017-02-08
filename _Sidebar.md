@@ -16,6 +16,7 @@
 * [Range](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Range)
 * [Hashes](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Hashes)
 * [Blocks](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Blocks)
+* [Modules](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Modules)
 
 **OOP**
 
