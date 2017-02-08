@@ -15,7 +15,7 @@ We use a module to group together a collection of variables and methods (very si
 ### Printer Module
 Let's create our own module and include it within the String class and the Array class.    
 
-**`module_practice/printer_module.rb`**
+>**module_practice/printer_module.rb**
 ```
 module Printer
   def print_each_element
@@ -25,9 +25,10 @@ module Printer
   end
 end
 ```
+
 We are including this module into the Array class and the String class so that its instances can be sent:   
    
-**`module_practice/main.rb`**
+>**module_practice/main.rb**
 ```
 require_relative 'printer_module'
 class Array
@@ -39,6 +40,7 @@ end
 [1,2,3].print_each_element
 "hello".print_each_element
 ```
+
 We could have used a Printer class and have Array and String inherit from it so that the methods are available, but it makes more sense to include a module because a Printer is not really related to an Array or a String.
 
 #Enumerable
