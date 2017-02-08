@@ -4,8 +4,5 @@
 
 ## Welcome to Ruby on Rails
 
-The Ruby on Rails split up into two main sections: 
-
-* [Ruby language](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)   
-* [Rails framework](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
+The Ruby on Rails split up into two main sections: [Ruby language](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) , [Rails framework](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
 
