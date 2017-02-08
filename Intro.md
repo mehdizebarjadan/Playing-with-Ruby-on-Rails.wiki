@@ -3,7 +3,7 @@
 
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
-[ [-] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) [**Intro**]   
+[ [-] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) [**Intro**]()   
 * [Installation](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Installation)   
 
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)[**Fundamentals**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)     
