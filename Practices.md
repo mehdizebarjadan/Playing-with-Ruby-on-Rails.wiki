@@ -1,3 +1,7 @@
+# Basic 13
+[Print 1-255]()
+
+
 ##Print 1-255
 Write a program (sets of instructions) that would print all 
 the numbers from 1 to 255.
@@ -12,4 +16,29 @@ for i in a..b
   print "#{i}\n"
   puts "This is the end.\n\n" if i==b
 end
+```
+
+### Solution 2
+Using "While" loop
+```
+$i = a = 1
+$num = b = 15
+begin
+  puts "Printing numbers between #{$i} and #{$num}" if $i==a
+  puts "#{$i}"
+  $i +=1
+  puts "This is the end." if $i==b+1
+end while $i <= $num
+```
+
+### Solution 3
+Using an Array Populated with a Range
+```
+a = 1
+b = 15
+(a..b).each {|n| print n, ' ' }
+```
+```
+a = (0..15).to_a
+a.values_at(* a.each_index.select {|n| print n , ' ' unless n == 0} ).to_s
 ```
