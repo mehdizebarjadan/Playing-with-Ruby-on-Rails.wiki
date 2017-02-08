@@ -3,5 +3,5 @@
 
 [ [+] ]() [**Rails**]()   
 [ [+] ]()[**Test Driven Development (TDD)**]()    
-`process: write the tests, make it pass, refactor, and repeat.`     
+_**process:** write the tests, make it pass, refactor, and repeat._     
 
