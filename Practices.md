@@ -10,7 +10,7 @@ the numbers from 1 to 255.
 Using "For" loop
 ```
 a = 1
-b = 15
+b = 255
 for i in a..b
   puts "Numbers between #{a} and #{b}" if i==a
   print "#{i}\n"
@@ -22,7 +22,7 @@ end
 Using "While" loop
 ```
 $i = a = 1
-$num = b = 15
+$num = b = 255
 begin
   puts "Printing numbers between #{$i} and #{$num}" if $i==a
   puts "#{$i}"
@@ -35,10 +35,10 @@ end while $i <= $num
 Using an Array Populated with a Range
 ```
 a = 1
-b = 15
+b = 255
 (a..b).each {|n| print n, ' ' }
 ```
 ```
-a = (0..15).to_a
+a = (0..255).to_a
 a.values_at(* a.each_index.select {|n| print n , ' ' unless n == 0} ).to_s
 ```
