@@ -4,9 +4,7 @@
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby.png)
 
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Intro) [**Intro**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Intro)   
-[ [-] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)[**Fundamentals**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)     
-[ [+] ]()[**OOP**]()
-
+[ [-] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) **Fundamentals** 
 * [Basics](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Basics)
 * [Puts](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Puts)
 * [Strings](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Strings)
@@ -17,4 +15,6 @@
 * [Range](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Range)
 * [Hashes](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Hashes)
 * [Blocks](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Blocks)
-* [Modules](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Modules)
+* [Modules](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Modules)    
+
+[ [+] ]()[**OOP**]()
