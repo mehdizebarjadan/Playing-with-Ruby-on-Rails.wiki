@@ -4,7 +4,7 @@
 # [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language)
 
 [**Intro**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Intro)   
-[**Fundamentals**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)
+[**Fundamentals**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)   
 [**OOP**]()
 
 ![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Rails.png)   
