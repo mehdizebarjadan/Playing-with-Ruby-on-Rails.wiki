@@ -42,3 +42,28 @@ b = 255
 a = (0..255).to_a
 a.values_at(* a.each_index.select {|n| print n , ' ' unless n == 0} ).to_s
 ```
+
+### Solution 4
+
+```
+1.upto(255) { |i| puts i  }
+```
+
+### Solution 5
+
+```
+class Arr
+  def initialize(min, max)
+    # Instance variables
+    @min = min
+    @max = max
+  end
+
+  def all
+    (@min..@max).each {|n| puts n  }
+  end
+end
+
+test = Arr.new(1,255)
+test.all
+```
