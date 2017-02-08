@@ -13,7 +13,9 @@ Instance methods appear as methods in a class when the module is included, modul
 We use a module to group together a collection of variables and methods (very similar to a class). However, we should use a module if it is meant to be included within a class and we should use a class if we are going to instantiate something. What does it mean by including a module?
 
 ### Printer Module
-Let's create our own module and include it within the String class and the Array class. Go ahead and create a new directory called **mod_prac** and create a new file called **printer_module.rb** with the following contents:
+Let's create our own module and include it within the String class and the Array class.    
+
+**`module_practice/printer_module.rb`**
 ```
 module Printer
   def print_each_element
@@ -23,7 +25,9 @@ module Printer
   end
 end
 ```
-Now, let's create another Ruby file called **main.rb** with the contents below. We are including this module into the Array class and the String class so that its instances can be sent:
+We are including this module into the Array class and the String class so that its instances can be sent:   
+   
+**`module_practice/main.rb`**
 ```
 require_relative 'printer_module'
 class Array
