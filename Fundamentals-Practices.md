@@ -573,10 +573,18 @@ Write a program that creates an array 'Y' that contains all the
 odd numbers between 1 to 255. When the program is done, 'y'
 should have the value of [1, 3, 5, 7, ... 255].
 
-### Solution 
+### Solution 1
 
 ```
 puts y = (1..255).select(&:odd?)
+```
+
+### Solution 2
+
+```
+y = ('1'..'255').to_a
+y = y.values_at(* y.each_index.select {|i| i.even?}).to_s
+puts y
 ```
 
 ***
@@ -588,7 +596,76 @@ For example, if array = [1, 3, 5, 7] and y = 3, after your
 program is run it will print 2 (since there are two values in
 the array that are greater than 3).
 
-### Solution 
+### Solution 1
+
+```
+array = [1, 3, 5, 7, 2, 9] 
+y = 3
+a = 0
+count = 0
+for i in a...array.length
+	count += 1 if array[i] > y	
+end
+puts "numbers greater #{y} is #{count}"
+```
+
+### Solution 2
+
+```
+array = [1, 3, 5, 7]
+i = 0
+y = 3
+count = 0
+begin
+	count += 1 if array[i] > y	
+	i += 1
+end while i < array.length
+puts "numbers greater #{y} is #{count}"
+```
+
+### Solution 3
+
+```
+array = [1, 3, 5, 7]
+count = 0
+y = 3
+array.each{|n| count += 1 if n > y}
+puts "numbers greater #{y} is #{count}"
+```
+
+### Solution 4
+
+```
+array = [1, 3, 5, 7]
+count = 0
+y = 3
+array.length.times do |i|
+  count += 1 if array[i] > y
+end
+puts "numbers greater #{y} is #{count}"
+```
+
+### Solution 5
+
+```
+array = [1, 3, 5, 7]
+count = 0
+y = 3
+0.upto(array.length-1) { |i| count += 1 if array[i] > y }
+puts "numbers greater #{y} is #{count}"
+```
+
+### Solution 6
+
+```
+array = [1, 3, 5, 7]
+count = 0
+y = 3
+(0..array.length-1).step(1) { |i| count += 1 if array[i] > y}
+puts "numbers greater #{y} is #{count}"
+```
+
+### Solution 7
 
 ```
 array = [1, 3, 5, 7]
