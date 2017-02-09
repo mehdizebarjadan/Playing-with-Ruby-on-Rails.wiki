@@ -761,7 +761,67 @@ replaces any negative number with the value of 0.  When the
 program is done, x should have no negative values, say
 [1, 5, 10, 0].
 
-### Solution 
+
+### Solution 1
+
+using For loop 
+```
+array = [1, 5, 10, -2] 
+for i in 0...array.length
+	array[i] = 0 if array[i] < 0 
+end
+puts "Eliminate Negative Numbers #{array}"
+```
+
+### Solution 2
+
+Using While loop
+```
+array = [1, 5, 10, -2]
+i = 0
+begin
+array[i] = 0 if array[i] < 0
+	i += 1
+end while i < array.length
+puts "Eliminate Negative Numbers #{array}"
+```
+
+### Solution 3
+
+```
+array = [1, 5, 10, -2] 
+i = 0
+array.each{|n| array[i] = 0 if array[i] < 0 ; i += 1}
+puts "Eliminate Negative Numbers #{array}"
+```
+
+### Solution 4
+
+```
+array = [1, 5, 10, -2] 
+array.length.times do |i|
+	array[i] = 0 if array[i] < 0
+end
+puts "Eliminate Negative Numbers #{array}"
+```
+
+### Solution 5
+
+```
+array = [1, 5, 10, -2] 
+0.upto(array.length-1) { |i| array[i] = 0 if array[i] < 0 }
+puts "Eliminate Negative Numbers #{array}"
+```
+
+### Solution 6
+
+```
+array = [1, 5, 10, -2] 
+(0..array.length-1).step(1) {|i| array[i] = 0 if array[i] < 0}
+puts "Eliminate Negative Numbers #{array}"
+```
+
+### Solution 7
 
 ```
 x = [1, 5, 10, -2]
