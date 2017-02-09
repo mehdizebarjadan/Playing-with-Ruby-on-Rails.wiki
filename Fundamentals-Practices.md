@@ -906,7 +906,16 @@ shifts each number by one to the front.  For example, when the
 program is done, an x of [1, 5, 10, 7, -2] should become
 [5, 10, 7, -2, 0].
 
-### Solution 
+### Solution 1
+
+```
+array = [1, 5, 10, 7, -2]
+array.shift
+array.push(0)
+puts "#{array}"
+```
+
+### Solution 2
 
 ```
 x = [1, 5, 10, 7, -2]
