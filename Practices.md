@@ -207,6 +207,8 @@ def odds(x=1)
   puts x
   odds(x+2) if x < 255
 end
+
+odds
 ```
 
 ### Solution 11
