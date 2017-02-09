@@ -405,7 +405,14 @@ array, and the average of the values in the array.
 ### Solution 1
 
 ```
-
+x = [1, 5, 10, -2]
+max = x[0]
+min = x[0]
+x.each { |x| max=x if x>max }
+x.each { |x| min=x if x<min }
+puts "Max = #{max}"
+puts "Min = #{min}"
+puts "Average = #{x.reduce(:+) / x.size.to_f} "
 ```
 
 ***
@@ -419,19 +426,25 @@ program is done, an x of [1, 5, 10, 7, -2] should become
 ### Solution 1
 
 ```
-
+x = [1, 5, 10, 7, -2]
+counter = 0
+x.each { x[counter] = x[counter+=1] }
+x[x.size-1] = 0
+puts x
 ```
 
 ***
 
 ## Number to string
 Write a program that takes an array of numbers and replaces any
-negative number with the string 'Dojo'.  For example, if array x
+negative number with the string 'Mehdi'.  For example, if array x
 is initially [-1, -3, 2] after your program is done that array
-should be ['Dojo', 'Dojo', 2].
+should be ['Mehdi', 'Mehdi', 2].
 
 ### Solution 1
 
 ```
-
+x = [-1, -3, 2]
+x.each { |x| if x>0 then puts x else puts 'Mehdi' end }
+# x.each { |x| x>0 ? (puts x) : (puts 'Mehdi') }
 ```
