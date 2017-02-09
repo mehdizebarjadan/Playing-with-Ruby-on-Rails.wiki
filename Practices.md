@@ -15,7 +15,7 @@
 * [Shifting the values in the array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#shifting-the-values-in-the-array)  
 * [Number to string](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#number-to-string)  
 
-# Puzzles
+# [Puzzles](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#puzzles-1)
 
 
 ***  
