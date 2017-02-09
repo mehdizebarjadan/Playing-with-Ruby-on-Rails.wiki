@@ -459,6 +459,7 @@ x.each { |x| if x>0 then puts x else puts 'Mehdi' end }
 ## Puzzles
 * Create an array with the following values: 3,5,1,2,7,9,8,13,25,32. Print the sum of all numbers in the array. Also have the function return an array that only include numbers that are greater than 10 (E.g. when you pass the array above, it should return an array with the values of 13,25,32 - hint: use reject or find_all method)
 
+### Solution
 ```
 # Create an array with the following values: 3,5,1,2,7,9,8,13,25,32. 
 numbers_array = [3,5,1,2,7,9,8,13,25,32]
@@ -472,6 +473,8 @@ puts numbers_array.reject { |number| number < 10 }
 ```
 
 * Create an array with the following values: John, KB, Oliver, Cory, Matthew, Christopher. Shuffle the array and print the name of each person. Have the program also return an array with names that are longer than 5 characters.
+
+### Solution
 ```
 # Create an array with the following values: John, KB, Oliver, Cory, Matthew, Christopher. 
 persons_array = ["John", "KB", "Oliver", "Cory", "Matthew"]
@@ -484,6 +487,8 @@ persons_array.each { |person| puts person if person.length > 5}
 ```
 
 * Create an array that contains all 26 letters in the alphabet (this array must have 26 values). Shuffle the array and display the last letter of the array. Have it also display the first letter of the array. If the first letter in the array is a vowel, have it display a message
+
+### Solution
 ```
 # Create an array that contains all 26 letters in the alphabet (this array must have 26 values). 
 letters_array = Array("a".."z")
@@ -500,6 +505,8 @@ puts ["a","e","i","o","u"].include?(shuffled_letters.first) ? shuffled_letters.f
 ```
 
 * Generate an array with 10 random numbers between 55-100 and have it be sorted (showing the smallest number in the beginning). Display all the numbers in the arrays. Next, display the minimum value in the array as well as the maximum value.
+
+### Solution
 ```
 # Generate an array with 10 random numbers between 55-100.
 random_array = Array.new
@@ -518,6 +525,8 @@ puts random_array.min
 ```
 
 * Create a random string that is 5 characters long (hint: (65+rand(26)).chr returns a random character)
+
+### Solution
 ```
 # Create a random string that is 5 characters long (hint: (65+rand(26)).chr returns a random character; use a map function and a range to do this).
 print string_array = (1..5).map{ rand(65..90).chr }.join
@@ -530,6 +539,8 @@ puts
 ```
 
 * Generate an array with 10 random strings that are each 5 characters long
+
+### Solution
 ```
 # Generate an array with 10 random strings that are each 5 characters long
 string_array = Array.new
@@ -559,4 +570,25 @@ The name is 'Michael Choi'
 The name is 'John Supsupin'
 The name is 'KB Tonel'
 ...
+```
+
+### Solution
+```
+# Create hashes containing key-value pair of first_name and last_name and save it in a variable
+a = {:first_name => "Michael", :last_name => "Choi"}
+b = {:first_name => "John", :last_name => "Supsupin"}
+c = {:first_name => "KB", :last_name => "Tonel"}
+d = {:first_name => "Jessie", :last_name => "De Leon"}
+e = {:first_name => "Jaybee", :last_name => "Balog"}
+
+# Put the variables as values in an array
+names = [a, b, c, d, e]
+
+# Count and display how many names are there in the array 
+puts "You got " + names.count.to_s + " names in the 'names' array"
+
+# Loop through the values of the array
+names.each { |name|
+	puts "The name is "	+ name.values.join(" ")
+}
 ```
