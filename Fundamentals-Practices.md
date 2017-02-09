@@ -683,7 +683,70 @@ Given any array x, say [1, 5, 10, -2], create an algorithm
 by itself.  When the program is done, the array x should have
 values that have been squared, say [1, 25, 100, 4].
 
-### Solution 
+### Solution 1
+
+using For loop
+```
+array = [1, 5, 10, -2] 
+for i in 0...array.length
+	array[i] = array[i] * array[i]
+end
+puts "Square the values are #{array}"
+```
+
+### Solution 2
+
+Using While loop
+```
+array = [1, 5, 10, -2]
+i = 0
+begin
+	array[i] = array[i] * array[i]
+	i += 1
+end while i < array.length
+puts "Square the values are #{array}"
+```
+
+### Solution 3
+
+```
+array = [1, 5, 10, -2] 
+i = 0
+array.each{|n| 
+	n=(n * n);
+	array[i] = n
+	i += 1
+}
+puts "Square the values are #{array}"
+```
+
+### Solution 4
+
+```
+array = [1, 5, 10, -2] 
+array.length.times do |n|
+	array[n]=(array[n] * array[n])
+end
+puts "Square the values are #{array}"
+```
+
+### Solution 5
+
+```
+array = [1, 5, 10, -2] 
+0.upto(array.length-1) { |n| array[n]=(array[n] * array[n]) }
+puts "Square the values are #{array}"
+```
+
+### Solution 6
+
+```
+array = [1, 5, 10, -2] 
+(0..array.length-1).step(1) {|n| array[n]=(array[n] * array[n])}
+puts "Square the values are #{array}"
+```
+
+### Solution 7
 
 ```
 x = [1, 5, 10, -2]
