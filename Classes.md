@@ -16,6 +16,7 @@ In Ruby, we can always reopen classes and add the changes. If we use the class k
 ```
 user1 = User.new
 user2 = User.new
-
+```
+```
 user1 == user2   # => false
 ```
