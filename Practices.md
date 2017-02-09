@@ -8,7 +8,7 @@
 * [Array with Odd Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#array-with-odd-numbers)  
 * [Greater Than y](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#greater-than-y)  
 * [Square the values](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#square-the-values)  
-* [Eliminate Negative Numbers]()  
+* [Eliminate Negative Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#eliminate-negative-numbers)  
 * []()  
 * []()  
 * []()  
