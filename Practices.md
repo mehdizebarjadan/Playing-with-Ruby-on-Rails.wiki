@@ -108,8 +108,43 @@ the odd numbers from 1 to 255.
 ### Solution 1
 Populate an Array with a Range
 ```
-a = ('1'..'15').to_a
+a = ('1'..'255').to_a
 puts a.values_at(* a.each_index.select {|i| i.odd?}).to_s
 
 puts a.values_at(* a.each_index.select {|i| i.even?}).to_s
+```
+
+### Solution 2
+Using class
+```
+class Array
+  def initialize(min, max)
+    # Instance variables
+    @min = min
+    @max = max
+  end
+
+  def all
+    (@min..@max).each {|n| puts n  }
+  end
+
+  def odd_values
+    for i in @min..@max
+      puts i if i%2 !=0
+    end
+    #!!! self.values_at(* self.each_index.select {|i| i.odd?})
+  end
+
+  def even_values
+    for i in @min..@max
+      puts i if i%2 ==0
+    end
+    #!!! self.values_at(* self.each_index.select {|i| i.even?})
+  end
+end
+
+test = Array.new(1,255)
+test.odd_values
+test.even_values
+test.all
 ```
