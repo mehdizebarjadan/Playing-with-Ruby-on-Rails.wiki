@@ -34,3 +34,29 @@ Begins with @@ and must be initialized before being used in methods. Class varia
 ### Global Variable
 Begins with $ and has a default value of _nil_. Avoid using this, if possible, since it is available everywhere.
 
+# Class Example
+```
+class PizzaPizza 
+  @@no_of_branches = 0 
+  def initialize(id, name, address) 
+    @branch_id = id 
+    @branch_name = name 
+    @branch_address = address 
+    @@no_of_branches += 1 
+    puts "\nCreated branch #{@@no_of_branches}" 
+  end 
+  def hello 
+    puts "Hello PizzaPizza!" 
+  end 
+  def displayAll 
+    puts "Branch ID: %d" % @branch_id 
+    puts "Branch Name: %s" % @branch_name 
+    puts "Branch Address: %s" % @branch_address 
+  end 
+end 
+# now using above class to create objects 
+branch = PizzaPizza.new(29, "Toronto PizzaPizza", "Steels ON") 
+branch.displayAll 
+branch2 = PizzaPizza.new(80, "Downtown PizzaPizza", "Yonge ON") 
+branch2.displayAll
+```
