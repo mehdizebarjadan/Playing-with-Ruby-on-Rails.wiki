@@ -375,7 +375,8 @@ values that have been squared, say [1, 25, 100, 4].
 ### Solution 1
 
 ```
-
+x = [1, 5, 10, -2]
+x.each { |x| puts x*x }
 ```
 
 ***
