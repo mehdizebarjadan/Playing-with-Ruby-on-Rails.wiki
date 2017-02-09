@@ -20,3 +20,17 @@ user2 = User.new
 ```
 user1 == user2   # => false
 ```
+
+# Variables
+### Local Variable
+Defined in a method. Begins with a lowercase letter or _.
+
+### Instance Variable
+Begins with @ and has a default value of _nil_.
+
+### Class Variable
+Begins with @@ and must be initialized before being used in methods. Class variables are rarely used.
+
+### Global Variable
+Begins with $ and has a default value of _nil_. Avoid using this, if possible, since it is available everywhere.
+
