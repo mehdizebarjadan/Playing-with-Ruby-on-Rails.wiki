@@ -3,7 +3,7 @@
 * [Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
 * [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-sum)  
 * [Iterating through an array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#iterating-through-an-array)  
-* []()  
+* [Find Max]()  
 * []()  
 * []()  
 * []()  
@@ -293,6 +293,21 @@ is extremely important.
 X = [1,3,5,7,9,13]
 puts X
 X.each { |n| puts n }
+```
+
+***
+
+## Find Max
+Write a program (sets of instructions) that takes any array and
+prints the maximum value in the array. Your program should also
+work with a given array that has all negative numbers
+(e.g. [-3, -5, -7]), or even a mix of positive numbers, negative
+numbers and zero.
+
+### Solution 1
+
+```
+
 ```
 
 ***
