@@ -232,6 +232,7 @@ class OddNum < DelegateClass(Fixnum)
     value |= 1  # force it odd
     super(value)
   end
+  
   def succ
     # note that the delegated succ gets called when we call super
     # and the constructor forces it (up) to the next odd number
