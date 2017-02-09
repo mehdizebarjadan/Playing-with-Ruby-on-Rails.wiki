@@ -1,8 +1,10 @@
 # Basic 13
 * [Print 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-1-255)  
 * [Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
-***
-##Print 1-255
+    
+***  
+
+##Print 1-255  
 Write a program (sets of instructions) that would print all 
 the numbers from 1 to 255.
 
@@ -101,7 +103,9 @@ same thing, but passing the lambda around
 rec = lambda { |v,l| puts v; l.call(v+1,l) if v < 255 }
 rec.call(1,rec)
 ```
+
 ***
+
 ## Print odd numbers between 1-255   
 Write a program (sets of instructions) that would print all
 the odd numbers from 1 to 255.
