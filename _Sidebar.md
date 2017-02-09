@@ -7,7 +7,7 @@
 [**Fundamentals**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals)   
 [**OOP**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP)
 
-[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Rails.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)      
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Ruby_on_rails.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)      
 # [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
 
 **Rails**   
