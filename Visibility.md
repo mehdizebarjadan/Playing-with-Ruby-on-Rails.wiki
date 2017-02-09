@@ -20,5 +20,5 @@ class MyObj
   end
 end
 ```
-# if you inherite, the proteced method could use but private would not be accissible from inherit or outside the method
-# eg.: class spade < Heart 
+if you inherit, the protected method could use but private would not be accessible from inherit or outside the method
+eg.: class spade < Heart 
