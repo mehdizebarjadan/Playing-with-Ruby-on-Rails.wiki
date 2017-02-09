@@ -277,7 +277,7 @@ New number: 3 Sum: 6
 New Number: 255 Sum: ___.   
 Do NOT use an array to do this exercise.   
 
-### Solution 1
+### Solution 
 
 ```
 sum = 0
@@ -292,7 +292,7 @@ iterate through each member of the array and print each value on
 the screen.  Being able to loop through each member of the array
 is extremely important.
 
-### Solution 1
+### Solution 
 
 ```
 X = [1,3,5,7,9,13]
@@ -309,7 +309,7 @@ work with a given array that has all negative numbers
 (e.g. [-3, -5, -7]), or even a mix of positive numbers, negative
 numbers and zero.
 
-### Solution 1
+### Solution 
 
 ```
 negative_array = [-3, -5, -7]
@@ -329,7 +329,7 @@ come up with a simple base case and write instructions to solve
 that base case first, then test your instructions for other
 complicated cases. You can use a count function with this assignment.
 
-### Solution 1
+### Solution 
 
 ```
 average_array = [2, 10, 3]
@@ -344,7 +344,7 @@ Write a program that creates an array 'Y' that contains all the
 odd numbers between 1 to 255. When the program is done, 'y'
 should have the value of [1, 3, 5, 7, ... 255].
 
-### Solution 1
+### Solution 
 
 ```
 puts y = (1..255).select(&:odd?)
@@ -359,7 +359,7 @@ For example, if array = [1, 3, 5, 7] and y = 3, after your
 program is run it will print 2 (since there are two values in
 the array that are greater than 3).
 
-### Solution 1
+### Solution 
 
 ```
 array = [1, 3, 5, 7]
@@ -377,7 +377,7 @@ Given any array x, say [1, 5, 10, -2], create an algorithm
 by itself.  When the program is done, the array x should have
 values that have been squared, say [1, 25, 100, 4].
 
-### Solution 1
+### Solution 
 
 ```
 x = [1, 5, 10, -2]
@@ -392,7 +392,7 @@ replaces any negative number with the value of 0.  When the
 program is done, x should have no negative values, say
 [1, 5, 10, 0].
 
-### Solution 1
+### Solution 
 
 ```
 x = [1, 5, 10, -2]
@@ -407,7 +407,7 @@ Given any array x, say [1, 5, 10, -2], create an algorithm that
 prints the maximum number in the array, the minimum value in the
 array, and the average of the values in the array.
 
-### Solution 1
+### Solution 
 
 ```
 x = [1, 5, 10, -2]
@@ -428,7 +428,7 @@ shifts each number by one to the front.  For example, when the
 program is done, an x of [1, 5, 10, 7, -2] should become
 [5, 10, 7, -2, 0].
 
-### Solution 1
+### Solution 
 
 ```
 x = [1, 5, 10, 7, -2]
@@ -446,7 +446,7 @@ negative number with the string 'Mehdi'.  For example, if array x
 is initially [-1, -3, 2] after your program is done that array
 should be ['Mehdi', 'Mehdi', 2].
 
-### Solution 1
+### Solution 
 
 ```
 x = [-1, -3, 2]
