@@ -2,26 +2,26 @@
 
 # [Basic 13](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#basic-13-1)
 * [Print 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#print-1-255)  
-* [Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
-* [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-sum)  
-* [Iterating through an array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#iterating-through-an-array)  
-* [Find Max](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#find-max)  
-* [Get Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#get-average)  
-* [Array with Odd Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#array-with-odd-numbers)  
-* [Greater Than y](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#greater-than-y)  
-* [Square the values](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#square-the-values)  
-* [Eliminate Negative Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#eliminate-negative-numbers)  
-* [Max, Min, and Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#max-min-and-average)  
-* [Shifting the values in the array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#shifting-the-values-in-the-array)  
-* [Number to string](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#number-to-string)  
+* [Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#print-odd-numbers-between-1-255)
+* [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#print-sum)  
+* [Iterating through an array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#iterating-through-an-array)  
+* [Find Max](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#find-max)  
+* [Get Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#get-average)  
+* [Array with Odd Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#array-with-odd-numbers)  
+* [Greater Than y](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#greater-than-y)  
+* [Square the values](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#square-the-values)  
+* [Eliminate Negative Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#eliminate-negative-numbers)  
+* [Max, Min, and Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#max-min-and-average)  
+* [Shifting the values in the array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#shifting-the-values-in-the-array)  
+* [Number to string](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#number-to-string)  
 
-# [Puzzles](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#puzzles-1)
+# [Puzzles](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#puzzles-1)
 
-# [Names](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#names-1)
+# [Names](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#names-1)
 
-# [Enumerable module](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#build-a-simple-version-of-the-enumerable-module)
+# [Enumerable module](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#build-a-simple-version-of-the-enumerable-module)
 
-[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
  
 ## Basic 13
 
