@@ -290,7 +290,9 @@ is extremely important.
 ### Solution 1
 
 ```
-
+X = [1,3,5,7,9,13]
+puts X
+X.each { |n| puts n }
 ```
 
 ***
