@@ -9,9 +9,9 @@
 * [Greater Than y](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#greater-than-y)  
 * [Square the values](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#square-the-values)  
 * [Eliminate Negative Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#eliminate-negative-numbers)  
-* []()  
-* []()  
-* []()  
+* [Max, Min, and Average]()  
+* [Shifting the values in the array]()  
+* [Number to string]()  
 
 ***  
 
@@ -396,3 +396,14 @@ x.each { |x| if x>0 then puts x else puts 0 end }
 ```
 
 ***
+
+## Max, Min, and Average
+
+***
+
+## Shifting the values in the array
+
+***
+
+## Number to string
+
