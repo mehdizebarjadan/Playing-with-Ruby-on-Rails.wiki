@@ -19,6 +19,7 @@
 
 # [Names](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#names-1)
 
+# [Enumerable module]()
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/web_ruby.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)
  
@@ -595,4 +596,25 @@ puts "You got " + names.count.to_s + " names in the 'names' array"
 names.each { |name|
 	puts "The name is "	+ name.values.join(" ")
 }
+```
+
+***
+
+### Build a simple version of the Enumerable module 
+The most important method in the Enumerable module is the `each` method. Once the `each` method is implemented, we can use that method to implement all of the other methods in the module. We are going to do the same by creating our own `my_each` method first. Then we can use this method to implement other magical methods in this module    
+
+**my_enumerable.rb**
+```
+module MyEnumerable
+	def my_each
+		for i in 0..self.length-1
+			puts self[i]
+		end
+	end
+end
+
+class Array
+	include MyEnumerable
+end
+[1,2,3,4].my_each { |i| puts i} #prints 1 2 3 4 in the terminal
 ```
