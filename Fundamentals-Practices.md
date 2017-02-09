@@ -21,7 +21,7 @@
 
 # [Enumerable module](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#build-a-simple-version-of-the-enumerable-module)
 
-[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby-on-rail1.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)
  
 ## Basic 13
 
