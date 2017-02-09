@@ -104,3 +104,11 @@ rec.call(1,rec)
 ## Print odd numbers between 1-255   
 Write a program (sets of instructions) that would print all
 the odd numbers from 1 to 255.
+
+### Solution 1
+Populate an Array with a Range
+```
+a = ('1'..'15').to_a
+puts a.values_at(* a.each_index.select {|i| i.even?}).to_s
+puts a.values_at(* a.each_index.select {|i| i.odd?}).to_s
+```
