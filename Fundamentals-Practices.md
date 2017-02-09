@@ -836,7 +836,56 @@ Given any array x, say [1, 5, 10, -2], create an algorithm that
 prints the maximum number in the array, the minimum value in the
 array, and the average of the values in the array.
 
-### Solution 
+### Solution 1
+
+```
+array = [1, 5, 10, -2] 
+sumNo = 0
+maxNo = array[0]
+minNo = array[0]
+for i in 0...array.length
+	sumNo += array[i-1].to_f
+	if array[i].to_i > maxNo
+		maxNo = array[i]
+	end
+	if array[i].to_i < minNo
+		minNo = array[i]
+	end
+end
+puts "Average: #{sumNo / array.length}"
+puts "Min: #{minNo}"
+puts "Max: #{maxNo}"
+```
+
+### Solution 2
+
+```
+class MaxMinAvgArray
+  def MaxMinMethod()
+    array = [1, 5, 10, -2]
+    maxNo = array[0]
+    minNo = array[0]
+    sumNo = 0
+    for i in 1..array.length
+    	sumNo += array[i-1].to_f
+		if array[i].to_i > maxNo
+		maxNo = array[i]
+		end
+		if array[i].to_i < minNo
+		minNo = array[i]
+		end
+    end
+    puts "Average no. in the given array: #{sumNo / array.length}"
+    puts "Maximum no. in the given array: " + maxNo.to_s
+    puts "Minimum no. in the given array: " + minNo.to_s
+  end
+end
+
+MaxiMinArrayObj = MaxMinAvgArray.new
+MaxiMinArrayObj.MaxMinMethod()
+```
+
+### Solution 3
 
 ```
 x = [1, 5, 10, -2]
