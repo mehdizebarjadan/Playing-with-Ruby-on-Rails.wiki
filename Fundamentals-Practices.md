@@ -359,7 +359,164 @@ work with a given array that has all negative numbers
 (e.g. [-3, -5, -7]), or even a mix of positive numbers, negative
 numbers and zero.
 
-### Solution 
+### Solution 1
+
+```
+class MaxMinArray
+  def MaxMinMethod()
+    array = [-3, -5, -7]
+    maxNo = array[0]
+    minNo = array[0]
+    # arrayLength = array.length
+    for i in 1..array.length
+      if array[i].to_i > maxNo
+        maxNo = array[i]
+      end
+      if array[i].to_i < minNo
+        minNo = array[i]
+      end
+    end
+    puts "Maximum no. in the given array: " + maxNo.to_s
+    puts "Minimum no. in the given array: " + minNo.to_s
+  end
+end
+
+MaxiMinArrayObj = MaxMinArray.new
+MaxiMinArrayObj.MaxMinMethod()
+```
+
+### Solution 2
+
+```
+class MinMax
+def self.min_function(array=[])
+    puts "my array is the following #{array}"
+    puts "the length of the array is #{array.length}"
+    it = 0
+    while array.length > 1
+        array.fetch(it).to_i > array.fetch(it-1).to_i ? array.delete_at(it) : array.delete_at(it-1)
+        it = array.length-1
+    end
+    puts array[0]
+end
+def self.max_function(array=[])
+    puts "my array is the following #{array}"
+    puts "the length of the array is #{array.length}"
+    it = 0
+    while array.length > 1
+        array.fetch(it).to_i < array.fetch(it-1).to_i ? array.delete_at(it) : array.delete_at(it-1)
+        it = array.length-1
+    end
+    puts array[0]
+end
+end
+MinMax.min_function([18, 19, -17, 0, -3])
+MinMax.max_function([18, 19, -17, 0, -3])
+```
+
+### Solution 3
+
+```
+array = [18, 19, -17, 0, -3, nil].compact
+
+min, max = nil, nil
+array.each do |element|
+  min = element if min.nil? || element < min
+  max = element if max.nil? || max < element
+end
+
+puts ["Minimum = #{min}","Maximum = #{max}"].to_s
+```
+
+### Solution 4
+
+```
+def bubble_sort(array)
+  n = array.length
+  loop do
+    swapped = false
+
+    (n-1).times do |i|
+      if array[i] > array[i+1]
+        array[i], array[i+1] = array[i+1], array[i]
+        swapped = true
+      end
+    end
+
+    break if not swapped
+  end
+
+  array
+end
+ a =[18, 19, -17, 0, -3, nil].compact
+ puts bubble_sort(a)
+```
+
+### Solution 5
+
+```
+ def mergesort(array)
+  def merge(left_sorted, right_sorted)
+    res = []
+    l = 0
+    r = 0
+
+    loop do
+      break if r >= right_sorted.length and l >= left_sorted.length
+
+      if r >= right_sorted.length or (l < left_sorted.length and left_sorted[l] < right_sorted[r])
+        res << left_sorted[l]
+        l += 1
+      else
+        res << right_sorted[r]
+        r += 1
+      end
+    end
+
+    return res
+  end
+
+  def mergesort_iter(array_sliced)
+    return array_sliced if array_sliced.length <= 1
+
+    mid = array_sliced.length/2 - 1
+    left_sorted = mergesort_iter(array_sliced[0..mid])
+    right_sorted = mergesort_iter(array_sliced[mid+1..-1])
+    return merge(left_sorted, right_sorted)
+  end
+
+  mergesort_iter(array)
+end
+
+a =[18, 19, -17, 0, -3, nil].compact
+ puts mergesort(a)
+```
+
+### Solution 6
+
+```
+def mark_sort(array)
+  array_max = array.max
+  array_min = array.min
+  markings = [0] * (array_max - array_min + 1)
+  array.each do |a|
+    markings[a - array_min] += 1
+  end
+
+  res = []
+  markings.length.times do |i|
+    markings[i].times do
+      res << i + array_min;
+    end
+  end
+
+  res
+end
+a =[18, 19, -17, 0, -3, nil].compact
+puts mark_sort(a)
+```
+
+### Solution 7
 
 ```
 negative_array = [-3, -5, -7]
@@ -368,7 +525,6 @@ puts negative_array.max
 new_array = [-3, -5, -7, 5, 0, -2, 3]
 puts new_array.max
 ```
-
 ***
 
 ### Get Average
