@@ -10,7 +10,7 @@
 * [Square the values](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#square-the-values)  
 * [Eliminate Negative Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#eliminate-negative-numbers)  
 * [Max, Min, and Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#max-min-and-average)  
-* [Shifting the values in the array]()  
+* [Shifting the values in the array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#shifting-the-values-in-the-array)  
 * [Number to string]()  
 
 ***  
