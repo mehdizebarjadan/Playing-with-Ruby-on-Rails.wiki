@@ -21,4 +21,6 @@ class MyObj
 end
 ```
 if you inherit, the protected method could use but private would not be accessible from inherit or outside the method
+```
 eg.: class spade < Heart 
+```
