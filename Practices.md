@@ -556,30 +556,30 @@ print string_array
 ## Names
 Consider the following codes
 ```
-a = {:first_name => "Michael", :last_name => "Choi"}
-b = {:first_name => "John", :last_name => "Supsupin"}
-c = {:first_name => "KB", :last_name => "Tonel"}
-d = {:first_name => "Jessie", :last_name => "De Leon"}
-e = {:first_name => "Jaybee", :last_name => "Balog"}
+a = {:first_name => "Mehdi", :last_name => "Zebarjadan"}
+b = {:first_name => "Hugh", :last_name => "Laurie"}
+c = {:first_name => "Jennifer", :last_name => "Morrison"}
+d = {:first_name => "Robert Sean", :last_name => "Leonard"}
+e = {:first_name => "Olivia", :last_name => "Wilde"}
 names = [a, b, c, d, e]
 ```
 Create a ruby script that goes over each name in the names array and prints something like below.
 ```
 You have 5 names in the 'names' array
-The name is 'Michael Choi'
-The name is 'John Supsupin'
-The name is 'KB Tonel'
+The name is 'Mehdi Zebarajadan'
+The name is 'Hugh Laurie'
+The name is 'Jennifer Morrison'
 ...
 ```
 
 ### Solution
 ```
 # Create hashes containing key-value pair of first_name and last_name and save it in a variable
-a = {:first_name => "Michael", :last_name => "Choi"}
-b = {:first_name => "John", :last_name => "Supsupin"}
-c = {:first_name => "KB", :last_name => "Tonel"}
-d = {:first_name => "Jessie", :last_name => "De Leon"}
-e = {:first_name => "Jaybee", :last_name => "Balog"}
+a = {:first_name => "Mehdi", :last_name => "Zebarjadan"}
+b = {:first_name => "Hugh", :last_name => "Laurie"}
+c = {:first_name => "Jennifer", :last_name => "Morrison"}
+d = {:first_name => "Robert Sean", :last_name => "Leonard"}
+e = {:first_name => "Olivia", :last_name => "Wilde"}
 
 # Put the variables as values in an array
 names = [a, b, c, d, e]
