@@ -20,7 +20,7 @@
 # [Names](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#names-1)
 
 
-[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Web.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Web_ruby.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)
  
 ## Basic 13
 
