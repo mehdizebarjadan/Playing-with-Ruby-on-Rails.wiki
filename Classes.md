@@ -2,4 +2,20 @@
 
 [ [+] ](https://ruby-doc.org/core-2.2.2/Class.html) [Class documentation](https://ruby-doc.org/core-2.2.2/Class.html)
 
-A class in Ruby always starts with the keyword class followed by the name of the class. The name should always be in initial capitals. 
+# Class   
+A class in Ruby always starts with the keyword `class` followed by the name of the class. The name should always be in initial capitals. 
+
+```
+class User
+end
+```
+In Ruby, we can always reopen classes and add the changes. If we use the class keyword and the class already exists, whatever we write will extend the current class. However, if the class doesn't exist it will just create a new class.
+
+
+### Create new instances of _**`User`**_   
+```
+user1 = User.new
+user2 = User.new
+
+user1 == user2   # => false
+```
