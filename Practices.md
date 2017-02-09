@@ -17,7 +17,7 @@
 
 # [Puzzles](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#puzzles-1)
 
-# [Names]()
+# [Names](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#names-1)
 ***  
 
 ##Print 1-255  
