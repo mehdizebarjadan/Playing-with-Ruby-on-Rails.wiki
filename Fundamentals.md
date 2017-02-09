@@ -14,5 +14,6 @@
 * [Hashes](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Hashes)
 * [Blocks](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Blocks)
 * [Modules](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Modules)  
-* [Practices](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)     
+* [Practices](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices)    
+ 
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP)[**OOP**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP)
