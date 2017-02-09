@@ -535,7 +535,30 @@ come up with a simple base case and write instructions to solve
 that base case first, then test your instructions for other
 complicated cases. You can use a count function with this assignment.
 
-### Solution 
+### Solution 1
+
+```
+a = [2, 10, 3, 16, 0 ]
+temp = 0
+for i in 0...a.count
+	temp += a[i].to_f
+end
+puts "The average of #{a} is #{temp/a.count}"
+puts "The average of #{a} is #{temp/a.size}"
+puts "The average of #{a} is #{temp/a.length}"
+```
+
+### Solution 2
+
+```
+a = [2, 10, 3 ]
+def average(sequence)  
+  sequence.inject(:+).to_f / sequence.length  
+end  
+puts "The average of #{a} is #{average(a)}"
+```
+
+### Solution 3
 
 ```
 average_array = [2, 10, 3]
