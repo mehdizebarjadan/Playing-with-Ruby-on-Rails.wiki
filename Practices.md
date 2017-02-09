@@ -76,3 +76,28 @@ test.all
   puts i
 end
 ```
+
+### Solution 7
+
+```
+(1..255).step(1) { |i| puts i}
+```
+
+### Solution 8
+
+```
+puts Array.new(255) { |i| i+1 }
+```
+
+### Solution 9
+a self referential recursive lambda 
+```
+lambda { me = lambda { |x| puts x; me.call(x+1) if x < 5 } ; me.call(1) }.call
+```
+
+### Solution 10
+same thing, but passing the lambda around
+```
+rec = lambda { |v,l| puts v; l.call(v+1,l) if v < 255 }
+rec.call(1,rec)
+```
