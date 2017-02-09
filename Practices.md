@@ -1,7 +1,7 @@
 # Basic 13
 * [Print 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-1-255)  
 * [Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
-    
+* [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
 ***  
 
 ##Print 1-255  
@@ -246,3 +246,17 @@ end
 
 (OddNum.new(1)..255).each { |i| puts i }
 ```
+
+***
+
+## Print Sum
+	Write a program that would print the numbers from 0 to 255 but
+	this time, it would also print the sum of the numbers that have
+	been printed so far. For example, your output should be something
+	like this:
+	New number: 0 Sum: 0
+	New number: 1 Sum: 1
+	New Number: 2 Sum: 3
+	New number: 3 Sum: 6
+	New Number: 255 Sum: ___.
+	Do NOT use an array to do this exercise.
