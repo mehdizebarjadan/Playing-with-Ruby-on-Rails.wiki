@@ -1,6 +1,6 @@
 # Basic 13
 [Print 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-1-255)  
-[Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices/_edit#print-odd-numbers-between-1-255)
+[Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
 
 ##Print 1-255
 Write a program (sets of instructions) that would print all 
