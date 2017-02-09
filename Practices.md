@@ -4,7 +4,7 @@
 * [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-sum)  
 * [Iterating through an array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#iterating-through-an-array)  
 * [Find Max](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#find-max)  
-* [Get Average]()  
+* [Get Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#get-average)  
 * []()  
 * []()  
 * []()  
