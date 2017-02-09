@@ -307,7 +307,11 @@ numbers and zero.
 ### Solution 1
 
 ```
+negative_array = [-3, -5, -7]
+puts negative_array.max
 
+new_array = [-3, -5, -7, 5, 0, -2, 3]
+puts new_array.max
 ```
 
 ***
