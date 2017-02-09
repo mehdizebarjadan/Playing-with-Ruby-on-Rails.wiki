@@ -5,7 +5,7 @@
 * [Iterating through an array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#iterating-through-an-array)  
 * [Find Max](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#find-max)  
 * [Get Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#get-average)  
-* []()  
+* [Array with Odd Numbers()  
 * []()  
 * []()  
 * []()  
@@ -330,6 +330,19 @@ complicated cases. You can use a count function with this assignment.
 average_array = [2, 10, 3]
 puts average_array.reduce(:+) / average_array.size
 # reduce(:+) will add all the numbers from the array
+```
+
+***
+
+## Array with Odd Numbers
+Write a program that creates an array 'Y' that contains all the
+odd numbers between 1 to 255. When the program is done, 'y'
+should have the value of [1, 3, 5, 7, ... 255].
+
+### Solution 1
+
+```
+puts y = (1..255).select(&:odd?)
 ```
 
 ***
