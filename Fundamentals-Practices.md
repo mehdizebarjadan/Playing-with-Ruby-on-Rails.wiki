@@ -1,7 +1,7 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [Fundamentals](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals) > Practices
 
-# [Basic 13](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#basic-13-1)
-* [Print 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-1-255)  
+# [Basic 13](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#basic-13-1)
+* [Print 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#print-1-255)  
 * [Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
 * [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-sum)  
 * [Iterating through an array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#iterating-through-an-array)  
