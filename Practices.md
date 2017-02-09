@@ -153,3 +153,93 @@ test.odd_values
 test.even_values
 test.all
 ```
+
+### Solution 3
+
+```
+256.times do |i|
+  next if i % 2 == 0
+  puts i
+end
+```
+
+### Solution 4
+
+```
+128.times { |i| puts i*2+1 }
+```
+
+### Solution 5
+
+```
+(1..255).step(2) { |i| puts i}
+```
+
+### Solution 6
+
+```
+1.upto(255) { |i| puts i  unless i[0].zero? }
+```
+
+### Solution 7
+
+```
+puts Array.new(128) { |i| i * 2 + 1 }
+```
+
+### Solution 8
+a self referential recursive lambda 
+```
+lambda { me = lambda { |x| puts x; me.call(x+2) if x < 255 } ; me.call(1) }.call
+```
+
+### Solution 9
+same thing, but passing the lambda around
+```
+rec = lambda { |v,l| puts v; l.call(v+2,l) if v < 255 }
+rec.call(-1,rec)
+```
+
+### Solution 10
+same recursive algorithm, but in method form
+```
+def odds(x=1)
+  puts x
+  odds(x+2) if x < 255
+end
+```
+
+### Solution 11
+
+```
+class Integer
+  def odd?
+    self[0].nonzero?
+  end
+end
+
+256.times { |i| puts i if i.odd? }
+```
+
+### Solution 12
+
+```
+require 'delegate'
+class OddNum < DelegateClass(Fixnum)
+  def initialize(value)
+    value |= 1  # force it odd
+    super(value)
+  end
+  def succ
+    # note that the delegated succ gets called when we call super
+    # and the constructor forces it (up) to the next odd number
+    OddNum.new(super)
+    # or
+    # OddNum.new(self + 1)  # still using the constructor's force to odd
+    # or
+    # OddNum.new(self + 2)  # being odd all on our own
+  end
+end
+
+(OddNum.new(1)..255).each { |i| puts i }
+```
