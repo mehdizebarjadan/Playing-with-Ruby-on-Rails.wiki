@@ -933,12 +933,22 @@ negative number with the string 'Mehdi'.  For example, if array x
 is initially [-1, -3, 2] after your program is done that array
 should be ['Mehdi', 'Mehdi', 2].
 
-### Solution 
+### Solution 1
 
 ```
 x = [-1, -3, 2]
 x.each { |x| if x>0 then puts x else puts 'Mehdi' end }
 # x.each { |x| x>0 ? (puts x) : (puts 'Mehdi') }
+```
+
+### Solution 2
+
+```
+array = [-1, -3, 2]
+for i in 1..array.length
+	 array[i-1] = "Dojo" if  array[i-1] < 0  	
+end
+puts "Negetive nomber to string: #{array}"
 ```
 
 ***
