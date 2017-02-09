@@ -4,7 +4,7 @@
 * [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-sum)  
 * [Iterating through an array](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#iterating-through-an-array)  
 * [Find Max](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#find-max)  
-* []()  
+* [Get Average]()  
 * []()  
 * []()  
 * []()  
@@ -312,6 +312,24 @@ puts negative_array.max
 
 new_array = [-3, -5, -7, 5, 0, -2, 3]
 puts new_array.max
+```
+
+***
+
+## Get Average
+Write a program that takes an array, and prints the AVERAGE of
+the values in the array. For example for an array [2, 10, 3],
+your program should print an average of 5. Again, make sure you
+come up with a simple base case and write instructions to solve
+that base case first, then test your instructions for other
+complicated cases. You can use a count function with this assignment.
+
+### Solution 1
+
+```
+average_array = [2, 10, 3]
+puts average_array.reduce(:+) / average_array.size
+# reduce(:+) will add all the numbers from the array
 ```
 
 ***
