@@ -10,7 +10,7 @@ The following are instance methods.
    end
  end
  something = MyClass.new
- something.some_method  # => "something"
+ something.some_method  #=> "something"
 ```
 If we want our **`User`** Class to say who this user is, we can declare it like the following:
 ```
