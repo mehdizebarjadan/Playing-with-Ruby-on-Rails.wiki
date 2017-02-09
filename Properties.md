@@ -33,8 +33,8 @@ end
 ```
 
 
-Initialize
-Often times, we want to initialize the instance variables while the object is being created. Yes, we can always do User.new and set the attributes with setter methods but Ruby provides us with an easier way of initializing instance variables. We can add an initialize method below so that we can instantiate objects with specific values.
+###Initialize   
+We can always do `User.new` and set the attributes with setter methods but Ruby provides us with an easier way of initializing instance variables. We can add an initialize method below so that we can instantiate objects with specific values.
 
 Instead of doing this...
 ```
