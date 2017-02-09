@@ -2,6 +2,16 @@
 * [Print 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-1-255)  
 * [Print odd numbers between 1-255](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-odd-numbers-between-1-255)
 * [Print Sum](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#print-sum)  
+* [Iterating through an array]()  
+* []()  
+* []()  
+* []()  
+* []()  
+* []()  
+* []()  
+* []()  
+* []()  
+* []()  
 
 ***  
 
@@ -261,9 +271,26 @@ New Number: 2 Sum: 3
 New number: 3 Sum: 6   
 New Number: 255 Sum: ___.   
 Do NOT use an array to do this exercise.   
+
 ### Solution 1
 
 ```
 sum = 0
 (1..255).each { |n| puts "New number: #{n} Sum: #{sum+=n}" }
 ```
+
+***
+
+## Iterating through an array
+Given an array X, say [1,3,5,7,9,13], write a program that would
+iterate through each member of the array and print each value on
+the screen.  Being able to loop through each member of the array
+is extremely important.
+
+### Solution 1
+
+```
+
+```
+
+***
