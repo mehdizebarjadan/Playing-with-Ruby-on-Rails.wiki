@@ -67,3 +67,12 @@ end
 test = Arr.new(1,255)
 test.all
 ```
+
+### Solution 6
+
+```
+256.times do |i|
+  next if i == 0
+  puts i
+end
+```
