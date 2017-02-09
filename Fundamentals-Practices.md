@@ -309,12 +309,45 @@ iterate through each member of the array and print each value on
 the screen.  Being able to loop through each member of the array
 is extremely important.
 
-### Solution 
-
 ```
 X = [1,3,5,7,9,13]
+```
+### Solution 1
+
+```
 puts X
-X.each { |n| puts n }
+```
+
+### Solution 2
+
+```
+X.each { |n| puts n } or x.each {|i| puts "Output:=> #{i}"} 
+```
+
+### Solution 3
+
+```
+puts x.find_all { |i| i }
+```
+
+### Solution 4
+
+```
+puts 0.upto(x.length) { |i| print x[i], "\n"}
+```
+
+### Solution 5
+
+```
+x.each_with_index {|val, index| puts "The value of index  #{index} is #{val}" }
+```
+
+### Solution 6
+
+```
+for index in 0 ... x.size
+  puts "x[#{index}] = #{x[index].inspect}"
+end
 ```
 
 ***
