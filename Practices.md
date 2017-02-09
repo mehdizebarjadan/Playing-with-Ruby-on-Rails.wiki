@@ -109,6 +109,7 @@ the odd numbers from 1 to 255.
 Populate an Array with a Range
 ```
 a = ('1'..'15').to_a
-puts a.values_at(* a.each_index.select {|i| i.even?}).to_s
 puts a.values_at(* a.each_index.select {|i| i.odd?}).to_s
+
+puts a.values_at(* a.each_index.select {|i| i.even?}).to_s
 ```
