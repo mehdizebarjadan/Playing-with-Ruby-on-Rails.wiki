@@ -261,3 +261,9 @@ New Number: 2 Sum: 3
 New number: 3 Sum: 6   
 New Number: 255 Sum: ___.   
 Do NOT use an array to do this exercise.   
+### Solution 1
+
+```
+sum = 0
+(1..255).each { |n| puts "New number: #{n} Sum: #{sum+=n}" }
+```
