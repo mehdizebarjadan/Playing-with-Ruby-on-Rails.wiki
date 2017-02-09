@@ -329,7 +329,7 @@ complicated cases. You can use a count function with this assignment.
 ```
 average_array = [2, 10, 3]
 puts average_array.reduce(:+) / average_array.size
-_# reduce(:+) will add all the numbers from the array_
+# _reduce(:+) will add all the numbers from the array_
 ```
 
 ***
