@@ -25,7 +25,7 @@ class User
   end
 end
 mehdiZ = User.new("Mehdi", "Zebarjadan")
-mehdiZ.my_name #=> prints 'I am Mehdi'
+mehdiZ.my_name  #=> prints 'I am Mehdi'
 ```
 Notice that we used double quotations in that puts statement. Doing so allows us to then use #{ } to spit out a variable.
 
