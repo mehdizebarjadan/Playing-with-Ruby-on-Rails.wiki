@@ -8,7 +8,7 @@
 * [Array with Odd Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#array-with-odd-numbers)  
 * [Greater Than y](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#greater-than-y)  
 * [Square the values](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#square-the-values)  
-* []()  
+* [Eliminate Negative Numbers]()  
 * []()  
 * []()  
 * []()  
@@ -377,6 +377,22 @@ values that have been squared, say [1, 25, 100, 4].
 ```
 x = [1, 5, 10, -2]
 x.each { |x| puts x*x }
+```
+
+***
+
+## Eliminate Negative Numbers
+Given any array x, say [1, 5, 10, -2], create an algorithm that
+replaces any negative number with the value of 0.  When the
+program is done, x should have no negative values, say
+[1, 5, 10, 0].
+
+### Solution 1
+
+```
+x = [1, 5, 10, -2]
+x.each { |x| if x>0 then puts x else puts 0 end }
+# x.each { |x| x>0 ? (puts x) : (puts 0) }
 ```
 
 ***
