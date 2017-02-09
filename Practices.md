@@ -17,7 +17,7 @@
 
 # [Puzzles](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#puzzles-1)
 
-
+# [Names]()
 ***  
 
 ##Print 1-255  
@@ -456,7 +456,7 @@ x.each { |x| if x>0 then puts x else puts 'Mehdi' end }
 
 ***
 
-# Puzzles
+## Puzzles
 * Create an array with the following values: 3,5,1,2,7,9,8,13,25,32. Print the sum of all numbers in the array. Also have the function return an array that only include numbers that are greater than 10 (E.g. when you pass the array above, it should return an array with the values of 13,25,32 - hint: use reject or find_all method)
 
 ```
@@ -538,4 +538,25 @@ string_array = Array.new
 # line break only
 puts 
 print string_array
+```
+
+***
+
+## Names
+Consider the following codes
+```
+a = {:first_name => "Michael", :last_name => "Choi"}
+b = {:first_name => "John", :last_name => "Supsupin"}
+c = {:first_name => "KB", :last_name => "Tonel"}
+d = {:first_name => "Jessie", :last_name => "De Leon"}
+e = {:first_name => "Jaybee", :last_name => "Balog"}
+names = [a, b, c, d, e]
+```
+Create a ruby script that goes over each name in the names array and prints something like below.
+```
+You have 5 names in the 'names' array
+The name is 'Michael Choi'
+The name is 'John Supsupin'
+The name is 'KB Tonel'
+...
 ```
