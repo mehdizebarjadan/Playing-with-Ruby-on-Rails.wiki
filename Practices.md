@@ -398,12 +398,40 @@ x.each { |x| if x>0 then puts x else puts 0 end }
 ***
 
 ## Max, Min, and Average
+Given any array x, say [1, 5, 10, -2], create an algorithm that
+prints the maximum number in the array, the minimum value in the
+array, and the average of the values in the array.
+
+### Solution 1
+
+```
+
+```
 
 ***
 
 ## Shifting the values in the array
+Given any array x, say [1, 5, 10, 7, -2], create an algorithm that
+shifts each number by one to the front.  For example, when the
+program is done, an x of [1, 5, 10, 7, -2] should become
+[5, 10, 7, -2, 0].
+
+### Solution 1
+
+```
+
+```
 
 ***
 
 ## Number to string
+Write a program that takes an array of numbers and replaces any
+negative number with the string 'Dojo'.  For example, if array x
+is initially [-1, -3, 2] after your program is done that array
+should be ['Dojo', 'Dojo', 2].
 
+### Solution 1
+
+```
+
+```
