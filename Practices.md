@@ -6,7 +6,7 @@
 * [Find Max](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#find-max)  
 * [Get Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#get-average)  
 * [Array with Odd Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Practices#array-with-odd-numbers)  
-* []()  
+* [Greater Than y]()  
 * []()  
 * []()  
 * []()  
@@ -343,6 +343,25 @@ should have the value of [1, 3, 5, 7, ... 255].
 
 ```
 puts y = (1..255).select(&:odd?)
+```
+
+***
+
+## Greater Than y
+Write a program that takes an array and returns the number of
+values in that array whose value is greater than a given value y.
+For example, if array = [1, 3, 5, 7] and y = 3, after your
+program is run it will print 2 (since there are two values in
+the array that are greater than 3).
+
+### Solution 1
+
+```
+array = [1, 3, 5, 7]
+y = 3
+counter = 0
+array.each { |array| counter+=1 if array > 3 }
+puts counter
 ```
 
 ***
