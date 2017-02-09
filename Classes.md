@@ -3,7 +3,7 @@
 [ [+] ](https://ruby-doc.org/core-2.2.2/Class.html) [Class documentation](https://ruby-doc.org/core-2.2.2/Class.html)
 
 # Class   
-A class in Ruby always starts with the keyword `class` followed by the name of the class. The name should always be in initial capitals. 
+A class in Ruby always starts with the keyword `class` followed by the name of the class. **_The name should always be in initial capitals_**. 
 
 ```
 class User
