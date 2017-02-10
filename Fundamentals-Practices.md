@@ -8,7 +8,7 @@
 * [Find Max](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#find-max)  
 * [Get Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#get-average)  
 * [Array with Odd Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#array-with-odd-numbers)  
-* [Greater Than y](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#greater-than-y)  
+* [Greater Than Y](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#greater-than-y)  
 * [Square the values](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#square-the-values)  
 * [Eliminate Negative Numbers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#eliminate-negative-numbers)  
 * [Max, Min, and Average](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices#max-min-and-average)  
@@ -589,7 +589,7 @@ puts y
 
 ***
 
-### Greater Than y
+### Greater Than Y
 Write a program that takes an array and returns the number of
 values in that array whose value is greater than a given value y.
 For example, if array = [1, 3, 5, 7] and y = 3, after your
