@@ -55,7 +55,7 @@ class Cat < Mammal
     self 
   end  
   def who_am_i
-    puts self
+    puts self     #=> Give the class name
     self
   end
 end
