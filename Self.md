@@ -10,7 +10,7 @@ class Cat < Mammal
     puts "Meow"  
   end
   def who_am_i
-    puts self
+    puts self       #=> Give the class name
   end
 end  
 chloe = Cat.new
