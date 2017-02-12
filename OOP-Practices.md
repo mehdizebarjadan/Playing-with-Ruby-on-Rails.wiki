@@ -116,6 +116,12 @@ In a separate file (dog.rb) create a class called dog that inherits from the Mam
  * A method called display_health (inherited)
  * Have the Dog walk three times, run twice, petted once, and have it display its health.
 
+Create another class called chipmunk that inherits from Mammal.
+ * Have the default health be 170
+ * Add a new method called fly, which when invoked, decreased the health by 10.
+ * Add a new method called attack_town, which when invoked, decreased the health by 50.
+ * Add a new method called eat_humans, which when invoked, increases the health by 20.
+ * Have the chipmunk attack_town three times, eat_humans twice, fly twice, and have it display its health. When the chipmunk's displayHealth function is called have it say 'this is a chipmunk!' before it displays the default information (make sure you still call the parent's display_health function).
 
 Answer   
 
@@ -137,28 +143,6 @@ class Mammal
 		self
 	end
 end
-```
-
-**cat.rb**
-```
-require_relative 'mammal'
-class Cat < Mammal
-	def jerk
-		puts 'scratching you...'
-		self
-	end 
-	def speak  
-		puts "Meow" 
-		self 
-	end  
-	def who_am_i
-		puts self
-		self
-	end
-end
-
-chloe = Cat.new
-chloe.jerk.speak.breathe.who_am_i
 ```
 
 **dog.rb**
@@ -184,4 +168,33 @@ end
 
 doge = Dog.new
 doge.walk.walk.walk.run.run.pet.DisplayHealth
+```
+
+**chipmunk.rb**
+```
+require_relative 'mammal'
+class Chipmunk < Mammal
+	def initialize
+		@health = 170
+	end
+	def fly
+		@health -= 10
+		self
+	end
+	def attack_town
+		@health -= 50
+		self
+	end
+	def eat_humans
+		@health += 20
+		self
+	end
+	def DisplayHealth
+		puts "this is a Chipmunk!"
+		super
+	end
+end
+
+chipmunk = Chipmunk.new
+chipmunk.attack_town.attack_town.attack_town.eat_humans.eat_humans.fly.fly.DisplayHealth
 ```
