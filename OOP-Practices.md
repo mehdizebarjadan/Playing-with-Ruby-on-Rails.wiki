@@ -43,7 +43,7 @@ project1.name #prints out Project 1
 project1.elevator_pitch #prints out 'Project 1, Description 1"
 ```
 
-## Math
+## Math [↑]()
 This exercise will use 'return self'. If the method returns itself (an instance of itself), we can chain methods. Also, in order for your function to receive a varied number of parameters, you will need to use the splat operator:
 
 **The Splat Operator (*array)**
