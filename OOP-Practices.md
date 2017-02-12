@@ -215,7 +215,38 @@ Create a class with four attributes: strength, intelligence, stealth, and health
 Default value of 3 for strength, stealth and intelligence.   
 Health should have a default value of 100.
 Add a new method called attack, which when invoked, should attack another object (i.e., decrease its health) if the object it is attacking inherits from the Human class.   
-Hint: you can check ancestors of a object by using .class.ancestors
+Hint: you can check ancestors of a object by using .class.ancestors   
+
+Create three different classes that all inherit from the Human class after created.   
+
+**wizard.rb**
+```
+class Wizard
+end
+```
+
+**ninja.rb**
+```
+class Ninja
+end
+```
+
+**samurai.rb**
+```
+class Samurai 
+end
+```
+
+ * Wizard should have a default health of 50 and intelligence of 25
+ * Wizard should have a method called heal, which when invoked, heals the Wizard by 10
+ * Wizard should have a method called fireball, which when invoked, decrease the health of whichever object it attacked by 20
+ * Ninja should have a default stealth of 175
+ * Ninja should have a steal method which, when invoked, attacks an object and increases the Ninjas health by 10
+ * Ninja should have a get_away method which, when invoked, decreases its health by 15
+ * Samurai should have a default health of 200
+ * Samurai should have method called death_blow, which when invoked, attacks an object and decreases its health to 0
+ * Samurai should have a method called meditate, which when invoked, heals the Samurai back to full health
+ * Samurai should have a class method called how_many, which when invoked, displays how many Samurai's there are
 
 Answer   
 
@@ -240,6 +271,80 @@ class Human
   end
 end
 ```
+
+**wizard.rb**
+```
+require_relative 'human'
+class Wizard < Human
+	def initialize
+		@health = 50
+		@intelligence = 25
+	end
+
+	def heal
+		@health += 10
+	end
+
+	def fireball(obj)
+		attack(obj)
+		obj.health -= 20
+	end
+end
+```
+
+**ninja.rb**
+```
+require_relative 'human'
+class Ninja < Human
+
+	def initialize
+		@stealth = 175
+	end
+
+	def steal(obj)
+		attack(obj)
+		@health += 10
+	end
+
+	def get_away
+		@health -= 15
+	end
+end
+```
+
+**samurai.rb**
+```
+require_relative 'human'
+class Samurai < Human
+	@samurai_counter = 0
+
+	class << self
+		attr_accessor :samurai_counter
+	end
+
+	def initialize
+		@health = 200
+		self.class.samurai_counter += 1
+	end
+
+	def death_blow(obj)
+		attack(obj)
+		obj.health = 0
+	end
+
+	def meditate
+		@health = 200
+	end
+
+	def how_many
+		puts "There are #{self.class.samurai_counter} samurais"
+	end
+end
+
+batusai = Samurai.new
+batusai.how_many
+```
+
 ## Bank Account [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 Create a BankAccount class.   
