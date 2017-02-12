@@ -108,6 +108,7 @@ puts Math.new.add(1).add([3, 5, 7, 8], [2, 4.3, 1.25]).subtract([2,3], [1.1, 2.3
 ```
 
 ## Health [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
+### Animal [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 Create a file mammal.rb. In this file, create a Mammal Class with a health value of 150.   
 Also add a method called display_health, which when invoked, prints the health of the Mammal.
@@ -202,6 +203,8 @@ end
 chipmunk = Chipmunk.new
 chipmunk.attack_town.attack_town.attack_town.eat_humans.eat_humans.fly.fly.DisplayHealth
 ```
+
+### Human [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 ## Bank Account [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
