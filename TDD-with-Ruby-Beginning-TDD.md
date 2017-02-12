@@ -45,4 +45,4 @@ rspec .
 ```
 We should see 0 failures! When we call `"rspec ."`, we run all of that previous Rspec code that we wrote. In the end, it is just Ruby being interpreted and not some unusual foreign language. Similar to how we would write ruby code in our `.rb` file or terminal to check if our implementation is functioning correctly, we are just enacting a testing Library to do it for us instead. It allows our code to reach a new level of trust, especially with the more testing we do.
 
-In TDD, we first write a failing test, then produce the minimal code to pass that test, and finally refactor the code that we just wrote.
+**Remember, in TDD, we first write a failing test, then produce the minimal code to pass that test, and finally refactor the code that we just wrote.**
