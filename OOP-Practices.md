@@ -231,9 +231,9 @@ class Human
   end
 
   def attack(obj)
-    if obj.class.ancestors.include?(Human)
+    if obj.class.ancestors.include?(Human)   # => check if the attacked object's class is Human or inherits from the Human class
       obj.health -= 10
-      true
+      true                                   # => stating true below will automatically return the boolean true
     else
       false
     end
