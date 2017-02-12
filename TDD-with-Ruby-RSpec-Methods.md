@@ -1,6 +1,5 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [TDD with Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby) > RSpec Methods
 
-# RSpec methods
 There are a ton of useful RSpec methods. Here is a list of some very common ones and what they do.
 
 ### describe 
