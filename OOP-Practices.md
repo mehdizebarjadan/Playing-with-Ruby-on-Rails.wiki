@@ -206,6 +206,40 @@ chipmunk.attack_town.attack_town.attack_town.eat_humans.eat_humans.fly.fly.Displ
 
 ### Human [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
+**human.rb**
+```
+class Human
+end
+```
+Create a class with four attributes: strength, intelligence, stealth, and health.
+Default value of 3 for strength, stealth and intelligence.   
+Health should have a default value of 100.
+Add a new method called attack, which when invoked, should attack another object (i.e., decrease its health) if the object it is attacking inherits from the Human class.   
+Hint: you can check ancestors of a object by using .class.ancestors
+
+Answer   
+
+```
+class Human
+  attr_accessor :strength, :intelligence, :stealth, :health
+
+  def initialize
+    @strength = 3
+    @intelligence = 3
+    @stealth = 3
+    @health = 100
+  end
+
+  def attack(obj)
+    if obj.class.ancestors.include?(Human)
+      obj.health -= 10
+      true
+    else
+      false
+    end
+  end
+end
+```
 ## Bank Account [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 Create a BankAccount class.   
