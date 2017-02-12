@@ -2,7 +2,9 @@
 
 # [Project](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#project-)
 # [Math](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#math-)
-# [Animal health](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#animal-health-)
+# [Health](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#health-)
+* [Animal]()
+* [Human]()
 # [Bank Account](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#bank-account-)
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
@@ -104,7 +106,7 @@ puts Math.new.add(2).add(2, 5).subtract(3, 2).result
 puts Math.new.add(1).add([3, 5, 7, 8], [2, 4.3, 1.25]).subtract([2,3], [1.1, 2.3]).result
 ```
 
-## Animal health [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
+## Health [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 Create a file mammal.rb. In this file, create a Mammal Class with a health value of 150.   
 Also add a method called display_health, which when invoked, prints the health of the Mammal.
