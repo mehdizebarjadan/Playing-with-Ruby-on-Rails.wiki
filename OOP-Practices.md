@@ -202,7 +202,11 @@ chipmunk.attack_town.attack_town.attack_town.eat_humans.eat_humans.fly.fly.Displ
 
 ## Bank Account [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#bank-account)
 
-Create a BankAccount class. This class will recreate some of the common Account transactions that normally occur for a bank account such as displaying your account number, checking and savings amount, total amount. There are also methods to invoke such as depositing a check, checking your balance, withdrawing money
+Create a BankAccount class.   
+This class will recreate some of the common Account transactions that normally occur for a bank account such as    
+displaying your account number, checking and savings amount, total amount.    
+There are also methods to invoke such as    
+depositing a check, checking your balance, withdrawing money
 
 **bank_account.rb**
 ```
