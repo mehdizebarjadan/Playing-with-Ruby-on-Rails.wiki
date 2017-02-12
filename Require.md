@@ -69,13 +69,13 @@ ruby cat.rb
 
 Output
 ```
- I am alive!         # -> mammal.rb > Mammal class > initialize method
+ I am alive!               # -> mammal.rb > Mammal class > initialize method
 
- scratching you...   # -> cat.rb > Cat class > jerk method
+ scratching you...         # -> cat.rb > Cat class > jerk method
 
- Meow                # -> cat.rb > Cat class > speak method
+ Meow                      # -> cat.rb > Cat class > speak method
 
- Inhale and exhale   # -> mammal.rb > Mammal class > breathe method
+ Inhale and exhale         # -> mammal.rb > Mammal class > breathe method
 
- #<Cat:0x007fb6d182f930>
+ #<Cat:0x007fb6d182f930>   # -> cat.rb > Cat class > who_am_i method
 ```
