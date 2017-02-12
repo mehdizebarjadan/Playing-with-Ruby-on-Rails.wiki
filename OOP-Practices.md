@@ -7,7 +7,7 @@
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
  
-## Project [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#project)
+## Project [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 * Create a Project Class that has the following attributes: Project name, Project description.    
 * There should also be a method in there called elevator_pitch which should state what the project name is and what the project description is.
@@ -45,7 +45,7 @@ project1.name #prints out Project 1
 project1.elevator_pitch #prints out 'Project 1, Description 1"
 ```
 
-## Math [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#math)
+## Math [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 This exercise will use 'return self'. If the method returns itself (an instance of itself), we can chain methods. Also, in order for your function to receive a varied number of parameters, you will need to use the splat operator:
 
 **The Splat Operator (*array)**
@@ -104,7 +104,7 @@ puts Math.new.add(2).add(2, 5).subtract(3, 2).result
 puts Math.new.add(1).add([3, 5, 7, 8], [2, 4.3, 1.25]).subtract([2,3], [1.1, 2.3]).result
 ```
 
-## Animal health [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#animal-health)
+## Animal health [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 Create a file mammal.rb. In this file, create a Mammal Class with a health value of 150.   
 Also add a method called display_health, which when invoked, prints the health of the Mammal.
@@ -200,7 +200,7 @@ chipmunk = Chipmunk.new
 chipmunk.attack_town.attack_town.attack_town.eat_humans.eat_humans.fly.fly.DisplayHealth
 ```
 
-## Bank Account [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#bank-account)
+## Bank Account [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#home----ruby--oop--practices)
 
 Create a BankAccount class.   
 This class will recreate some of the common Account transactions that normally occur for a bank account such as    
