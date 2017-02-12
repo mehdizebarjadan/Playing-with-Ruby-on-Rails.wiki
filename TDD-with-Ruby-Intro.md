@@ -1,6 +1,5 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Ruby-language) > [TDD with Ruby](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby) > Intro
 
-[ [+] ](https://ruby-doc.org/core-2.2.2/Class.html) [Class documentation](https://ruby-doc.org/core-2.2.2/Class.html)
 
 First, we write the test, then we make it pass with the minimal amount of code, and finally we refactor.
 
