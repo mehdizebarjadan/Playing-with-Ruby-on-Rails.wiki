@@ -104,3 +104,84 @@ puts Math.new.add(1).add([3, 5, 7, 8], [2, 4.3, 1.25]).subtract([2,3], [1.1, 2.3
 ```
 
 ## Animal health [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/OOP-Practices#animal-health)
+
+Create a file mammal.rb. In this file, create a Mammal Class with a health value of 150.   
+Also add a method called display_health, which when invoked, prints the health of the Mammal.
+
+In a separate file (dog.rb) create a class called dog that inherits from the Mammal class and do the following:
+ * Default health by 150 (inherited)
+ * A method called pet, which when invoked, increase the health by 5
+ * A method called walk, which when invoked, decreases the health by 1
+ * A method called run, which when invoked, decreases the health by 10
+ * A method called display_health (inherited)
+ * Have the Dog walk three times, run twice, petted once, and have it display its health.
+
+
+Answer   
+
+**mammal.rb**
+```
+class Mammal
+	attr_accessor :alive, :health
+	def initialize
+		@alive = true
+		puts 'I am alive!'
+		self
+	end
+	def breathe  
+		puts 'Inhale and exhale' 
+		self
+	end
+	def DisplayHealth
+		puts "Health is: #{@health}"
+		self
+	end
+end
+```
+
+**cat.rb**
+```
+require_relative 'mammal'
+class Cat < Mammal
+	def jerk
+		puts 'scratching you...'
+		self
+	end 
+	def speak  
+		puts "Meow" 
+		self 
+	end  
+	def who_am_i
+		puts self
+		self
+	end
+end
+
+chloe = Cat.new
+chloe.jerk.speak.breathe.who_am_i
+```
+
+**dog.rb**
+```
+require_relative 'mammal'
+class Dog < Mammal
+	def initialize
+		@health = 150
+	end
+	def pet
+		@health += 5
+		self
+	end
+	def walk
+		@health -= 1
+		self
+	end
+	def run
+		@health -= 10
+		self
+	end
+end
+
+doge = Dog.new
+doge.walk.walk.walk.run.run.pet.DisplayHealth
+```
