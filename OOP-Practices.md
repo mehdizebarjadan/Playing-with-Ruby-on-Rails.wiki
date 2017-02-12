@@ -44,4 +44,52 @@ project1.elevator_pitch #prints out 'Project 1, Description 1"
 ```
 
 ## Math
+This exercise will use 'return self'. If the method returns itself (an instance of itself), we can chain methods. Also, in order for your function to receive a varied number of parameters, you will need to use the splat operator:
 
+**The Splat Operator (*array)**
+
+\*  ← what is this character?    
+You probably know it as the arithmetic operator for multiplication (eg. 2 * 3 ⇒ 6), but did you know that it also serves as Ruby’s Splat Operator?  
+
+Use splat operators when you can’t be sure how many arguments a function is going to be passed.  
+
+Example:
+```
+def test *param
+ print param
+end
+
+test 1, 2, 3, 4, 5 # ⇒ [1, 2, 3, 4, 5]
+# many parameters condensed into a single array using splat arguments
+```
+Answer
+```
+class Math
+	attr_accessor :result
+
+	def initialize
+		@result = 0
+	end
+
+	def add(*arg)
+		if arg.class == Array
+			@result += arg.flatten.reduce(:+)
+		else
+			@result += arg
+		end
+		self
+	end
+
+	def subtract(*arg)
+		if arg.class == Array
+			@result -= arg.flatten.reduce(:+)
+		else
+			@result -= arg
+		end
+		self
+	end
+end
+
+puts Math.new.add(2).add(2, 5).subtract(3, 2).result
+puts Math.new.add(1).add([3, 5, 7, 8], [2, 4.3, 1.25]).subtract([2,3], [1.1, 2.3]).result
+```
