@@ -20,7 +20,8 @@ After each method/attribute write the corresponding test.
 * The Solar System class should contain a list of all planets in it.
 * There should be a count of how many planets are in the Solar System.
 * The planets added to the Solar System should only be from the Planet class
-* Solar System should have a method called Super Nova that destroys all of the planets in it
+* Solar System should have a method called Super Nova that destroys all of the planets in it   
+
 ***
 
 ## Apple Tree [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
