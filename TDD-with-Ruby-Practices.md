@@ -22,6 +22,87 @@ After each method/attribute write the corresponding test.
 * The planets added to the Solar System should only be from the Planet class
 * Solar System should have a method called Super Nova that destroys all of the planets in it   
 
+### Answer
+
+**solar_system.rb**
+```
+class SolarSystem
+	attr_accessor :name, :planets
+	def initialize(name="Milky Way")
+		@name = name
+		@planets = ["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"]
+	end
+
+	def count
+		@planets.count
+	end
+
+	def SuperNova
+		@planets.clear
+	end
+end
+
+class Planet < SolarSystem
+	attr_accessor :description, :population
+
+	def add_planets=(planet)
+		@planets.push(planet)
+	end
+end
+```
+
+**solar_system_spec.rb**
+```
+require_relative 'solar_system'
+
+RSpec.describe Planet do
+	before do 
+		@planet = Planet.new
+		@planet.name = "planetName"
+		@planet.description = "planetDescription"
+		@planet.population = 0
+	end
+
+	it "is testing Planet attributes" do 
+		expect(@planet).to have_attributes(:name => "planetName")
+		expect(@planet).to have_attributes(:description => "planetDescription")
+		expect(@planet).to have_attributes(:population => 0)
+	end
+
+	it "is testing to add planet from Planet class" do
+		@planet.name = "planetName"
+		@planet.planets = @planet.name
+		expect(@planet.planets).to eq("planetName")
+	end
+end
+
+RSpec.describe SolarSystem do
+	before do
+		@solarSystem = SolarSystem.new
+	end
+
+	it "is testing Solar System should be initialized with a name, if not its default name should be 'Milky Way'" do
+		expect(@solarSystem.name).to eq("Milky Way")
+		@solarSystem.name = "solarSystemName"
+		expect(@solarSystem.name).to eq("solarSystemName")
+	end
+
+	it "is testing The Solar System class should contain a list of all planets in it" do
+		@planet = Planet.new
+		expect(@solarSystem.planets).to match_array(["Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune"])
+	end
+
+	it "is testing a count of how many planets are in the Solar System." do
+		expect(@solarSystem.count).to eq(8)
+	end
+
+	it "is testing that Solar System should have a method called Super Nova that destroys all of the planets in it" do
+		@solarSystem.SuperNova
+		expect(@solarSystem.planets.empty?).to eq(true)
+	end
+end
+```
+
 ***
 
 ## Apple Tree [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
