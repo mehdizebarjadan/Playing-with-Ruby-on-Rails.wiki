@@ -10,19 +10,93 @@
 
 ## Solar System [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
 
+Let's create a new folder called `solar_system`, next create a `solar_system.rb` and a `solar_system_spec.rb`. Use TDD practices with this assignment.
 
+After each method/attribute write the corresponding test.
+* Create a new class called Planet
+* Planet should have a name, description and population
+* Create a new class called Solar System
+* Solar System should be initialized with a name, if not its default name should be 'Andromeda'
+* The Solar System class should contain a list of all planets in it.
+* There should be a count of how many planets are in the Solar System.
+* The planets added to the Solar System should only be from the Planet class
+* Solar System should have a method called Super Nova that destroys all of the planets in it
 ***
 
 ## Apple Tree [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
+
+Create a class that simulates the life of an Apple Tree. Remember your TDD practices for this assignment.   
+**After writing each method/attribute write the corresponding test.**
+
+* Apple Tree should have a height and age
+* Apple Tree should have a count of how many apples is on it
+* Apple Tree should have a method called year_gone_by, which ages the tree by 1 year affecting its height
+* Apple Tree should not grow apples for the first three years of its life
+* Apple Tree should have a method called pick_apples that takes all of the apples off the tree
+* Apple Tree should decay and not grow apples after 10 years
 
 ***
 
 ## Stack [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
 
+A Stack is a last-in-first-out data structure. What this means is that when we pop something out of a Stack data structure, the last element appended gets removed from the stack. Do not use the built-in push, pop, unshift, shift methods in Ruby Array.
+
+**stack.rb**
+```
+class Stack
+end
+```
+After writing each method/attribute write the corresponding test.
+* Has an attribute, data_store, which displays an array of the values in the Stack
+* Has an attribute, back, which displays the last value in the Stack. Should be 0 by default and a user should not be able to set the back attribute
+* Has a push method which adds a new value to the end of the Stack
+* Has a pop method which removes the last value of the Stack, should return nil if there is nothing to pop
+
 ***
 
 ## Queue [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
 
+A Queue is a first-in first-out data structure. Think of a drive-through lane. The first car that enters gets served first. We enter at the back of the line and wait for our turn. Queues are fairer than Stacks. Do not use the built-in push, pop, unshift, shift methods in Ruby Array.
+
+**queue.rb**
+```
+class Queue
+      
+end
+```
+After writing each method/attribute write the corresponding test.
+* Has an attribute, data_store, which displays an array of the values in the Queue
+* Has an attribute, back, which displays the last value in the Queue. Should be 0 by default and a user should not be able to set the back attribute
+* Has a enqueue method which adds a new value to the end of the Queue
+* Has a dequeue method which removes the first value of the Queue, should return nil if there is nothing to dequeue
+* Has an attribute called max and another called min which track what the max and minimum of the Queue
+
+
 ***
 
 ## Singly Linked List [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
+
+A Singly Linked List is a data structure that is comprised of a group of nodes connected together by their next pointers. This allows for various methods such as remove and insert to execute with ease. 
+
+**sll.rb**
+```
+class SLLNode
+   
+end
+
+class SLL 
+
+end
+```
+**After writing each method/attribute write the corresponding test.**
+* Node should have two attributes, value and next
+* SLL should have a head attribute which refers to the first node in the list
+* SLL should have a method called insert which takes in a value you wish to add to the SLL and a value you wish to add that Node after; def insert(val, previousVal)
+* SLL should have a method called find which when invoked returns the node if found in the SLL or nil if not found
+* SLL should have a method called remove which should remove the node with that value, return nil if not found
+* SLL should have a method called display_nodes which when called shows an array of all of the current nodes in the list
+* SLL should have a method called display_values which when called shows an array of all the current values in the SLL
+* SLL should have a method called add which when invoked add that node to the end of the SLL
+* SLL should have a method called remove_all which when invoked removes all of the nodes from the SLL
+* SLL should have two methods called min and max which return the min and max values of the SLL
+* SLL should have a method called how_many which when called returns the count of how many nodes are in the SLL
