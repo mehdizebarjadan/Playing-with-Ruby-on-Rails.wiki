@@ -298,6 +298,24 @@ Create the following tests:
 
 ### Answer
 
+**wizard.rb**
+```
+require_relative 'human'
+
+class Wizard < Human
+  def initialize
+    super
+    @health = 50
+    @intelligence = 25
+  end
+
+  def heal
+    @health += 10
+  end
+end
+
+```
+
 **wizard_spec.rb**
 ```
 require_relative 'wizard'
@@ -323,22 +341,27 @@ end
 
 ```
 
-**wizard.rb**
+**human.rb**
 ```
-require_relative 'human'
+class Human
+  attr_accessor :strength, :intelligence, :stealth, :health
 
-class Wizard < Human
   def initialize
-    super
-    @health = 50
-    @intelligence = 25
+    @strength = 3
+    @intelligence = 3
+    @stealth = 3
+    @health = 100
   end
 
-  def heal
-    @health += 10
+  def attack(obj)
+    if obj.class.ancestors.include?(Human)
+      obj.health -= 10
+      true
+    else
+      false
+    end
   end
 end
-
 ```
 
 **human_spec.rb**
@@ -385,28 +408,5 @@ RSpec.describe Human do
       expect(@human.health).to eq(0)
     end
   end 
-end
-```
-
-**human.rb**
-```
-class Human
-  attr_accessor :strength, :intelligence, :stealth, :health
-
-  def initialize
-    @strength = 3
-    @intelligence = 3
-    @stealth = 3
-    @health = 100
-  end
-
-  def attack(obj)
-    if obj.class.ancestors.include?(Human)
-      obj.health -= 10
-      true
-    else
-      false
-    end
-  end
 end
 ```
