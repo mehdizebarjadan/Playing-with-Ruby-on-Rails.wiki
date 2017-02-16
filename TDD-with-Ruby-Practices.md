@@ -355,6 +355,102 @@ After writing each method/attribute write the corresponding test.
 * Has a dequeue method which removes the first value of the Queue, should return nil if there is nothing to dequeue
 * Has an attribute called max and another called min which track what the max and minimum of the Queue
 
+### Answer
+
+**queue.rb**
+```
+class Queue
+  attr_accessor :data_store
+  attr_reader :back
+
+  def initialize
+    @back = 0
+    @data_store = []
+  end
+
+  def enqueue(item)
+    @data_store[@back] = item
+    @back += 1
+  end
+
+  def display
+    output = []
+    for i in 0...@back
+      output << @data_store[i]
+    end
+    output
+  end
+
+  def dequeue
+    output = @data_store[0]
+    for i in 1...@back
+      @data_store[i - 1] = @data_store[i]
+    end
+    @back -= 1
+    output
+  end
+end
+```
+
+**queue_spec.rb**
+```
+require_relative 'queue'
+
+RSpec.describe Queue do
+  before do
+    @queue = Queue.new
+  end
+
+  describe 'attributes' do
+    it 'has getters and setters for data_store' do
+      @queue.data_store = [1, 2, 3]
+      expect(@queue.data_store).to eq([1, 2, 3])
+    end
+
+    it 'has a default value of 0 for back' do
+      expect(@queue.back).to eq(0)
+    end
+
+    it 'has a default value of [] for data store' do
+      expect(@queue.data_store).to eq([])
+    end
+
+    it 'should prevent users from setting back' do
+      expect {
+        @queue.back = 99
+      }.to raise_error
+    end
+  end
+
+  describe 'behavior' do
+    before do
+      @queue.enqueue(1)
+      @queue.enqueue(2)
+      @queue.enqueue(3)
+    end
+
+    it 'enqueues element to the end' do
+      expect(@queue.display).to eq([1,2,3])
+    end
+
+    describe 'dequeue' do
+      it 'dequeues the first-in element' do
+        expect(@queue.dequeue).to eq(1)
+        expect(@queue.display).to eq([2,3])
+        expect(@queue.dequeue).to eq(2)
+        expect(@queue.display).to eq([3])
+        expect(@queue.dequeue).to eq(3)
+        expect(@queue.display).to eq([])
+      end
+
+      it 'returns nil if there is nothing to dequeue' do
+        queue = Queue.new
+        expect(queue.dequeue).to eq(nil)
+      end
+    end
+  end
+end
+```
 
 ***
 
