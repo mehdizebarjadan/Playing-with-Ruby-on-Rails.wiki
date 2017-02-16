@@ -134,7 +134,7 @@ end
 
 ### Practice 2 - Bank Account TDD
 
-Now that we have mastered the introduction to TDD, let's apply that directly to our Bank Account class we created in the last chapter.
+Let's apply TDD directly to our Bank Account class we created in the last chapter.
 
 **/bankaccount/bankaccount_spec.rb**
 ```
@@ -280,4 +280,133 @@ RSpec.describe BankAccount do
    
 end
 
+```
+### Practice 3 - Wizard TDD
+
+**/human/wizard_spec.rb**
+```
+require_relative 'wizard'
+RSpec.describe Wizard do
+  
+end
+```
+Create the following tests:
+* Wizard has a default health of 50 and intelligence of 25
+* Wizard has a heal method that increases health by 10
+* Wizard has an ancestor chain that includes Human
+* Wizard has a fireball method that attacks an object and reduces the object's health
+
+### Answer
+
+**wizard_spec.rb**
+```
+require_relative 'wizard'
+
+RSpec.describe Wizard do
+  it 'is testing the ancestor to have human incuded' do
+    test = Wizard.ancestors.include?(Human)
+    expect(test).to eq(true)
+  end
+
+  it 'is testing heal method functionality' do
+    test = Wizard.new
+    test.heal
+    expect(test.health).to eq(60)
+  end
+
+  it 'is testing the initialize defult value' do
+    test = Wizard.new
+    expect(test.health).to eq(50)
+    expect(test.intelligence).to eq(25)
+  end
+end
+
+```
+
+**wizard.rb**
+```
+require_relative 'human'
+
+class Wizard < Human
+  def initialize
+    super
+    @health = 50
+    @intelligence = 25
+  end
+
+  def heal
+    @health += 10
+  end
+end
+
+```
+
+**human_spec.rb**
+```
+require_relative 'human'
+
+RSpec.describe Human do
+  describe 'testing initialize default value and getter-setter and attack method Functionality' do
+    before do
+      @test = Human.new
+      @human = Human.new
+    end
+
+    it 'is testing initialize default value' do
+      expect(@test.strength).to eq(3)
+      expect(@test.intelligence).to eq(3)
+      expect(@test.stealth).to eq(3)
+      expect(@test.health).to eq(100)
+    end
+
+    it 'is testing getter and setter' do
+      @test.strength = 0
+      expect(@test.strength).to eq(0)
+      @test.intelligence = 0
+      expect(@test.intelligence).to eq(0)
+      @test.stealth = 0
+      expect(@test.stealth).to eq(0)
+      @test.health = 0
+      expect(@test.health).to eq(0)
+    end
+  
+    it 'is testing to see if object inherits from Human' do
+      notHuman = Array.new
+      result1 = @test.attack(@human)
+      expect(result1).to eq(true)
+
+      result2 = @test.attack(notHuman)
+      expect(result2).to eq(false)
+    end
+
+    it "is testing the decreasing obj health by attach method" do
+      @human.health = 10
+      @test.attack(@human)
+      expect(@human.health).to eq(0)
+    end
+  end 
+end
+```
+
+**human.rb**
+```
+class Human
+  attr_accessor :strength, :intelligence, :stealth, :health
+
+  def initialize
+    @strength = 3
+    @intelligence = 3
+    @stealth = 3
+    @health = 100
+  end
+
+  def attack(obj)
+    if obj.class.ancestors.include?(Human)
+      obj.health -= 10
+      true
+    else
+      false
+    end
+  end
+end
 ```
