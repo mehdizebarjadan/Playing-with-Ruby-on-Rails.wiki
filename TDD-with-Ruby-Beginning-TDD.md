@@ -48,6 +48,8 @@ We should see 0 failures! When we call `"rspec ."`, we run all of that previous 
 **Remember, in TDD, we first write a failing test, then produce the minimal code to pass that test, and finally refactor the code that we just wrote.**
 
 
+***
+
 ### Practice 1 - Method Testing
 
 We showed how to test an attribute and expect a value to be returned. The same thing can happen for a method. A method just returns a result of some sort or enacts an action which then affects something. You noticed that we have a method called elevator_pitch that we can test as well. In order to test our elevator_pitch method, we will add on to our previous rspec file.
@@ -131,6 +133,8 @@ RSpec.describe Project do
   end
 end
 ```
+
+***
 
 ### Practice 2 - Bank Account TDD
 
@@ -281,6 +285,9 @@ RSpec.describe BankAccount do
 end
 
 ```
+
+***
+
 ### Practice 3 - Wizard TDD
 
 **/human/wizard_spec.rb**
