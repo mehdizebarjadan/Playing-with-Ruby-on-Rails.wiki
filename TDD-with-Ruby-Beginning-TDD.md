@@ -131,3 +131,153 @@ RSpec.describe Project do
   end
 end
 ```
+
+### Practice 2 - Bank Account TDD
+
+Now that we have mastered the introduction to TDD, let's apply that directly to our Bank Account class we created in the last chapter.
+
+**/bankaccount/bankaccount_spec.rb**
+```
+require_relative 'bankaccount'
+RSpec.describe BankAccount do
+  
+end
+```
+Let's start testing our Bank Account class. Create the following tests:
+* Has a method for retrieving the checking account balance
+* Has a method that retrieves the total account balance
+* Has a method that allows the user to withdraw cash
+* Raises an error if a user tries to withdraw more money than they have in the account
+* Raises an error when the user tries to print out how many bank accounts there are
+* Raises an error when the user tries to set the interest rate
+* Raises an error when the user tries to set any attribute
+
+### Answer
+
+**bankAccount.rb**
+```
+class BankAccount
+  attr_accessor :account_number, :chequing_balance, :saving_balance
+  @@accountCount = 0
+
+  def initialize
+  	createAccountNumber
+    @chequing_balance = 1000
+    @saving_balance = 20000
+    @interest_rate = 0.04
+    @@accountCount += 1
+  end
+
+  def chequingAccountBalance
+  	"You have $#{@chequing_balance} in your chequing account."
+  end
+
+  def savingAccountBalance
+  	puts "You have $#{@saving_balance} in your saving account."
+  	self
+  end
+  
+  def deposit(amount, account)
+	if account == "saving"
+		@saving_balance += amount
+		puts "$#{amount} deposited to your saving account"
+	else
+		@chequing_balance += amount
+		puts "$#{amount} deposited to your chequing account"
+	end
+  end
+
+  def withdraw(amount, account)
+		if account == "saving"
+			if amount < @saving_balance
+				@saving_balance -= amount
+			else
+				"Sorry, The transaction was declined due to insufficient funds in your  saving account."
+			end
+		else
+			if amount < @chequing_balance
+				@chequing_balance -= amount
+			else
+				"Sorry, The transaction was declined due to insufficient funds in your  chequing account."
+			end
+		end
+	end
+
+	def totalBalance
+		"Your total balance is: #{@chequing_balance + @saving_balance}"
+	end
+
+	def account_information	
+		puts "User Account Number: #{@account_number}"
+		puts "Total Money: #{@chequing_balance + @saving_balance}"
+		puts "Chequing account balance: $#{@chequing_balance} "
+		puts "Saving account balance: $#{@saving_balance}"
+		puts "Interest Rate is: #{@interest_rate * 100}%"	
+	end
+
+	def accountCounter
+		"Number of account: #{@@accountCount}"
+	end
+
+  private
+    attr_accessor :interest_rate
+
+    def createAccountNumber
+	  @account_number = rand.to_s[2..7]
+    end
+	
+end
+```
+
+**bank_spec.rb**
+```
+require_relative 'bankAccount'
+
+RSpec.describe BankAccount do
+
+    before do 
+      @test =  BankAccount.new
+    end
+
+    it "is testing chequingAccountBalance method" do
+      expect(@test.chequingAccountBalance).to eq("You have $1000 in your chequing account.")
+    end
+
+    it "is testing totalBalance method" do
+      expect(@test.totalBalance).to eq("Your total balance is: 21000")
+    end
+
+    it "is testing withdraw method" do
+      chequing = @test.withdraw(100, "chequing")
+      saving = @test.withdraw(1000, "saving")
+      expect(chequing).to eq(900)
+      expect(saving).to eq(19000)
+    end
+
+    it "is Error testing for withdraw method" do
+      chequing = @test.withdraw(1100, "chequing")
+      saving = @test.withdraw(21000, "saving")
+      expect(chequing).to eq("Sorry, The transaction was declined due to insufficient funds in your  chequing account.")
+      expect(saving).to eq("Sorry, The transaction was declined due to insufficient funds in your  saving account.")
+    end
+
+    it "Raises an error when the user tries to print out how many bank accounts there are" do
+      expect{@test.accountCount}.to raise_error(NoMethodError)
+      expect{BankAccount.accountCount}.to raise_error(NoMethodError)
+    end
+
+    it "Raises an error when the user tries to set the interest rate" do
+      expect{@test.interest_rate(0.1)}.to raise_error(NoMethodError)
+    end
+    
+    it 'Raises an error when the user tries to set any attribute' do
+      expect{@test.account_number(99)}.to raise_error(ArgumentError)
+      expect{@test.chequing_balance(7000)}.to raise_error(ArgumentError)
+      expect{@test.saving_balance(6000)}.to raise_error(ArgumentError)
+      expect{@test.accountCount(888)}.to raise_error(NoMethodError)
+      expect{BankAccount.accountCount(888)}.to raise_error(NoMethodError)
+    end
+   
+end
+
+```
