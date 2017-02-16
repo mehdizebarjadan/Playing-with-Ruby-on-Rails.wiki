@@ -241,6 +241,101 @@ After writing each method/attribute write the corresponding test.
 * Has a push method which adds a new value to the end of the Stack
 * Has a pop method which removes the last value of the Stack, should return nil if there is nothing to pop
 
+### Answer
+
+**stack.rb**
+```
+class Stack
+  attr_accessor :data_store
+  attr_reader :back
+
+  def initialize
+    @data_store = []
+    @back = 0
+  end
+
+  def push(item)
+    @data_store[@back] = item
+    @back += 1
+  end
+
+  def display
+    output = []
+    for i in 0...@back
+      output << @data_store[i]
+    end
+    output
+  end
+
+  def pop
+    if @data_store[@back - 1]
+      @back -= 1
+      @data_store[@back]
+    else
+      nil
+    end
+  end
+end
+```
+
+**stack_spec.rb**
+```
+require_relative 'stack'
+
+RSpec.describe Stack do
+  before do
+    @stack = Stack.new
+  end
+
+  describe 'attributes' do
+    it 'has getters and setters for data_store' do
+      @stack.data_store = [1, 2, 3]
+      expect(@stack.data_store).to eq([1,2,3])
+    end
+
+    it 'has a default value of 0 for back' do
+      expect(@stack.back).to eq(0)
+    end
+
+    it 'has a default value of [] for data_store' do
+      expect(@stack.data_store).to eq([])
+    end
+
+    it 'should prevent users from setting back' do
+      expect {
+        @stack.back = 99
+      }.to raise_error
+    end
+  end
+
+  describe 'behavior' do
+    before do
+      @stack.push(1)
+      @stack.push(2)
+      @stack.push(3)
+    end
+
+    it 'pushes in an element to the end' do
+      expect(@stack.display).to eq([1,2,3])
+    end
+
+    describe 'pop' do
+      it 'pops the last-in element' do
+        expect(@stack.pop).to eq(3)
+        expect(@stack.display).to eq([1, 2])
+        expect(@stack.pop).to eq(2)
+        expect(@stack.display).to eq([1])
+      end
+
+      it 'returns nil if there is nothing to pop' do
+        stack = Stack.new
+        expect(stack.pop).to eq(nil)
+      end
+    end
+  end
+end
+```
+
 ***
 
 ## Queue [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/TDD-with-Ruby-Practices#home----ruby--tdd-with-ruby--practices)
