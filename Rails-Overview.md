@@ -10,6 +10,7 @@ Benefit of using an MVC framework enforces some rules, mainly that
 * all things that deal with handling the URL request need to be inside a folder/class called routes.
 * all things that deal with business logic need to be inside a folder/class called **Controllers**.
 * we'll have a config folder where things related to configuring the app (database, session, security encryption, etc) can be stored. This eliminates some of the configuration settings appearing randomly in the app.
+* Once you know how to use one MVC framework, it becomes a lot easier to pick up another MVC framework, even if it's done in another language. So for example, after you learn Ruby on Rails, you'll more easily pick up other MVC frameworks like Django, Laravel, .NET, Spring Framework, YII, etc.
 
 ### Advantage
 
