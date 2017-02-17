@@ -11,5 +11,7 @@
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Rails02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)      
 # [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework)
 
-**Rails**   
-**TDD**
+[**Setting Up**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting%20Up)   
+[**Models**]()   
+[**Controllers and Views**]()   
+[**Test Driven Development (TDD)**]()    
