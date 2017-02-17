@@ -1,0 +1,12 @@
+###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework) > Setting Up
+[🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails)    
+
+[ [-] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework) **Setting Up**  
+* [Overview](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Overview)  
+* [Setting Up](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting Up) 
+* [Gems](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Gems) 
+
+[ [+] ]() [**Models**]()   
+[ [+] ]() [**Controllers and Views**]()   
+[ [+] ]()[**Test Driven Development (TDD)**]()    
+_**process:** write the tests, make it pass, refactor, and repeat._   
