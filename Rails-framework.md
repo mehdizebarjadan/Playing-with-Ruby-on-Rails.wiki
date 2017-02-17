@@ -2,7 +2,6 @@
 [🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails)    
 
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting-Up) [**Setting Up**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting-Up)   
-
 [ [+] ]() [**Models**]()   
 [ [+] ]() [**Controllers and Views**]()   
 [ [+] ]()[**Test Driven Development (TDD)**]()    
