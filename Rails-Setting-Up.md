@@ -3,7 +3,7 @@
 
 [ [-] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework) **Setting Up**  
 * [Overview](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Overview)  
-* [Setting Up](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting Up) 
+* [Setting Up](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-SettingUp) 
 * [Gems](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Gems) 
 
 [ [+] ]() [**Models**]()   
