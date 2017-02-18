@@ -10,7 +10,8 @@
             update the production database without requiring you to manually access the database 
             and make changes to it.
 
- * **rails g migration [name of the migration]** (e.g. `rails g migration addNewColumnToBooks`)
+ * **rails g migration [name of the migration]**    
+   (e.g. `rails g migration addNewColumnToBooks`)
 
  * **Functions**   
             1. create_table(name, options)   
