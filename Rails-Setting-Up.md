@@ -6,7 +6,7 @@
 * [Getting Started](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Getting Started) 
 * [Gems](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Gems) 
 
-[ [+] ]() [**Models**]()   
+[ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Models) [**Models**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Models)   
 [ [+] ]() [**Controllers and Views**]()   
 [ [+] ]()[**Test Driven Development (TDD)**]()    
 _**process:** write the tests, make it pass, refactor, and repeat._   
