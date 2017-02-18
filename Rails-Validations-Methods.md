@@ -43,9 +43,8 @@ NOTE: always create a unique index in the database too.
 * **:acceptance** - validate whether a checkbox was checked when a form was submitted (usually for 'terms and conditions')
 also, get familiar with :message and :on
 
-For different kinds of validations go here.
 
-Verifying passwords and encrypting them is an ever-so-important aspect of any web application. We will be using bcrypt for this, read more here. (We will use this in the next section but for now, you can use it to verify if two passwords match)
+Verifying passwords and encrypting them is an ever-so-important aspect of any web application. We will be using `bcrypt` for this, read more here. (We will use this in the next section but for now, you can use it to verify if two passwords match)
 
 ### callbacks
 Often we are going to want an action to happen before or after we save / create / validate an object. Rails has built-in callback functions that allow us to easily do this.
@@ -89,9 +88,11 @@ class User < ActiveRecord::Base
   before_create do
     self.admin = false #assuming there is an admin field with a boolean value
   end
+
   def full_name
     self.first_name + " " + self.last_name
   end
+
   def admin?
     self.admin
   end
@@ -113,12 +114,15 @@ class User < ActiveRecord::Base
   before_create do
     self.admin = false #assuming there is an admin field with a boolean value
   end
+
   def full_name
     self.first_name + " " + self.last_name
   end
+
   def admin?
     self.admin
   end
+
   def self.average_age
     users = User.all
     total_age = 0
@@ -131,7 +135,7 @@ end
 ```
 With the above model, we can now type anywhere in our program `User.average_age` and we would get the average age of all the users.
 
-
+### in console
 ```
 jon = User.new
 jon.save
