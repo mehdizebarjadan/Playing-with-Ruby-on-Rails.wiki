@@ -64,7 +64,7 @@ User.update(3, first_name: "Greg", last_name: "Smith")
 ```
 Using these methods above we can interact with our data, manipulate it and create new entries all through the console. This is especially helpful when our server is not on our localhost.
 
-
+### in console
 ```
 User.new
 user1 = User.new
