@@ -70,3 +70,32 @@ Now, this doesn't add a column in the message for the user, but instead uses the
 User.first.messages
 ```
 Allowing us to get all the messages attached to all the blogs by the first user.
+
+### in console
+```
+Hirb.enable
+User.all
+Product.new
+User.first.products.new
+User.first.products.create(name:"Ipad Gen 1", price:"199.99", description:"Used, but hey it still works!")
+User.first.products.create(name:"McBook Pro", price:"10.99", description:"Used, as is!")
+User.first.products.create(name:"McBistro", price:"1.99", description:"Used, but better than new!")
+Product.all
+User.first.products
+User.last.products.create(name:"Zoomba", price:"1.99", description:"New, very good!")
+User.last.products.create(name:"Zoomzoom", price:"1.99", description:"New, very bad!")
+User.first.products
+Product.all
+User.last.products.all
+Product.first
+Product.first.user
+Product.first.user.first_name
+
+rails g model Address address:string user:references
+rake db:migrate
+
+User.find(4).address
+
+User.first.messages.all
+User.find(4).messages.find(5)
+```
