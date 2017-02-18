@@ -8,14 +8,6 @@
 To stop the web server, use **ctrl+C**
 
 
-```
-rails new project_name
-gem 'rails-footnotes', '>= 4.0.0', '<5'
-gem 'hirb'
-bundle install
-rails generate rails_footnotes:install
-```
-
 ### Console
 ```
 rails console  or  rails c
