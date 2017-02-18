@@ -17,4 +17,8 @@ rails generate rails_footnotes:install
 ```
 
 ### Console
-**rails console** or **rails c**
+```
+rails console  or  rails c
+```
+### Database use
+By default, Rails does not use MySQL. Rails uses a database called SQLite, which is the one we recommended you develop in as it is incredibly easy and all of your database information is actually contained in a single file. If you want to deploy your app, you may have to switch (i.e., deploying to Heroku will require you to use PostgreSQL). But for the most part, if you are able to write code that works with SQLite, you will have no problem switching to a different database for production.
