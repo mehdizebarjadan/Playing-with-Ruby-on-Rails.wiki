@@ -21,6 +21,8 @@ gem 'gem_name', '>= 1.3.0'
 ```
 The next step is to go to our terminal or command prompt, make sure we are inside our rails project and enter bundle install. This will automatically find the gem we want and install it on our system. Once a gem is installed, we can add it to other projects without having to run `bundle install`. Once the gem is installed refer to the gem's documentation on how to use it.
 
+*** 
+
 ### Couple of useful gems:
 
 ### hirb
