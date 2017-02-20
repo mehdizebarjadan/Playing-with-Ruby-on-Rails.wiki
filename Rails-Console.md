@@ -14,7 +14,7 @@ rails c
 ```
 It is important to remember when we created the model we created a class called User and we are going to learn some of the built-in methods from ActiveRecord::Base, the class our object inherit from by default. Let's learn some commands:
 
-.new
+### .new
 
 The .new command creates a new object, much like any other class. If we type in `User.new` we should see it create a new User but, just like creating other objects, we need to capture this new object in a variable. So we can do:
 ```
