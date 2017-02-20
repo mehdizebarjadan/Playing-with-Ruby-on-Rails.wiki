@@ -37,7 +37,7 @@ Now this is a model with some attributes. Notice the name of the model is **capi
 :time
 :timestamp
 ```
-We will talk about the  **:references** datatype in the relationship section.
+We will talk about the  **:references** datatype in the [relationship section](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Relationships#home----rails--models--relationships).
 
 When you create a new model, you should see it create a couple of files. One will be the model file, named after the model name. Another one is the migration file, which we'll cover more in depth in another section.The migrations are a way to grow/change your database schema over time, so once a migration file is created we need to migrate it to our database.   
 To do this, we type ` rake db:migrate` after each time there is a migration file made. This will actually create the database attached to our model.
