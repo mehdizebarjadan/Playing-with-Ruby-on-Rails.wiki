@@ -82,7 +82,10 @@ Please do the following
     rails new user_login_project
     cd user_login_project
     > add needed Gems eg. gem 'hirb'
+    gem 'rails-footnotes', '>= 4.0.0', '<5'
     bundle install
+    rails generate rails_footnotes:install
+
 ```
 
 ```
@@ -222,7 +225,9 @@ User.find(1).products.find([2,3])
 rails new dojo_ninjas
 cd dojo_ninjas
 > add needed Gems eg. gem 'hirb'
+gem 'rails-footnotes', '>= 4.0.0', '<5'
 bundle install
+rails generate rails_footnotes:install
 ```
 
 ```
