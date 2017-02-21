@@ -82,9 +82,15 @@ Please do the following
     cd user_login_project
     > add needed Gems eg. gem 'hirb'
     bundle install
+```
+
+```
     rails g model User first_name:string last_name:string email_address:string age:integer
     rake db:migrate
     rails c
+```
+
+```
     user1 = User.new(first_name:"Cercei", last_name:"Lannister", age:35) or you can do the following
     User.create(first_name:"Fname", last_name:"Lname", email_address:"emial@address.com", age:21)  #=> doesn't need variable and return object back to us in case want to do somthing fancy on page
     User.create(first_name:"Fname1", last_name:"Lname1", email_address:"emial1@address.com", age:21)
@@ -145,9 +151,8 @@ In console:
     m[:age] = 15
     m.save
     User.find(4).destroy
-
-#######
-a = User.create(first_name:"te",last_name:"tes",email_address:"tet@test.ca",age:43)
+    
+    a = User.create(first_name:"te",last_name:"tes",email_address:"tet@test.ca",age:43)
 
 ```
 
@@ -192,3 +197,97 @@ This is what you'll do:
 -How would you only retrieve the first_names of the ninja that belongs to the second dojo and order the result by created_at DESC order?   
 -Delete the second dojo. How could you adjust your model so that it automatically removes all of the ninjas associated with that dojo?   
 -Make sure that you feel completely comfortable with using .all, .valid?, .where, .order, .limit, .save, .create, .errors, and other methods.
+
+```
+# db:migrate runs (single) migrations that have not run yet.
+# db:create creates the database	
+.all 
+.valid? 
+.errors
+.create
+.order 
+.save 
+
+.limit  
+.where 
+
+User.where("id = 2")
+User.find(1).products.find([2,3])
+```
+
+```
+rails new dojo_ninjas
+cd dojo_ninjas
+> add needed Gems eg. gem 'hirb'
+bundle install
+```
+
+```
+rails g model Dojo name:string city:string state:string
+rails g model Ninja first_name:string last_name:string dojo:references
+rake db:migrate
+```
+
+```
+class Ninja < ActiveRecord::Base
+  belongs_to :dojo
+  validates :first_name, :last_name, presence: true
+end
+```
+
+```
+class Dojo < ActiveRecord::Base
+  has_many :ninjas, dependent: :destroy
+  validates :name, :city, :state, presence: true
+  validates :state, length: { is: 2 }
+end
+```
+
+in console:
+```
+Dojo.create(name: "CodingDojo Silicon Valley", city: "Mountain View", state: "CA")
+Dojo.create(name: "CodingDojo Seattle", city: "Seattle", state: "WA")
+Dojo.create(name: "CodingDojo New York", city: "New York", state: "NY")
+
+Dojo.find(1).destroy
+Dojo.destroy_all
+
+Dojo.new(name: "CodingDojo Silicon Valley", city: "Mountain View", state: "CA").save
+Dojo.new(name: "CodingDojo Seattle", city: "Seattle", state: "WA").save
+Dojo.new(name: "CodingDojo New York", city: "New York", state: "NY").save
+m = Dojo.new(name:'moreName', city: 'moreCity')
+
+m.errors.full_messages
+
+Dojo.first.ninjas.create(first_name:'fn1', last_name:'ln1')
+Dojo.first.ninjas.create(first_name:'fn2', last_name:'ln2')
+Dojo.first.ninjas.create(first_name:'fn3', last_name:'ln3')
+
+Dojo.all
+Ninja.all 
+Dojo.first.ninjas.all
+Ninja.first.dojo
+
+Dojo.last.ninjas.create(first_name:'fn1_last', last_name:'ln1_last')
+Dojo.last.ninjas.create(first_name:'fn2_last', last_name:'ln2_last')
+Dojo.last.ninjas.create(first_name:'fn3_last', last_name:'ln3_last')
+
+Dojo.last.ninjas.all
+Dojo.first.ninjas.all
+Dojo.find(2)
+
+Dojo.find(2).ninjas.create(first_name:'fn1_2nd', last_name:'ln1_2nd')
+Dojo.find(2).ninjas.create(first_name:'fn2_2nd', last_name:'ln2_2nd')
+Dojo.find(2).ninjas.create(first_name:'fn3_2nd', last_name:'ln3_2nd')
+
+Dojo.all
+Ninja.all 
+Dojo.first.ninjas.all
+Ninja.first.dojo
+Ninja.find(2).dojo
+Ninja.last.dojo
+Dojo.find(2).destroy
+Dojo.first.ninjas.order(created_at: :desc)
+Dojo.find(2).ninjas.order(created_at: :desc)
+Ninja.where(first_name: 'fn2_last')
+```
