@@ -8,6 +8,7 @@
 * [Validations/Methods](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Validations-Methods)
 * [Relationships](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Relationships) 
 * [Migrations](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Migrations) 
+* [Practices](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices) 
 
 [ [+] ]() [**Controllers and Views**]()   
 [ [+] ]()[**Test Driven Development (TDD)**]()    
