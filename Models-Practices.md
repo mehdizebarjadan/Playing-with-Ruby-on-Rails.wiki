@@ -156,6 +156,8 @@ In console:
 
 ```
 
+***
+
 ## Dojo Ninjas [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
 
 Create a new project called 'dojo_ninjas' and have it use the default SQLite database for both development and testing environment. For this project, you're going to need the following tables/models
