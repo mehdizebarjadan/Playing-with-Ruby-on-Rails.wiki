@@ -36,3 +36,116 @@ Know how to get the users sorted by their first name (order by first_name DESC).
 See ordering rules and more here: http://guides.rubyonrails.org/active_record_querying.html#ordering   
 Get the record of the user whose id is 3 and UPDATE the person's last_name to something else. Know how to do this directly in the console using .find and .save.   
 Know how to delete a record of a user whose id is 4 (use something like User.find(2).destroy...).   
+
+### Answers
+
+```
+1.new record
+
+    item = Item.new
+    item.new_record? #=> true
+
+    2.persisted
+
+    item.save
+    item.persisted? #=> true
+
+    3.changed
+
+    item.name = "other"
+    item.changed? #=> true
+
+    4.destroyed
+
+    item.destroy
+    item.destroyed? #=> true
+
+    User.all.sort_by{|h| h[:first_name] }
+    User.all.sort_by{|h| h[:first_name] }.reverse!
+
+    User.order(created_at: :desc)
+    User.order("created_at DESC")
+    User.order(:created_at)
+    User.order("created_at")
+    User.order('first_name DESC')
+    User.order(id: :desc)
+    User.order(id: :asc)
+    User.order(:first_name)
+    User.order('id ASC').reorder('first_name DESC')
+    User.find(2).update(first_name:"July")
+    a = User.create(first_name:"te",last_name:"tes",email:"tet@test.ca",age:43)
+    User.find(4).destroy
+```
+```
+    rails new user_login_project
+    cd user_login_project
+    > add needed Gems eg. gem 'hirb'
+    bundle install
+    rails g model User first_name:string last_name:string email_address:string age:integer
+    rake db:migrate
+    rails c
+    user1 = User.new(first_name:"Cercei", last_name:"Lannister", age:35) or you can do the following
+    User.create(first_name:"Fname", last_name:"Lname", email_address:"emial@address.com", age:21)  #=> doesn't need variable and return object back to us in case want to do somthing fancy on page
+    User.create(first_name:"Fname1", last_name:"Lname1", email_address:"emial1@address.com", age:21)
+    User.create(first_name:"Fname2", last_name:"Lname2", email_address:"emial2@address.com", age:22)
+    User.create(first_name:"Fname3", last_name:"Lname3", email_address:"emial3@address.com", age:23)
+    User.create(first_name:"Fname4", last_name:"Lname4", email_address:"emial4@address.com", age:24)
+    User.create(first_name:"Fname5", last_name:"Lname5", email_address:"emial5@address.com", age:25)
+    m = User.new(first_name:"Fname6", last_name:"Lname6", email_address:"emial6@address.com", age:26)
+    User.all
+    m.save
+    User.all
+    m.valid? #=> true
+    m = User.find(6)
+    m[:first_name] = "FnameChanged"
+    User.all
+    m.save
+    User.all
+    User.create(first_name:"Fname7", last_name:"Lname7", email_address:"emial7@address.com", age:27)
+    User.last.destroy
+    User.all
+```
+    
+Add validation in: [**`app/model/user.rb`**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/Rails/Models/Users/user_login_project/app/models/user.rb)
+```
+    class User < ActiveRecord::Base
+        EMAIL_REGEX = /\A([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]+)\z/i
+        validates :first_name, :last_name, presence: true, length: { in: 2..20, :message => "shold be between 2 to 20"}
+        validates :email_address, presence: true, uniqueness: { case_sensitive: false }, format: { with: EMAIL_REGEX }
+        validates :age, inclusion: { in: 10..150, :message => "shold be between 10 and 150"  }, presence: true, numericality: true
+        # numericality: { only_integer: true } #  numericality: { greater_than_or_equal_to: 10, less_than: 150, :message => "The age shold be between 10 and 150"}
+        # m[:age] = 350 and m.save this way the validation does not invoke, only on create and update the validation would be invoke
+        # m.errors.full_messages
+
+        before_save do
+          self.email_address.downcase!
+        end
+        # The difference between before_save and before_create is that before_create will only happen
+        # the first time and object is created, but before_save will happen both on the creation of an
+        # object and when we update the object.
+    end
+```
+
+In console:
+```
+    reload!
+    m = User.last
+    m.update(age: 500) #=> return false
+    m.errors.full_messages
+    User.all
+    User.first
+    User.last
+    User.order('first_name DESC')
+    User.order(created_at: :desc)
+    User.order("created_at DESC")
+    User.order('id DESC').reorder('first_name ASC')
+    User.find(5).update(age: 15)
+    m = User.find(5)
+    m[:age] = 15
+    m.save
+    User.find(4).destroy
+
+#######
+a = User.create(first_name:"te",last_name:"tes",email_address:"tet@test.ca",age:43)
+
+```
