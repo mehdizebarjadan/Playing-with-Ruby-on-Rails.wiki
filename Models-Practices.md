@@ -6,7 +6,6 @@
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
 
-***
 
 ## Users [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
 
