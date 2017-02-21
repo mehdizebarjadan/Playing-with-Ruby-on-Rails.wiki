@@ -22,21 +22,21 @@ Please do the following
 5. Get familiar with .save, .valid?, .new_record?
 6. Make sure prior to validations, you know how to add a new record even if some of the fields are empty.
 7. Now add validations to the model so that...      
-it requires the presence of the all four fields.   
-it requires the age to be numeric.   
-it requires the first_name and the last_name to be at least 2 characters each.   
-it requires the age to be at least 10 and below 150 (look into http://apidock.com/rails/ActiveModel/Validations/HelperMethods/validates_numericality_of for some help).   
-use .errors and .errors.full_messages so that you can see/display the error messages when the validations are failing   
+-it requires the presence of the all four fields.   
+-it requires the age to be numeric.   
+-it requires the first_name and the last_name to be at least 2 characters each.   
+-it requires the age to be at least 10 and below 150 (look into http://apidock.com/rails/ActiveModel/Validations/HelperMethods/validates_numericality_of for some help).   
+-use .errors and .errors.full_messages so that you can see/display the error messages when the validations are failing   
 8. Using the Ruby console...   
-See if it allows you to insert some records when the fields are not meeting the validation rules we set (e.g. try to create a record where age is 5 or above 150, or where the first name is just one character, etc).
-Make sure your console returns appropriate error messages when you try to save something that's not meeting the validation rules.   
-Know how to retrieve all users.   
-Know how to get the first user.   
-Know how to get the last user.   
-Know how to get the users sorted by their first name (order by first_name DESC).   
-See ordering rules and more here: http://guides.rubyonrails.org/active_record_querying.html#ordering   
-Get the record of the user whose id is 3 and UPDATE the person's last_name to something else. Know how to do this directly in the console using .find and .save.   
-Know how to delete a record of a user whose id is 4 (use something like User.find(2).destroy...).   
+-See if it allows you to insert some records when the fields are not meeting the validation rules we set (e.g. try to create a record where age is 5 or above 150, or where the first name is just one character, etc).   
+-Make sure your console returns appropriate error messages when you try to save something that's not meeting the validation rules.   
+-Know how to retrieve all users.   
+-Know how to get the first user.   
+-Know how to get the last user.   
+-Know how to get the users sorted by their first name (order by first_name DESC).   
+-See ordering rules and more here: http://guides.rubyonrails.org/active_record_querying.html#ordering   
+-Get the record of the user whose id is 3 and UPDATE the person's last_name to something else. Know how to do this directly in the console using .find and .save.   
+-Know how to delete a record of a user whose id is 4 (use something like User.find(2).destroy...).   
 
 ### Answers
 
@@ -152,3 +152,43 @@ a = User.create(first_name:"te",last_name:"tes",email_address:"tet@test.ca",age:
 ```
 
 ## Dojo Ninjas [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
+
+Create a new project called 'dojo_ninjas' and have it use the default SQLite database for both development and testing environment. For this project, you're going to need the following tables/models
+
+1-Dojo
+* Have it include the name of the dojo and the city and state of each dojo   
+-Have the first dojo be "CodingDojo Silicon Valley" in "Mountain View", "CA".   
+-Have the second dojo be "CodingDojo Seattle" in "Seattle", "WA".   
+-Have the third dojo be "CodingDojo New York" in "New York", "NY".   
+
+2-Ninja   
+* Have it include first_name, last_name of each ninja in the dojo.   
+* Each dojo can have multiple ninjas and each ninja belongs to a specific dojo.  
+ 
+Please see the following diagram:   
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/DojoNinjas-attributes.png)]()
+
+**IMPORTANT INFO:** you should NEVER reference the foreign key. For example, Ninja.create(dojo_id: 5, ...) is BAD!  You should instead do something like this: Ninja.create(dojo: Dojo.first).  Always remember that if you're referencing a foreign key, you're doing something wrong!
+
+This is what you'll do:
+
+1. Start a new project (the name of the project should be 'dojo_ninjas')   
+2. Create appropriate tables/models using "rails generate model", "rake db:create" and "rake db:migrate".   
+3. Using Ruby console:   
+-Create 3 dojos (insert some blank entries just to make sure it's allowing you to insert empty entries   
+4. Change your models so that it does the following validations:   
+-For the dojo, require the presence of the name, city, and state; also require the state to be two characters long   
+-For the ninja, require the presence of the first name and last name   
+5. Make sure that your ninja model belongs to the dojo (specify this in the model for both the dojo and the ninja)   
+6. Using ruby console   
+-Delete the three dojos you created (e.g. Dojo.find(1).destroy; also look up destroy_all method)   
+-Create 3 additional dojos by using Dojo.new().    
+-Try to create a few more dojos but without specifying some of the required fields. Make sure that the validation works and generates the errors.   
+-Create 3 ninjas that belong to the first dojo you created.   
+-Create 3 more ninjas and have them belong to the second dojo you created.   
+-Create 3 more ninjas and have them belong to the third dojo you created.   
+-Make sure you understand how to get all of the ninjas for any dojo (e.g. get all the ninjas for the first dojo, second dojo, etc).   
+-How would you only retrieve the first_names of the ninja that belongs to the second dojo and order the result by created_at DESC order?   
+-Delete the second dojo. How could you adjust your model so that it automatically removes all of the ninjas associated with that dojo?   
+-Make sure that you feel completely comfortable with using .all, .valid?, .where, .order, .limit, .save, .create, .errors, and other methods.
