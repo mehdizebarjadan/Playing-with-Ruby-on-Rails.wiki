@@ -332,6 +332,9 @@ Using the console:
 1. know how to retrieve all blogs whose id is less than 5.   
 1. think of other potential information you may need for this application and get comfortable being able to pull information using the console.   
 
+
+### Answers
+
 ```
 rails new blog-post-message
 cd blog-post-message
@@ -444,3 +447,283 @@ Using the console
 1. Retrieve all messages associated with the first blog along with all the user information of those who left the messages.
 1. Grab all user information of those that own the first blog (make this work by allowing Blog.first.owners to work).
 1. Change it so that the first blog is no longer owned by the first user.
+
+### Answers
+
+```
+User.create(first_name:"fn_user5", last_name:"ln_user5", email:"user5@email.com")
+ a = User.new(first_name:"fn_user1", last_name:"ln_user1", email:"user1@email.com")
+Blog.create(name:"blog1", description:"des_blog1")
+```
+
+```
+rails new blog-post-message-II
+cd blog-post-message-II
+> add needed Gems eg. gem 'hirb'
+bundle install
+rails g model User first_name:string last_name:string email_address:string 
+rails g model Owner user:references blog:references
+rails g model Post title:string content:string blog:references user:references 
+rails g model Blog name:string description:string 
+rails g model Message author:string message:string user:references post:references
+rake db:migrate
+```
+
+```
+class User < ActiveRecord::Base
+  EMAIL_REGEX = /\A([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]+)\z/i
+  has_many :owners
+  has_many :messages
+  has_many :posts
+  has_many :blogs, through: :owners
+  
+  validates :first_name, presence: true
+  validates :last_name, presence: true
+  validates :email_address, presence: true
+  validates :email_address, format: { with: EMAIL_REGEX }  
+end
+```
+
+```
+class Post < ActiveRecord::Base
+  belongs_to :blog
+  belongs_to :user
+  has_many :messages
+
+  validates :content, presence: true
+  validates :title, presence: true
+end
+```
+
+```
+class Owner < ActiveRecord::Base
+  belongs_to :user
+  belongs_to :blog
+end
+```
+
+```
+class Message < ActiveRecord::Base
+  belongs_to :user
+  belongs_to :post
+
+  validates :author, presence: true
+  validates :message, presence: true
+end
+```
+
+```
+class Blog < ActiveRecord::Base
+  has_many :owners
+  has_many :posts
+  has_many :users, through: :owners
+
+  validates :name, presence: true
+  validates :description, presence: true
+end
+```
+
+Using the console
+
+1.Create 5 users
+```
+User.create(first_name:"Fname1", last_name:"Lname1", email_address:"emial1@address.com")
+User.create(first_name:"Fname2", last_name:"Lname2", email_address:"emial2@address.com")
+User.create(first_name:"Fname3", last_name:"Lname3", email_address:"emial3@address.com")
+User.create(first_name:"Fname4", last_name:"Lname4", email_address:"emial4@address.com")
+User.create(first_name:"Fname5", last_name:"Lname5", email_address:"emial5@address.com")
+```
+
+2.Create 5 blogs
+```
+Blog.create(name:"blogName1", description:"blogDescription1")
+Blog.create(name:"blogName2", description:"blogDescription2")
+Blog.create(name:"blogName3", description:"blogDescription3")
+Blog.create(name:"blogName4", description:"blogDescription4")
+Blog.create(name:"blogName5", description:"blogDescription5")
+```
+
+3.Have the first 3 blogs be owned by the first user
+```
+u = User.first 
+b1 = Blog.first 
+b2 = Blog.find(2) 
+b3 = Blog.find(3)
+o = Owner.new
+o.user = u
+o.blog = b1
+o.save
+o = Owner.new
+o.user = u
+o.blog = b2
+o.save
+o = Owner.new
+o.user = u
+o.blog = b3
+o.save
+
+simple way:
+Owner.create(user: User.first, blog: Blog.first)
+Owner.create(user: User.first, blog: Blog.find(2))
+Owner.create(user: User.first, blog: Blog.find(3))
+```
+
+4.Have the 4th blog you create be owned by the second user
+```
+b4 = Blog.find(4)
+u = User.find(2) 
+o = Owner.new
+o.user = u
+o.blog = b4
+o.save
+
+simple way:
+Owner.create(user: User.second, blog: Blog.find(4))
+```
+
+5.Have the 5th blog you create be owned by the last user
+```
+b5 = Blog.find(5)
+u = User.last
+o = Owner.new
+o.user = u
+o.blog = b5
+o.save
+
+simple way:
+Owner.create(user: User.last, blog: Blog.find(5))
+```
+
+6.Have the third user own all of the blogs that were created.
+```
+u = User.find(3) 
+b1 = Blog.first 
+b2 = Blog.find(2) 
+b3 = Blog.find(3)
+b4 = Blog.find(4) 
+b5 = Blog.find(5)
+o = Owner.new
+o.user = u
+o.blog = b1
+o.save
+o = Owner.new
+o.blog = b2
+o.save
+o = Owner.new
+o.blog = b3
+o.save
+o = Owner.new
+o.blog = b4
+o.save
+o = Owner.new
+o.blog = b5
+o.save
+
+simple way:
+Owner.create(user: User.third, blog: Blog.first)
+Owner.create(user: User.third, blog: Blog.find(2))
+Owner.create(user: User.third, blog: Blog.find(3))
+Owner.create(user: User.third, blog: Blog.find(4))
+Owner.create(user: User.third, blog: Blog.last)
+```
+
+7.Have the first user create 3 posts for the blog with an id of 2. 
+```
+#   Remember that you shouldn't do Post.create(user: User.first, blog_id: 2) 
+#   but more like Post.create(user: User.first, blog: Blog.find(2)). 
+#   Again, you should never reference the foreign key in Rails.
+Post.create(user: User.first, blog: Blog.find(2), title:"title1", content:"content1")
+Post.create(user: User.first, blog: Blog.find(2), title:"title2", content:"content2")
+Post.create(user: User.first, blog: Blog.find(2), title:"title3", content:"content3")
+```
+
+8.Have the second user create 5 posts for the last Blog.
+```
+Post.create(user: User.find(2), blog: Blog.last, title:"title1", content:"content1")
+Post.create(user: User.find(2), blog: Blog.last, title:"title2", content:"content2")
+Post.create(user: User.find(2), blog: Blog.last, title:"title3", content:"content3")
+Post.create(user: User.find(2), blog: Blog.last, title:"title4", content:"content4")
+Post.create(user: User.find(2), blog: Blog.last, title:"title5", content:"content5")
+```
+
+9.Have the 3rd user create several posts for different blogs.
+```
+Post.create(user: User.find(3), blog: Blog.first, title:"title1", content:"content1")
+Post.create(user: User.find(3), blog: Blog.find(3), title:"title2", content:"content2")
+Post.create(user: User.find(3), blog: Blog.last, title:"title3", content:"content3")
+```
+
+10.Have the 3rd user create 2 messages for the first post created and 3 messages for the second post created
+```
+Message.create(user: User.find(3), post: Post.first, author:"author1" , message:"message1")
+Message.create(user: User.find(3), post: Post.first, author:"author2" , message:"message2")
+Message.create(user: User.find(3), post: Post.second, author:"author1" , message:"message1")
+Message.create(user: User.find(3), post: Post.second, author:"author2" , message:"message2")
+Message.create(user: User.find(3), post: Post.second, author:"author3" , message:"message3")
+```
+
+11.Have the 4th user create 3 messages for the last post you created.
+```
+Message.create(user: User.fourth, post: Post.last, author:"author1" , message:"message1")
+Message.create(user: User.fourth, post: Post.last, author:"author2" , message:"message2")
+Message.create(user: User.fourth, post: Post.last, author:"author3" , message:"message3")
+```
+
+12.Change the owner of the 2nd post to the last user.
+```
+Post.second.update(user: User.last)
+```
+
+13.Change the 2nd post's content to be something else.
+```
+Post.second.update(content:"something else")
+```
+
+14.Retrieve all blogs owned by the 3rd user (make this work by simply doing: User.find(3).blogs).
+```
+class User < ActiveRecord::Base
+  has_many :blogs, through: :owners
+end
+
+User.find(3).blogs
+```
+
+15.Retrieve all posts that were created by the 3rd user
+```
+User.find(3).posts
+```
+16.Retrieve all messages left by the 3rd user
+```
+User.find(3).messages
+```
+
+17.Retrieve all posts associated with the first blog as well as who left these posts.  
+```
+b = Blog.first.posts
+b.select("user_id")
+Blog.first.posts.select("user_id")
+
+Blog.find(1).posts.select(:id, :title, :content, :first_name, :last_name).joins(:user)
+```
+
+Join the users table and posts table, establish which columns I wan't to select.    
+It's important to remember that where always returns an array of users     
+Even if only one instance is found its going to be an array and you're going to     
+have to use .first, and when we get to actually displaying them it's going to be .each   
+That is why I added the .first at the end of the query   
+ 
+18.Retrieve all messages associated with the first blog along with all the user information of those who left the messages.
+```
+Blog.first.posts.joins(:user).select("*")
+Blog.first.posts.joins(:user).select(:first_name, :last_name, :message, :id)
+```
+
+19.Grab all user information of those that own the first blog (make this work by allowing Blog.first.owners to work).
+```
+Blog.first.owners
+```
+
+20.Change it so that the first blog is no longer owned by the first user.
+```
+Owner.find_by(user_id=1, blog_id=1).update(user_id: 2)
+```
