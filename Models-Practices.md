@@ -450,11 +450,6 @@ Using the console
 
 ### Answers
 
-```
-User.create(first_name:"fn_user5", last_name:"ln_user5", email:"user5@email.com")
- a = User.new(first_name:"fn_user1", last_name:"ln_user1", email:"user1@email.com")
-Blog.create(name:"blog1", description:"des_blog1")
-```
 
 ```
 rails new blog-post-message-II
