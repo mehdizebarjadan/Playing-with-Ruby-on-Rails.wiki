@@ -410,3 +410,5 @@ Blog.where('id < 5')
 Our blog just got a little bit more complicated. We're going to make all of our blogs private and only allow certain users to access different blogs. We're also only going to allow the registered users from leaving messages and comments. Here is the new ERD.
 
 Before doing this, please read: [Active Record Associations](http://guides.rubyonrails.org/association_basics.html#the-has_many-through-association)
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Blogs-Posts-Messages_II-fields-attributes.png)]()
