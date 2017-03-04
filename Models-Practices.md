@@ -330,3 +330,76 @@ Using the console:
 1. know how to retrieve all blogs.   
 1. know how to retrieve all blogs whose id is less than 5.   
 1. think of other potential information you may need for this application and get comfortable being able to pull information using the console.   
+
+```
+rails new blog-post-message
+cd blog-post-message
+> add needed Gems eg. gem 'hirb'
+bundle install
+rails g model Blog name:string description:string
+rails g model Post title:string content:string blog:references
+rails g model message author:string message:string post:references
+rake db:migrate
+```
+
+```
+class Blog < ActiveRecord::Base
+  has_many :posts, dependent: :destroy
+  validates :description, presence: true
+  validates :name, presence: true
+end
+```
+
+```
+class Post < ActiveRecord::Base
+  has_many :messages
+  belongs_to :blog
+  validates :content, presence: true
+  validates :title, length: { minimum: 7 }
+end
+```
+
+```
+class Message < ActiveRecord::Base
+  belongs_to :post
+  validates :message, presence: true
+  validates :author, presence: true
+end
+```
+
+in console:
+```
+Blog.create(name: "blog1", description: "description1")
+Blog.create(name: "blog2", description: "description2")
+Blog.create(name: "blog3", description: "description3")
+Blog.create(name: "blog4", description: "description4")
+Blog.create(name: "blog5", description: "description5")
+
+Blog.first.posts.create(title:"title01", content:"content1")
+Blog.first.posts.create(title:"title02", content:"content2")
+Blog.first.posts.create(title:"title03", content:"content3")
+Blog.find(2).posts.create(title:"title01", content:"content1")
+Blog.find(2).posts.create(title:"title02", content:"content2")
+Blog.find(2).posts.create(title:"title03", content:"content3")
+Blog.find(3).posts.create(title:"title01", content:"content1")
+Blog.find(3).posts.create(title:"title02", content:"content2")
+Blog.find(3).posts.create(title:"title03", content:"content3")
+Blog.find(4).posts.create(title:"title01", content:"content1")
+Blog.find(4).posts.create(title:"title02", content:"content2")
+Blog.find(4).posts.create(title:"title03", content:"content3")
+Blog.last.posts.create(title:"title01", content:"content1")
+Blog.last.posts.create(title:"title02", content:"content2")
+Blog.last.posts.create(title:"title03", content:"content3")
+
+Blog.first.posts.first.messages.create(author:"author1", message:"message1")
+Blog.first.posts.first.messages.create(author:"author2", message:"message2")
+Blog.first.posts.first.messages.create(author:"author3", message:"message3")
+
+Blog.first.posts.all 
+Blog.last.posts.all.order(title: :DESC)
+Blog.first.posts.first.update(title:'1stPostUpdated')
+Post.first.update(title:'1stPostUpdated')
+Post.third.destroy
+Blog.all
+Blog.where('id < 5')
+```
