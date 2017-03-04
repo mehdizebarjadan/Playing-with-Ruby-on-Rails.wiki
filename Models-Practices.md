@@ -2,7 +2,7 @@
 
 # [Users](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#users-)
 # [Dojo Ninjas](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#dojo-ninjas-)
-
+# [Blogs/Posts/Messages]()
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
 
@@ -299,3 +299,7 @@ Dojo.first.ninjas.order(created_at: :desc)
 Dojo.find(2).ninjas.order(created_at: :desc)
 Ninja.where(first_name: 'fn2_last')
 ```
+
+***
+
+## Blogs/Posts/Messages [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
