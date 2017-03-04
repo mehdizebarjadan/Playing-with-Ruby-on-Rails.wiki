@@ -412,3 +412,35 @@ Our blog just got a little bit more complicated. We're going to make all of our 
 Before doing this, please read: [Active Record Associations](http://guides.rubyonrails.org/association_basics.html#the-has_many-through-association)
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Blogs-Posts-Messages_II-fields-attributes.png)]()
+
+IMPORTANT INFO: When you do any of these assignments in this chapter, you should NEVER reference the foreign key. For example, Message.create(post_id: 1, user_id: 5, ...) is BAD! You should instead do something like this: Message.create(post: Post.first, user: User.find(5)). Always remember that if you're referencing a foreign key, you're not doing something right!
+
+**CLARIFICATION:** When you do these assignments, when we state that we want to get all the blogs by User 1, we're referring to all blogs who are owned by User 1 and NOT the blogs where User 1 wrote posts. This distinction is important.
+
+Based on the new diagram:
+
+* Create appropriate models
+* Create appropriate validations (think about what fields you would need to require, what other validation rules you would need)
+
+Using the console
+
+1. Create 5 users
+1. Create 5 blogs
+1. Have the first 3 blogs be owned by the first user
+1. Have the 4th blog you create be owned by the second user
+1. Have the 5th blog you create be owned by the last user
+1. Have the third user own all of the blogs that were created.
+1. Have the first user create 3 posts for the blog with an id of 2. Remember that you shouldn't do Post.create(user: User.first, blog_id: 2) but more like Post.create(user: User.first, blog: Blog.find(2)). Again, you should never reference the foreign key in Rails.
+1. Have the second user create 5 posts for the last Blog.
+1. Have the 3rd user create several posts for different blogs.
+1. Have the 3rd user create 2 messages for the first post created and 3 messages for the second post created
+1. Have the 4th user create 3 messages for the last post you created.
+1. Change the owner of the 2nd post to the last user.
+1. Change the 2nd post's content to be something else.
+1. Retrieve all blogs owned by the 3rd user (make this work by simply doing: User.find(3).blogs).
+1. Retrieve all posts that were created by the 3rd user
+1. Retrieve all messages left by the 3rd user
+1. Retrieve all posts associated with the first blog as well as who left these posts.  
+1. Retrieve all messages associated with the first blog along with all the user information of those who left the messages.
+1. Grab all user information of those that own the first blog (make this work by allowing Blog.first.owners to work).
+1. Change it so that the first blog is no longer owned by the first user.
