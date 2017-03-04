@@ -303,3 +303,30 @@ Ninja.where(first_name: 'fn2_last')
 ***
 
 ## Blogs/Posts/Messages [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
+
+Start a new project and create the models for the ERD below. This is an application that allows people to create blogs, write posts for each blog, and leave messages for a post.
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/blog-post-msg-fields-attributes.png)]()
+
+Create the migration files as well as the models for the application above.
+
+Implement the following validations:
+
+1. require the presence of name and description for the blog.   
+1. require the presence of title and content for the posts, require the title to be at least 7 characters long.   
+1. require author and message for the messages. Require the message to be at least 15 characters long.   
+
+IMPORTANT INFO: When you do any of these assignments in this chapter, you should NEVER reference the foreign key.  For example, Post.create(blog_id: 5, ...) is BAD!  You should instead do something like this: Post.create(blog: Blog.find(5)).  Always remember that if you're referencing a foreign key, you're not doing something right!   
+
+Using the console:   
+
+1. create 5 new blogs.   
+1. create several posts for each blog.   
+1. create several messages for the first post.   
+1. know how to retrieve all posts for the first blog.   
+1. know how to retrieve all posts for the last blog (sorted by title in the DESC order).   
+1. know how to update the first post's title.   
+1. know how to delete the third post (have the model automatically delete all messages associated with the third post when you delete the third post).   
+1. know how to retrieve all blogs.   
+1. know how to retrieve all blogs whose id is less than 5.   
+1. think of other potential information you may need for this application and get comfortable being able to pull information using the console.   
