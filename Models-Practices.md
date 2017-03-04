@@ -3,6 +3,7 @@
 # [Users](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#users-)
 # [Dojo Ninjas](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#dojo-ninjas-)
 # [Blogs/Posts/Messages](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#blogspostsmessages-)
+# [Blogs/Posts/Messages II]()
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
 
@@ -403,3 +404,9 @@ Post.third.destroy
 Blog.all
 Blog.where('id < 5')
 ```
+
+## Blogs/Posts/Messages II [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
+
+Our blog just got a little bit more complicated. We're going to make all of our blogs private and only allow certain users to access different blogs. We're also only going to allow the registered users from leaving messages and comments. Here is the new ERD.
+
+Before doing this, please read: [Active Record Associations](http://guides.rubyonrails.org/association_basics.html#the-has_many-through-association)
