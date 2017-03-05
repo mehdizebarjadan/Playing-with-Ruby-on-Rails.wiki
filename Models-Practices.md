@@ -4,6 +4,7 @@
 # [Dojo Ninjas](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#dojo-ninjas-)
 # [Blogs/Posts/Messages](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#blogspostsmessages-)
 # [Blogs/Posts/Messages II](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#blogspostsmessages-ii-)
+# [Polymorphism]()
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
 
@@ -728,3 +729,5 @@ Blog.first.owners
 ```
 Owner.find_by(user_id=1, blog_id=1).update(user_id: 2)
 ```
+
+## Polymorphism [↑]()
