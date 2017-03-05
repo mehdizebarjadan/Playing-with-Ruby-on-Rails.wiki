@@ -715,6 +715,12 @@ Blog.first.posts.joins(:user).select(:first_name, :last_name, :message, :id)
 
 19.Grab all user information of those that own the first blog (make this work by allowing Blog.first.owners to work).
 ```
+class Blog < ActiveRecord::Base
+  has_many :users, through: :owners
+end
+```
+
+```
 Blog.first.owners
 ```
 
