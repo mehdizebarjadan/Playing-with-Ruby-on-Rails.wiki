@@ -731,3 +731,16 @@ Owner.find_by(user_id=1, blog_id=1).update(user_id: 2)
 ```
 
 ## Polymorphism [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
+
+In Ruby on Rails, there is a concept called Polymorphism and we can easily allow a single model to take multiple forms. This allows the model to belong to more than one model at a time.
+
+We're going to add another model (Comment) to our previous assignment. Let's say that we want to allow the user to leave a comment for either a user, blog, post or a message. Instead of creating a new comment table for each element (e.g. user_comments, blog_comments, post_comments, message_comments), we just want to create a single comments table but have a field in the comments table that specifies which model/table (user, blog, post, message) the comment is for.
+
+Polymorphism in Rails 4, can be easy to implement. Be self sufficient and look around for the polymorphic command to generate a Polymorphic model. By general rule, the polymorphic column is the table name with an added able on the end. (i.e. commentable: references{polymorphic} )
+
+Add a new model to the previous assignment where now a model called Comment can take comments for a user, blog, post, or a message.
+
+Test using the console and make sure it allows you to add, update, delete comments for a user, blog, post, and a message. 
+
+Note:
+For more Polymorphism knowledge study this: [Polymorphic Associations](http://guides.rubyonrails.org/association_basics.html#polymorphic-associations)
