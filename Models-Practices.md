@@ -6,6 +6,7 @@
 # [Blogs/Posts/Messages II](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#blogspostsmessages-ii-)
 # [Polymorphism](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#polymorphism-)
 # [Friends](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#friends-)
+# [Playing with Migrations]()
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
 
@@ -843,3 +844,5 @@ So far our models have been able to reference the associated model without any i
 [Self Joins](http://guides.rubyonrails.org/association_basics.html#self-joins)
 
 [The has_many :through Association](http://guides.rubyonrails.org/association_basics.html#the-has-many-through-association)
+
+## Playing with Migrations [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
