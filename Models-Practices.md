@@ -846,3 +846,197 @@ So far our models have been able to reference the associated model without any i
 [The has_many :through Association](http://guides.rubyonrails.org/association_basics.html#the-has-many-through-association)
 
 ## Playing with Migrations [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
+
+The importance of being able to manipulate your database cannot be overstated, both through using ActiveRecord but also being able to modify your rails files, here we reiterate how to do migrations and reinforce model manipulation.
+
+Make a new rails project.
+
+```
+rails new migration_practice
+```
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/migrations-practice.gif)]()   
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/migrations-DB.png)]()
+
+Great! Now go to that folder: cd migration_practice
+
+Let's make a migration called users_table:
+```
+rails g migration users_table
+```
+Our DB folder looks like this:
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/migrations-DB-folder.png)]()
+
+Let's open that file sitting in migrate folder, should look like this:
+```
+class UsersTable < ActiveRecord::Migration
+ def change
+  create_table :contents do |t|
+  end
+ end
+end
+```
+Let's modify our migration with a few lines to create a table!
+```
+class UsersTable < ActiveRecord::Migration
+ def change
+  create_table :contents do |t|
+   t.string :user_name
+   t.string :last_name
+   t.timestamps
+  end
+ end
+end
+```
+Now, let's migrate it:
+```
+rake db:migrate
+```
+Rails builds a few new files!
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/migrations-DB-NewFile.png)]()
+
+If we open up that schema now...
+```
+ActiveRecord::Schema.define(version:20150810170144)
+do
+ create_table :contents, force: :cascade do |t|
+  t.string "user_name"
+  t.string "last_name"
+  t.datetime "created_at"
+  t.datetime "updated_at"
+ end
+end
+```
+Something doesn't look right - the table name is contents, but we want to name it user. Let's make a new migration to fix that!
+
+```
+rails g migration update_users_name
+```
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/migrations-DB-Update.png)]()
+
+Note this is an empty file again!
+
+Let's fix that!
+```
+class UpdateUsersName < ActiveRecord::Migration
+#the migration had update_users_name, rails automatically adjusts the class to UpdateUsersName
+ def change
+  rename_table :contents, :users
+#rename_table is the method of change, :contents is the old name, :users is the new name.
+  end
+ end
+end
+```
+But it's not migrated... let's migrate it:
+```
+rake db:migrate
+```
+Now our schema looks like this!
+```
+ActiveRecord::Schema.define(version:20150810173613)
+do
+ create_table "users", force: :cascade do |t|
+  t.string "user_name"
+  t.string "last_name"
+  t.datetime "created_at"
+  t.datetime "updated_at"
+ end
+end
+```
+Let's add a column to our table:
+```
+rails g migration users_new_column_friends
+```
+Again this is an empty migration - let's solve that.
+```
+class UsersNewColumnFriends < ActiveRecord::Migration
+ def change
+  add_column :users, :friends, :string
+#add_column is a method of change, :users is our table that we are targeting, :friends is the column we are adding and :string is the data type of that column.
+  end
+ end
+end
+```
+And migrate it:
+```
+rake db:migrate
+```
+And now our schema looks like this:
+```
+ActiveRecord::Schema.define(version:20150810174613)
+do
+ create_table "users", force: :cascade do |t|
+  t.string "user_name"
+  t.string "last_name"
+  t.datetime "created_at"
+  t.datetime "updated_at"
+  t.string "friends"
+ end
+end
+```
+ List of Migration Methods:
+```
+create_table :table_name, (options)
+drop_table :table_name
+change_table :table_name, (options)
+rename_table :table_name, :new_name
+add_column :table_name, :column_name, :column_type, (options)
+rename_column :table_name, :column_name, :new_column_name
+change_column :table_name, column_name, :column_type,(options)
+remove_column :table_name, :column_name, :column_type, (options)
+add_index :table_name, :column_names, (options): Adds a new index with the name of the column. Other options include :name, :unique (e.g. { name: 'users_name_index', unique: true }) and :order (e.g. { order: { name: :desc } }).
+remove_index :table_name, column: :column_name Removes the index specified by column_name.
+remove_index :table_name, name: :index_name Removes the index specified by index_name.
+```
+What about removing stuff???
+
+Two options - add migrations to change things using the above methods
+
+**rollback**
+
+Let's show a rollback!
+
+Okay - let's say we don't actually want friends in our users table.
+```
+rake db:rollback
+```
+And now our schema is back to looking like this:
+```
+ActiveRecord::Schema.define(version:20150810173613)
+do
+ create_table "users", force: :cascade do |t|
+  t.string "user_name"
+  t.string "last_name"
+  t.datetime "created_at"
+  t.datetime "updated_at"
+ end
+end
+```
+If we run a rake:
+```
+rake db:migrate
+```
+Now, we will re-add friends. 
+
+Let's go back to our friendless schema by rolling back:
+```
+rake db:rollback
+```
+Now delete the migration! Our file structure now looks like this:
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/migrations-DB-Update.png)]()
+
+We can now run a migration with no problems - and our friends column will not be re-added!
+
+WARNING: DON'T DELETE A MIGRATION BEFORE YOU ARE ROLLED BACK PAST IT AND MAKE SURE THAT ANY MIGRATION THAT IS AFTER THIS DOESN'T DEPEND ON THE DELETED MIGRATION!
+
+That's why sometimes its just better to add new modifying migrations.
+
+One last thing:
+```
+rails g model model_name
+```
+... will generate an initial model as well as an initial migration of the _create_table_ type if you want to eliminate the model and migration from your project, rather than rollback and delete, use rails destroy model _model_name_ which will remove the migration as well as the associated files.
