@@ -5,6 +5,7 @@
 # [Blogs/Posts/Messages](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#blogspostsmessages-)
 # [Blogs/Posts/Messages II](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#blogspostsmessages-ii-)
 # [Polymorphism](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#polymorphism-)
+# [Friends]()
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby02.png)](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Fundamentals-Practices)
 
@@ -822,3 +823,5 @@ class Blog < ActiveRecord::Base
   validates :description, presence: true
 end
 ```
+
+## Friends [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
