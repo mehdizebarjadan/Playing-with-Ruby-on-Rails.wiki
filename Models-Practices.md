@@ -744,3 +744,81 @@ Test using the console and make sure it allows you to add, update, delete commen
 
 Note:
 For more Polymorphism knowledge study this: [Polymorphic Associations](http://guides.rubyonrails.org/association_basics.html#polymorphic-associations)
+
+## Answers
+
+```
+rails new blog-post-message-II
+cd blog-post-message-II
+> add needed Gems eg. gem 'hirb'
+bundle install
+rails g model User first_name:string last_name:string email_address:string 
+rails g model Owner user:references blog:references
+rails g model Post title:string content:string blog:references user:references 
+rails g model Blog name:string description:string 
+rails g model Message author:string message:string user:references post:references
+rails g model Comment comment:string
+rake db:migrate
+```
+```
+class Comment < ActiveRecord::Base
+  belongs_to :commentable, polymorphic: true
+end
+```
+```
+class User < ActiveRecord::Base
+  EMAIL_REGEX = /\A([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]+)\z/i
+  has_many :owners
+  has_many :messages
+  has_many :posts
+  has_many :blogs, through: :owners
+  has_many :comments, as: :commentable
+  
+  validates :first_name, presence: true
+  validates :last_name, presence: true
+  validates :email_address, presence: true
+  validates :email_address, format: { with: EMAIL_REGEX }  
+end
+```
+
+```
+class Post < ActiveRecord::Base
+  belongs_to :blog
+  belongs_to :user
+  has_many :messages
+  has_many :comments, as: :commentable
+
+  validates :content, presence: true
+  validates :title, presence: true
+end
+```
+
+```
+class Owner < ActiveRecord::Base
+  belongs_to :user
+  belongs_to :blog
+end
+```
+
+```
+class Message < ActiveRecord::Base
+  belongs_to :user
+  belongs_to :post
+  has_many :comments, as: :commentable
+
+  validates :author, presence: true
+  validates :message, presence: true
+end
+```
+
+```
+class Blog < ActiveRecord::Base
+  has_many :owners
+  has_many :posts
+  has_many :users, through: :owners
+  has_many :comments, as: :commentable
+
+  validates :name, presence: true
+  validates :description, presence: true
+end
+```
