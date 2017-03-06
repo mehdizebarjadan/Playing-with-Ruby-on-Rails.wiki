@@ -825,3 +825,21 @@ end
 ```
 
 ## Friends [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices#home----rails--models--practices)
+
+Given the following ERD:
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/Friends-ERD.png)]()
+
+Come up with a way to do the following:
+
+1. User.first should retrieve the first user information
+1. User.first.friends should display all the friend information of the first user (this should include the first name and last name of all the friends of User.first).
+1. Find out how you can retrieve all users who are NOT a friend with the first User.   
+
+So far our models have been able to reference the associated model without any issue (i.e. rails g model Blog user:references). Usually we have a column such as user which references the User Class and allows us to query from Blog to the User who created that Blog (i.e. Blog.first.user.name). However with this assignment we are going to have a friends column that references a Class of Friends? Wait that doesnt seem quite right. Our friend column should reference a User through our Friendships table. In this way we can then use our Friendships table to specify that our friend should belong to the class of "User". This will allow our reference to come back to point at a User Object. (i.e. User.first.friends)
+
+Study some more!
+
+[Self Joins](http://guides.rubyonrails.org/association_basics.html#self-joins)
+
+[The has_many :through Association](http://guides.rubyonrails.org/association_basics.html#the-has-many-through-association)
