@@ -838,7 +838,7 @@ Come up with a way to do the following:
 
 So far our models have been able to reference the associated model without any issue (i.e. rails g model Blog user:references). Usually we have a column such as user which references the User Class and allows us to query from Blog to the User who created that Blog (i.e. Blog.first.user.name). However with this assignment we are going to have a friends column that references a Class of Friends? Wait that doesnt seem quite right. Our friend column should reference a User through our Friendships table. In this way we can then use our Friendships table to specify that our friend should belong to the class of "User". This will allow our reference to come back to point at a User Object. (i.e. User.first.friends)
 
-Study some more!
+**Study some more!**
 
 [Self Joins](http://guides.rubyonrails.org/association_basics.html#self-joins)
 
