@@ -4,7 +4,7 @@
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting-Up) [**Setting Up**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Setting-Up)  
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Models) [**Models**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Models)   
 [ [-] ]() **Controllers and Views**   
-* [Routes and RESTful]()
+* [Routes and RESTful](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Routes-and-RESTful)
 * [Controllers]()
 * [Views]()
 * [Form Helpers]()
