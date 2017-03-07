@@ -43,11 +43,11 @@ There are many other fancy ways of putting together routing rules but for now, p
 
 **Non-Resourceful Routes (see examples below)**
 ```
-match 'photos/show' => 'photos#show', :via=> [:get, :post]
-match ':controller/:action/:id/:user_id'
-match ':controller/:action/:id/with_user/:user_id'
-match 'exit'=> 'sessions#destroy', :as=> :logout (creates logout_url/logout_path)
-match "/stories"=> redirect("/posts")
-match "/stories/:name"=> redirect("/posts/%{name}")
-root :to=> 'pages#main'
+1. match 'photos/show' => 'photos#show', :via=> [:get, :post]
+2. match ':controller/:action/:id/:user_id'
+3. match ':controller/:action/:id/with_user/:user_id'
+4. match 'exit'=> 'sessions#destroy', :as=> :logout (creates logout_url/logout_path)
+5. match "/stories"=> redirect("/posts")
+6. match "/stories/:name"=> redirect("/posts/%{name}")
+7. root :to=> 'pages#main'
 ```
