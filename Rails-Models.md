@@ -10,6 +10,6 @@
 * [Migrations](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Migrations) 
 * [Practices](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Models-Practices) 
 
-[ [+] ]() [**Controllers and Views**]()   
+[ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views) [**Controllers and Views**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views)   
 [ [+] ]()[**Test Driven Development (TDD)**]()    
 _**process:** write the tests, make it pass, refactor, and repeat._   
