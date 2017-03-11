@@ -179,7 +179,163 @@ With this in mind, please complete the following mini tasks:
 * When a http GET request to '/users/total' is received, have it render the total number of users.​
 
 ### Answers
+```
+rails new models_and_controllers
+gem 'rails-footnotes', '>= 4.0.0', '<5'
+gem 'hirb'
+bundle install
+rails generate rails_footnotes:install
+```
+* When a http GET request to '/users' is received, have your rails app display, in json format, all of the users that are in your database. 
+	Have your users table be composed of simply its id, name, created_at, and updated_at.
+```
+rails g model User name:string
+rake db:migrate
+rails g controller Users index
+```
+in Routes
+```
+Rails.application.routes.draw do
+  get '/users/1' => 'users#json'
+end
+```
+in `app/controllers/users_controller.rb`
+```
+class UsersController < ApplicationController
+  def json
+  	@users = User.all
+  	render json: @users
+  end
+end
+```
+in `app/controllers/views/users/index.html.erb` 
+```
+<h1>Users</h1>
+<table>
+	<tr>
+		<td>Name</td>
+		<td>Created At</td>
+	</tr>
+	<% @users.each do |user| %>
+	<tr>
+		<td><%= user.name %></td>
+		<td><%= user.created_at %></td>
+	</tr>
+	<% end %>
+</table>
+```
 
+* When a http GET request to '/users/new' is received, have it render: an empty form to create a new user.
+
+in Routes
+```
+Rails.application.routes.draw do
+  get 'users/new'
+end
+```
+in `app/controllers/views/users/new.html.erb` 
+```
+<h2>New</h2>
+<form action='/users/' method='post'>
+	<input name="authenticity_token" value="<%= form_authenticity_token %>" type='hidden'>
+	<input type="text" name="name" placeholder='User Name'/><br/>
+	<input type="submit" value="Create" />
+</form>
+
+```
+
+in `config/routes.rb` 
+```
+post "users" => 'users#create'
+```
+in `app/controllers/users_controller.rb`
+```
+def create
+  	@user = User.create( name: params[:name])
+  	redirect_to '/users/index'  	
+end
+```
+* When a http GET request to '/users/create' is received, have your rails app create a new user in the database with a random name and 
+then redirect to '/users'. Up to you how you create this random name. You could randomly pick from 25-30 names in the array or have it 
+be some random string. [You'll later learn a better way to use the 'create' method using http PUT request but for now let's just do 
+this using a GET request as you haven't yet learned how to integrate form submission with rails]'
+```
+def create
+  if params[:name] == ""
+    params[:name] = (0...8).map { ('a'..'z').to_a[rand(26)] }.join
+    @user = User.create( name: params[:name])
+  else
+    @user = User.create( name: params[:name])
+  end
+	redirect_to '/users/index'  	
+end
+```
+
+* When a http GET request to '/users/1' is received, have it show, in json format, user 1's information.
+
+in Routes
+```
+Rails.application.routes.draw do
+  get '/users/1' => 'users#one'
+end
+```
+in `app/controllers/users_controller.rb`
+```
+class UsersController < ApplicationController
+  def one
+  	@users = User.find(1)
+  	render json: @users
+  end
+end
+```
+* When a http GET request to '/users/1/edit' is received, have it render: a form with user 1's information in the appropriate input field.'
+
+in Routes
+```
+Rails.application.routes.draw do
+  get 'users/edit'
+  get '/users/1/edit' => 'users#edit'
+  post '/users/update' => 'users#update'
+end
+```
+in `app/controllers/users_controller.rb`
+```
+class UsersController < ApplicationController
+  def edit
+  	@users = User.find(1)   
+  end
+  def update
+    User.update(User.find(1), name: params[:name])
+    redirect_to '/users/index'
+  end
+end
+```
+
+in `app/controllers/views/users/edit.html.erb` 
+```
+<h1>User Edit</h1>
+<form action='/users/update' method='post'>
+	<input name="authenticity_token" value="<%= form_authenticity_token %>" type='hidden'>
+	<input type="text" name="name" placeholder='<%= @users.name %>'/><br/>
+	<input type="submit" value="Update User" />
+</form>
+```
+* When a http GET request to '/users/total' is received, have it render the total number of users.​
+
+in Routes
+
+```
+Rails.application.routes.draw do
+  get '/users/total' => 'users#total'
+end
+```
+in `app/controllers/users_controller.rb`
+```
+def total
+  	@total = User.count
+  	render :text =>  @total
+end
+```
 ***
 
 ## ???? [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Practices#home----rails--controllers-and-views--practices)
