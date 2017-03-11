@@ -13,7 +13,7 @@ Let's do a few exercises to make sure that you're feeling comfortable with Rail'
 The purpose of this assignment is to get you comfortable using routes, controllers, sessions, flash, as well as get comfortable transferring what you learned in the previous chapter about models and use them together with the new concepts you've just learned.
 
 Please complete the following:
-* ​When a http GET request to 'http://localhost:3000/hello' is sent, have it display a simple text that says 'Hello CodingDojo!'
+* ​When a http GET request to 'http://localhost:3000/hello' is sent, have it display a simple text that says 'Hello Mehdi!'
 * When a http GET request to 'http://localhost:3000/say/hello' is sent, have it display a simple text that says 'Saying Hello!'
 * When a http GET request to 'http;//localhost:3000/say/hello/joe' is sent, have it display a simple text that says 'Saying Hello Joe!'
 * When a http GET request to 'http;//localhost:3000/say/hello/michael' is sent, have it redirect to a url of 'say/hello/joe'.
@@ -30,7 +30,7 @@ bundle install
 rails generate rails_footnotes:install
 ```
 * When a http GET request to 'http://localhost:3000/hello' is sent, 
-	have it display a simple text that says 'Hello CodingDojo!'
+	have it display a simple text that says 'Hello Mehdi!'
 ```
 rails g controller Hello index
 ```
@@ -44,7 +44,7 @@ in Controllers
 ```
 class HelloController < ApplicationController
   def index
-  	render :text => 'Hello CodingDojo!'
+  	render :text => 'Hello Mehdi!'
   end
 end
 ```
