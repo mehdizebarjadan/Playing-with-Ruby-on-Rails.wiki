@@ -15,7 +15,7 @@ This will generate an empty controller file. If you know what specific methods y
 ```
 rails generate controller [controller name here] [list of methods separated by space]
 ```
-Example: rails generate controller Comments index new edit
+Example: `rails generate controller Comments index new edit`
 
 Or simply...
 ```
