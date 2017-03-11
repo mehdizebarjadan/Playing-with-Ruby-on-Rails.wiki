@@ -34,13 +34,13 @@ rails generate rails_footnotes:install
 ```
 rails g controller Hello index
 ```
-# in Routes
+in Routes
 ```
 Rails.application.routes.draw do
   get '/hello/' => 'hello#index'
 end
 ```
-# in Controllers
+in Controllers
 ```
 class HelloController < ApplicationController
   def index
@@ -53,13 +53,13 @@ end
 ```
 rails g controller Say index
 ```
-# in Routes
+in Routes
 ```
 Rails.application.routes.draw do
   get '/say/hello' => 'say#hello'
 end
 ```
-# in Controllers
+in Controllers
 ```
 class SayController < ApplicationController
   def hello
@@ -70,13 +70,13 @@ end
 3. When a http GET request to 'http;//localhost:3000/say/hello/joe' is sent, 
 	have it display a simple text that says 'Saying Hello Joe!'
 
-# in Routes
+in Routes
 ```
 Rails.application.routes.draw do
   get '/say/hello/joe' => 'say#joe'
 end
 ```
-# in Controllers
+in Controllers
 ```
 class SayController < ApplicationController
   def hello
@@ -90,14 +90,14 @@ end
 4. When a http GET request to 'http;//localhost:3000/say/hello/michael' is sent, 
 	have it redirect to a url of 'say/hello/joe'.
 
-# in Routes
+in Routes
 ```
 Rails.application.routes.draw do
   get '/say/hello/joe' => 'say#joe'
   get '/say/hello/michael' => 'say#michael'
 end
 ```
-# in Controllers
+in Controllers
 ```
 class SayController < ApplicationController
   def hello
@@ -114,13 +114,13 @@ end
 5. When a http GET request to 'http://localhost:3000' is sent, have the 'say' controller's 
 	index method handle the response; have it render a text that says 'What do you want me to say?
 
-# in Routes
+in Routes
 ```
 Rails.application.routes.draw do
   root 'say#index'
 end
 ```
-# in Controllers
+in Controllers
 ```
 class SayController < ApplicationController
   def index
