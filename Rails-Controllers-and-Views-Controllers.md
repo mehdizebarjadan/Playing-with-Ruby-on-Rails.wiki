@@ -112,10 +112,10 @@ Here we have queried for all the users, which we discussed in the models section
 
 It is important to understand that these are, in fact, instance variables. This means that as soon as we render the view and send the results back to the user, our server terminates this instance - including all the instance variables. The same thing happens when we do a redirect_to: we are making the browser perform a new HTTP request, so any instance variables we had prior to doing the redirect_to are going to be erased - F-O-R-E-V-E-R. Or until the next request. But sometimes we are going to want to send information along with a redirect_to, and we can!
 
-An example of using @
+### An example of using @
 Imagine that we wanted to create a simple web app shown below:
 
-img
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/SimpleWebApp.png)]()
 
 How would this be done? Although this is not exactly following the RESTful routes as technically in RESTful, we are supposed to have a new page on localhost/products/new that displays the form for the user to create a new product. Anyhow, let's not worry too much about making everything RESTful (most good developers use RESTful as good guidelines, but this does not mean you can't deviate a little bit).  
 
