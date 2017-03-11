@@ -138,7 +138,7 @@ end
 Before we proceed further, there are few additional things we'll need to do:
 
 We'll need to tell `routes.rb` that we're following the RESTful routes for products. We do this by adding `resources :products` in that file. If you don't want to add all 7 restful routes, you can also add: `post "products" => "products#create"`.
-Let's also create some fake products. We can do this by opening the rails terminal and creating new products by typing: `Product.create( name: 'Name01', description: 'Description01')`.
+Let's also create some fake products. We can do this by opening the rails terminal and creating new products by typing: `Product.create( name: 'Name01', description: 'Description01')`.   
 Above codes assume that the form you have in the view file looks like below:
 ```
 <form action='/products/' method='post'>
