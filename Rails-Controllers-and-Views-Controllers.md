@@ -95,3 +95,57 @@ One other important thing to keep in mind is that redirect_to and render **are n
 ***
 
 ### Passing Information to the Views Using @variables
+
+Passing variables to the view is very easy in Rails. We just need to put @ in front of a variable name in the controller. This makes the variable an instance variable (remember the Ruby chapter) and it becomes automatically available to the view files.
+
+For example, our application has an index page, which displays all the users we have. If a user comes to our index page, we need to query the database for all of our users and display them to the current user (on the index page).
+
+When the browser makes the request to our server, we create an instance of our controller and perform the code we have in our method. So in our method we will query the database, and render a view with our new list of users.
+
+class UsersController < ApplicationController
+  def index
+    @users = User.all
+  end
+end
+Here we have queried for all the users, which we discussed in the models section, and rendered the index view (implicitly). Since we have  rendered the view, our instance variable, @users, is still alive, because we have yet to leave our back-end, (our instance of the controller). Perhaps the index view has HTML/CSS/JS code that makes a table out of all the users, and it can now send the HTML/CSS/JS back to the browser to display the table. Simple as that!
+
+It is important to understand that these are, in fact, instance variables. This means that as soon as we render the view and send the results back to the user, our server terminates this instance - including all the instance variables. The same thing happens when we do a redirect_to: we are making the browser perform a new HTTP request, so any instance variables we had prior to doing the redirect_to are going to be erased - F-O-R-E-V-E-R. Or until the next request. But sometimes we are going to want to send information along with a redirect_to, and we can!
+
+An example of using @
+Imagine that we wanted to create a simple web app shown below:
+
+img
+
+How would this be done? Although this is not exactly following the RESTful routes as technically in RESTful, we are supposed to have a new page on localhost/products/new that displays the form for the user to create a new product. Anyhow, let's not worry too much about making everything RESTful (most good developers use RESTful as good guidelines, but this does not mean you can't deviate a little bit).  
+
+Let's create a model called Product with name:string description:text and also migrate these changes to the database. Once this is done, let's create a controller called Products and create a method called index. To do this, type the following in the terminal (in your current rails project directory):
+```
+rails g model Product name:string description:text
+rake db:migrate
+rails g controller Products index
+```
+Your code in the controller may look like below after adding a new method called create:
+```
+def index
+  @products = Product.all
+end
+def create
+  @product = Product.create( name: params[:name], description: params[:description])
+  redirect_to '/products/index'
+end
+```
+Before we proceed further, there are few additional things we'll need to do:
+
+We'll need to tell `routes.rb` that we're following the RESTful routes for products. We do this by adding `resources :products` in that file. If you don't want to add all 7 restful routes, you can also add: `post "products" => "products#create"`.
+Let's also create some fake products. We can do this by opening the rails terminal and creating new products by typing: `Product.create( name: 'Dojo Cups', description: 'Awesome cups')`.
+Above codes assume that the form you have in the view file looks like below:
+```
+<form action='/products/' method='post'>
+  <input name="authenticity_token" value="<%= form_authenticity_token %>" type="hidden">
+  <input type='text' name='name' />
+  <textarea name='description'></textarea>
+  <input type='submit' value='Create' />
+</form>
+```
+In essence, everything you did in the previous chapter (models) can be directly inserted in the controller and its appropriate method. This was precisely why we had you study the models as all the things you did in the console can be applied directly here! Also, note the hidden input called `authenticity_token`. Rails forms require an authenticity token as a built-in measure to avoid cross-site-scripting. If you don't have this in the form, Rails will throw you an error.
+
