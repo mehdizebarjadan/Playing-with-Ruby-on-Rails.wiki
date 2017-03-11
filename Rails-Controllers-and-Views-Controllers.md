@@ -38,7 +38,7 @@ end
 ```
 Seemingly, this code does nothing, but if you start up our rails server and go to http://localhost:3000/users/new you will see the following:
 
-img
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/UsersNew.png)]()
 
 So if the controller is responsible for picking which view to load, then how is this happening? Black magic? No, not quite! This is called rendering by default. This means that unless your method specifically renders or redirects to another method, the method will attempt to load a view by the same name of the method (e.g. going to http://localhost:3000/users/new routes to the Users controller to the new method which renders the new.html.erb in the users view folder; note that each controller has its own view folder). If you don't want to load the default view, then we have two options.
 
