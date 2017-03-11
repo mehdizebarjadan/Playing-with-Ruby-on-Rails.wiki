@@ -9,7 +9,7 @@ To create a new controller, make sure you have a terminal window open and you ar
 ```
 rails generate controller [controller name here]
 ```
-Example: rails generate controller Comments 
+Example: `rails generate controller Comments` 
 
 This will generate an empty controller file. If you know what specific methods you want in the controller, you can enter them on the command line, and those methods will be automatically defined in the controller file that is generated. For example:
 ```
