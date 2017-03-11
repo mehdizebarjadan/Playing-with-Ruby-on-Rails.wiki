@@ -206,7 +206,9 @@ def create
   render text: 'created a new product'
 end
 ```
-Whatever is printed on the controller shows up in the console.  We can only render the type of response (jSON, view file, or text).  Using render text to debug your rails application can become extremely helpful as you don't have to check the console but can immediately see a content of any variable directly on the screen.
+Whatever is printed on the controller shows up in the console.   
+We can only render the type of response (jSON, view file, or text).   
+Using render text to debug your rails application can become extremely helpful as you don't have to check the console but can immediately see a content of any variable directly on the screen.
 
 ### Simplifying the messages in the console
 You may find what's logged in the console to be too much, making it harder for you to navigate things you printed/put in the controller as it may be buried underneath all the other logged messages. To prevent many logged activities from appearing in the console, you can adjust your config/environments/development.rb and add the following:
