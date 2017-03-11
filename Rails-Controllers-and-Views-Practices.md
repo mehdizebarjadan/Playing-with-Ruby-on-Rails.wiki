@@ -257,8 +257,9 @@ end
 ```
 * When a http GET request to '/users/create' is received, have your rails app create a new user in the database with a random name and 
 then redirect to '/users'. Up to you how you create this random name. You could randomly pick from 25-30 names in the array or have it 
-be some random string. [You'll later learn a better way to use the 'create' method using http PUT request but for now let's just do 
-this using a GET request as you haven't yet learned how to integrate form submission with rails]'
+be some random string.   
+[You'll later learn a better way to use the 'create' method using http PUT request but for now let's just do 
+this using a GET request as you haven't yet learned how to integrate form submission with rails]
 ```
 def create
   if params[:name] == ""
