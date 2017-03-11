@@ -40,9 +40,9 @@ Seemingly, this code does nothing, but if you start up our rails server and go t
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/UsersNew.png)]()
 
-So if the controller is responsible for picking which view to load, then how is this happening? Black magic? No, not quite! This is called rendering by default. This means that unless your method specifically renders or redirects to another method, the method will attempt to load a view by the same name of the method (e.g. going to http://localhost:3000/users/new routes to the Users controller to the new method which renders the new.html.erb in the users view folder; note that each controller has its own view folder). If you don't want to load the default view, then we have two options.
+So if the controller is responsible for picking which view to load, then how is this happening? This is called rendering by default. This means that unless your method specifically renders or redirects to another method, the method will attempt to load a view by the same name of the method (e.g. going to `http://localhost:3000/users/new` routes to the Users controller to the new method which renders the `new.html.erb` in the users view folder; note that each controller has its own view folder). If you don't want to load the default view, then we have two options.
 
-render
+### render
 Option One: render.   
 Render is used to create a full response (HTML, CSS, JavaScript) back to the user. If you want to display a page, you can use render to do that. We can use render to load whichever view we want. To render a different view than the method's default, we simply have to specify which view to load, using either render "filename" or render "folder/filename" if it is in a different view folder.
 ```
