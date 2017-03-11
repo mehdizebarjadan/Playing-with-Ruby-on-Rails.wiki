@@ -119,7 +119,7 @@ Imagine that we wanted to create a simple web app shown below:
 
 Although this is not exactly following the RESTful routes as technically in RESTful, we are supposed to have a new page on `localhost/products/new` that displays the form for the user to create a new product. Anyhow, let's not worry too much about making everything RESTful (most good developers use RESTful as good guidelines, but this does not mean you can't deviate a little bit).  
 
-Let's create a model called `Product` with `name:string description:text` and also migrate these changes to the database. Once this is done, let's create a controller called Products and create a method called index. To do this, type the following in the terminal (in your current rails project directory):
+Let's create a model called `Product` with `name:string description:text` and also migrate these changes to the database. Once this is done, let's create a controller called `Products` and create a method called `index`. To do this, type the following in the terminal (in your current rails project directory):
 ```
 rails g model Product name:string description:text
 rake db:migrate
@@ -138,7 +138,7 @@ end
 Before we proceed further, there are few additional things we'll need to do:
 
 We'll need to tell `routes.rb` that we're following the RESTful routes for products. We do this by adding `resources :products` in that file. If you don't want to add all 7 restful routes, you can also add: `post "products" => "products#create"`.
-Let's also create some fake products. We can do this by opening the rails terminal and creating new products by typing: `Product.create( name: 'Dojo Cups', description: 'Awesome cups')`.
+Let's also create some fake products. We can do this by opening the rails terminal and creating new products by typing: `Product.create( name: 'Name01', description: 'Description01')`.
 Above codes assume that the form you have in the view file looks like below:
 ```
 <form action='/products/' method='post'>
