@@ -29,7 +29,7 @@ gem 'hirb'
 bundle install
 rails generate rails_footnotes:install
 ```
-1. When a http GET request to 'http://localhost:3000/hello' is sent, 
+* When a http GET request to 'http://localhost:3000/hello' is sent, 
 	have it display a simple text that says 'Hello CodingDojo!'
 ```
 rails g controller Hello index
@@ -48,7 +48,7 @@ class HelloController < ApplicationController
   end
 end
 ```
-2. When a http GET request to 'http://localhost:3000/say/hello' is sent, 
+* When a http GET request to 'http://localhost:3000/say/hello' is sent, 
 	have it display a simple text that says 'Saying Hello!'
 ```
 rails g controller Say index
@@ -67,7 +67,7 @@ class SayController < ApplicationController
   end
 end
 ```
-3. When a http GET request to 'http;//localhost:3000/say/hello/joe' is sent, 
+* When a http GET request to 'http;//localhost:3000/say/hello/joe' is sent, 
 	have it display a simple text that says 'Saying Hello Joe!'
 
 in Routes
@@ -87,7 +87,7 @@ class SayController < ApplicationController
   end
 end
 ```
-4. When a http GET request to 'http;//localhost:3000/say/hello/michael' is sent, 
+* When a http GET request to 'http;//localhost:3000/say/hello/michael' is sent, 
 	have it redirect to a url of 'say/hello/joe'.
 
 in Routes
@@ -111,7 +111,7 @@ class SayController < ApplicationController
   end
 end
 ```
-5. When a http GET request to 'http://localhost:3000' is sent, have the 'say' controller's 
+* When a http GET request to 'http://localhost:3000' is sent, have the 'say' controller's 
 	index method handle the response; have it render a text that says 'What do you want me to say?
 
 in Routes
@@ -128,7 +128,7 @@ class SayController < ApplicationController
   end
 end
 ```
-6. When a http GET request to 'http://localhost:3000/times' is sent, have it tell you 
+* When a http GET request to 'http://localhost:3000/times' is sent, have it tell you 
 	how many times you have visited that page. When you first visit that url, it should 
 	say 'You visited this url 1 time'. Keep reloading the page to make sure the number goes up.
 ```
@@ -142,7 +142,7 @@ class TimesController < ApplicationController
   end
 end
 ```
-7. When a http GET request to 'http://localhost:3000/times/restart' is sent, have it reset the 
+* When a http GET request to 'http://localhost:3000/times/restart' is sent, have it reset the 
 	session and display a text that says 'Destroyed the session!'.
 ```
 Rails.application.routes.draw do
