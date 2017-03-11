@@ -22,7 +22,141 @@ Please complete the following:
 * When a http GET request to 'http://localhost:3000/times/restart' is sent, have it reset the session and display a text that says 'Destroyed the session!'.
 
 ### Answers
+```
+rails new routs_and_controllers
+gem 'rails-footnotes', '>= 4.0.0', '<5'
+gem 'hirb'
+bundle install
+rails generate rails_footnotes:install
+```
+1. When a http GET request to 'http://localhost:3000/hello' is sent, 
+	have it display a simple text that says 'Hello CodingDojo!'
+```
+rails g controller Hello index
+```
+# in Routes
+```
+Rails.application.routes.draw do
+  get '/hello/' => 'hello#index'
+end
+```
+# in Controllers
+```
+class HelloController < ApplicationController
+  def index
+  	render :text => 'Hello CodingDojo!'
+  end
+end
+```
+2. When a http GET request to 'http://localhost:3000/say/hello' is sent, 
+	have it display a simple text that says 'Saying Hello!'
+```
+rails g controller Say index
+```
+# in Routes
+```
+Rails.application.routes.draw do
+  get '/say/hello' => 'say#hello'
+end
+```
+# in Controllers
+```
+class SayController < ApplicationController
+  def hello
+  	render :text => 'Saying Hello!'
+  end
+end
+```
+3. When a http GET request to 'http;//localhost:3000/say/hello/joe' is sent, 
+	have it display a simple text that says 'Saying Hello Joe!'
 
+# in Routes
+```
+Rails.application.routes.draw do
+  get '/say/hello/joe' => 'say#joe'
+end
+```
+# in Controllers
+```
+class SayController < ApplicationController
+  def hello
+  	render :text => 'Saying Hello!'
+  end
+  def joe
+  	render :text => 'Saying Hello Joe!'
+  end
+end
+```
+4. When a http GET request to 'http;//localhost:3000/say/hello/michael' is sent, 
+	have it redirect to a url of 'say/hello/joe'.
+
+# in Routes
+```
+Rails.application.routes.draw do
+  get '/say/hello/joe' => 'say#joe'
+  get '/say/hello/michael' => 'say#michael'
+end
+```
+# in Controllers
+```
+class SayController < ApplicationController
+  def hello
+  	render :text => 'Saying Hello!'
+  end
+  def joe
+  	render :text => 'Saying Hello Joe!'
+  end
+  def michael
+  	redirect_to "/say/hello/joe"
+  end
+end
+```
+5. When a http GET request to 'http://localhost:3000' is sent, have the 'say' controller's 
+	index method handle the response; have it render a text that says 'What do you want me to say?
+
+# in Routes
+```
+Rails.application.routes.draw do
+  root 'say#index'
+end
+```
+# in Controllers
+```
+class SayController < ApplicationController
+  def index
+  	render :text => 'What do you want me to say???'
+  end
+end
+```
+6. When a http GET request to 'http://localhost:3000/times' is sent, have it tell you 
+	how many times you have visited that page. When you first visit that url, it should 
+	say 'You visited this url 1 time'. Keep reloading the page to make sure the number goes up.
+```
+rails g controller Times index
+```
+```
+class TimesController < ApplicationController
+  def index  
+  		flash[:key] = flash[:key] + 1
+  		render :text => flash[:key]
+  end
+end
+```
+7. When a http GET request to 'http://localhost:3000/times/restart' is sent, have it reset the 
+	session and display a text that says 'Destroyed the session!'.
+```
+Rails.application.routes.draw do
+  get '/times/restart' => 'times#restart'
+end
+```
+```
+class TimesController < ApplicationController
+  def restart
+  	session[:key] = 0
+  	render :text => 'Destroyed the session!'
+  end
+end
+```
 
 ***
 
