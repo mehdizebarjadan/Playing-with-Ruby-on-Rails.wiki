@@ -220,4 +220,4 @@ We also encourage you to adjust your config setting so that you can more easily 
 ### Advanced Rendering 
 You can refer to the Rail's official documentation to learn a lot more about different rendering methods (quickly scan through and spend no more than 5 minutes as you'll have a better understanding of all these after you've done all the assignments).
 
-http://guides.rubyonrails.org/layouts_and_rendering.html
+[Layouts and Rendering in Rails](http://guides.rubyonrails.org/layouts_and_rendering.html)
