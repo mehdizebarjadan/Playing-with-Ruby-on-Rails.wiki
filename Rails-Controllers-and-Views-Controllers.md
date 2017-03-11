@@ -150,3 +150,26 @@ Above codes assume that the form you have in the view file looks like below:
 ```
 In essence, everything you did in the previous chapter (models) can be directly inserted in the controller and its appropriate method. This was precisely why we had you study the models as all the things you did in the console can be applied directly here! Also, note the hidden input called `authenticity_token`. Rails forms require an authenticity token as a built-in measure to avoid cross-site-scripting. If you don't have this in the form, Rails will throw you an error.
 
+### flash
+Flash is similar to session in that it can store values in between HTTP requests, but with one large exception:  it is only available for one request/response cycle. So we can store some error messages, redirect_to another method and still render the view there and have access to the flash variable. The flash is a hash (it rhymes so it has to be true) which means we have to store our information using a key in the flash variable.
+```
+class UsersController < ApplicationController
+  def index
+    if errors?
+      flash[:error] = "You have errors"
+      redirect_to '/users/' #pathing will be explained later
+    else
+      flash[:success] = "You did it!"
+      redirect_to '/users/'
+    end
+  end
+end
+```
+Even though we are using the redirect_to method, the flash isn't an instance variable so it will be available for one more HTTP request/response cycle. You will often see people using flash like this:
+```
+redirect_to root_url, flash: { referral_code: 1234 }
+redirect_to root_url, notice: "You have successfully logged out."
+redirect_to root_url, alert: "You're stuck here!"
+```
+The top example is the most common way to pass values to the flash. The next two examples are a shortcut in Rails. The symbols  `:notice` and `:alert` are so common as keys in flash that you do not have to use the keyword `:flash` beforehand. Rails knows that `:notice` and `:alert` are both inside the flash.
+
