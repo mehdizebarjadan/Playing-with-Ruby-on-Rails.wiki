@@ -86,7 +86,7 @@ when do I use render vs redirect_to?
 
 It is important to understand the type of information we want to pass around and what type of action has just happened. If a user just registered at your site and the information was successfully saved to your database, then you are going to want to do a redirect_to. Why? Because if you submit a form and then a new view is rendered, you only sent one HTTP request; if you were to refresh the page, it would ask you to resubmit the form data and could possibly save the user again in the database, resulting in duplicate entries. By using redirect_to, then when the user refreshes the page, he is simply redoing the redirect_to action and loading a fresh new page.
 
-On the other hand, if the registration was a failure, then we would want to render. If we render the view with an error message and then the user refreshes the page after this render, the page would still have the error message; but remember, it has already failed registration, so it won't save the user's information to the database. Rendering also allows us to store the errors in an @instance_variable to display on our view page.
+On the other hand, if the registration was a failure, then we would want to render. If we render the view with an error message and then the user refreshes the page after this render, the page would still have the error message; but remember, it has already failed registration, so it won't save the user's information to the database. Rendering also allows us to store the errors in an `@instance_variable` to display on our view page.
 
 For more information [read this](https://gist.github.com/jcasimir/1210155).
 
