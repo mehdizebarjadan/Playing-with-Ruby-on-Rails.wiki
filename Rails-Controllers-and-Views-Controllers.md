@@ -187,3 +187,35 @@ class UsersController < ApplicationController
   end
 end
 ```
+
+***
+
+### Rendering Other Data
+
+From our controller, we can also render different output.
+
+For example, in the _**ProductsController**_ we can have
+```
+def index
+  @products = Product.all
+  render json: @products
+end
+def create
+  @product = Product.create( name: params[:name], description: params[:description])
+  puts @product
+  render text: 'created a new product'
+end
+```
+Whatever is printed on the controller shows up in the console.  We can only render the type of response (jSON, view file, or text).  Using render text to debug your rails application can become extremely helpful as you don't have to check the console but can immediately see a content of any variable directly on the screen.
+
+### Simplifying the messages in the console
+You may find what's logged in the console to be too much, making it harder for you to navigate things you printed/put in the controller as it may be buried underneath all the other logged messages. To prevent many logged activities from appearing in the console, you can adjust your config/environments/development.rb and add the following:
+```
+config.log_level = :warn
+```
+We also encourage you to adjust your config setting so that you can more easily find the information you print in the controller.
+
+### Advanced Rendering 
+You can refer to the Rail's official documentation to learn a lot more about different rendering methods (quickly scan through and spend no more than 5 minutes as you'll have a better understanding of all these after you've done all the assignments).
+
+http://guides.rubyonrails.org/layouts_and_rendering.html
