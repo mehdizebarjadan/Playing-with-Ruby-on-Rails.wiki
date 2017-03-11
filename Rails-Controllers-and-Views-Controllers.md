@@ -101,12 +101,13 @@ Passing variables to the view is very easy in Rails. We just need to put @ in fr
 For example, our application has an index page, which displays all the users we have. If a user comes to our index page, we need to query the database for all of our users and display them to the current user (on the index page).
 
 When the browser makes the request to our server, we create an instance of our controller and perform the code we have in our method. So in our method we will query the database, and render a view with our new list of users.
-
+```
 class UsersController < ApplicationController
   def index
     @users = User.all
   end
 end
+```
 Here we have queried for all the users, which we discussed in the models section, and rendered the index view (implicitly). Since we have  rendered the view, our instance variable, @users, is still alive, because we have yet to leave our back-end, (our instance of the controller). Perhaps the index view has HTML/CSS/JS code that makes a table out of all the users, and it can now send the HTML/CSS/JS back to the browser to display the table. Simple as that!
 
 It is important to understand that these are, in fact, instance variables. This means that as soon as we render the view and send the results back to the user, our server terminates this instance - including all the instance variables. The same thing happens when we do a redirect_to: we are making the browser perform a new HTTP request, so any instance variables we had prior to doing the redirect_to are going to be erased - F-O-R-E-V-E-R. Or until the next request. But sometimes we are going to want to send information along with a redirect_to, and we can!
