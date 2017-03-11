@@ -173,3 +173,17 @@ redirect_to root_url, alert: "You're stuck here!"
 ```
 The top example is the most common way to pass values to the flash. The next two examples are a shortcut in Rails. The symbols  `:notice` and `:alert` are so common as keys in flash that you do not have to use the keyword `:flash` beforehand. Rails knows that `:notice` and `:alert` are both inside the flash.
 
+### session
+Session in Rails is similar to session in PHP, except we do not need to start the session; it is there by default. Sessions in Rails should be used to store small objects such as id's. We should avoid using the session to store critical data, as sessions can be hijacked. For example, we will use the session to store the current user's id and not the user object itself; We will use the id in session to query the database when we need the user object. The session is just a hash: to store a new piece of data in it, simply set the key and value. It is important to remember that the session lives through HTTP request/response so when we want to remove a value we need to set the appropriate session key to nil. If you need to clear a whole session, you can use  session.clear (or: reset_session).
+```
+class UsersController < ApplicationController
+  def create
+    #adds the value in params[:id] to the :id key in session
+    session[:id] = params[:id] #we will talk about params in a bit
+  end
+  def log_out
+    #sets the session[:id] to nil, overwriting the previous value
+    session[:id] = nil
+  end
+end
+```
