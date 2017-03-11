@@ -21,9 +21,30 @@ Please complete the following:
 * When a http GET request to 'http://localhost:3000/times' is sent, have it tell you how many times you've visited that page. When you first visit that url, it should say 'You visited this url 1 time'. Keep reloading the page to make sure the number goes up.
 * When a http GET request to 'http://localhost:3000/times/restart' is sent, have it reset the session and display a text that says 'Destroyed the session!'.
 
+### Answers
+
+
 ***
 
 ## Integrating Models with the Controller [↑](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Practices#home----rails--controllers-and-views--practices)
+
+You should feel a little bit more comfortable about routes and controller. Let's now do a few exercises to make sure you feel comfortable using models with your controllers.
+
+In this exercise, you may need to use `render json`. For example, if you wanted to render JSON output of all of your products, you could do something like this:
+```
+def index
+  render json: Product.all
+end
+```
+With this in mind, please complete the following mini tasks:
+* ​When a http GET request to '/users' is received, have your rails app display, in json format, all of the users that are in your database. Have your users table be composed of simply its id, name, created_at, and updated_at.
+* When a http GET request to '/users/new' is received, have it render: a view file with an empty form to create a new user.
+* When a http GET request to '/users/create' is received, have your rails app create a new user in the database with a random name and then redirect to '/users'. Up to you how you create this random name. You could randomly pick from 25-30 names in the array or have it be some random string. [You'll later learn a better way to use the 'create' method using http POST request but for now let's just do this using a GET request as you haven't yet learned how to integrate form submission with rails]
+* When a http GET request to '/users/1' is received, have it show, in json format, user 1's information.
+* When a http GET request to '/users/1/edit' is received, have it render: a view file with a form with user 1's information in the appropriate input field.
+* When a http GET request to '/users/total' is received, have it render the total number of users.​
+
+### Answers
 
 ***
 
