@@ -117,9 +117,9 @@ Imagine that we wanted to create a simple web app shown below:
 
 [![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/SimpleWebApp.png)]()
 
-How would this be done? Although this is not exactly following the RESTful routes as technically in RESTful, we are supposed to have a new page on localhost/products/new that displays the form for the user to create a new product. Anyhow, let's not worry too much about making everything RESTful (most good developers use RESTful as good guidelines, but this does not mean you can't deviate a little bit).  
+Although this is not exactly following the RESTful routes as technically in RESTful, we are supposed to have a new page on `localhost/products/new` that displays the form for the user to create a new product. Anyhow, let's not worry too much about making everything RESTful (most good developers use RESTful as good guidelines, but this does not mean you can't deviate a little bit).  
 
-Let's create a model called Product with name:string description:text and also migrate these changes to the database. Once this is done, let's create a controller called Products and create a method called index. To do this, type the following in the terminal (in your current rails project directory):
+Let's create a model called `Product` with `name:string description:text` and also migrate these changes to the database. Once this is done, let's create a controller called Products and create a method called index. To do this, type the following in the terminal (in your current rails project directory):
 ```
 rails g model Product name:string description:text
 rake db:migrate
