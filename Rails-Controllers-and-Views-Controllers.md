@@ -90,4 +90,4 @@ On the other hand, if the registration was a failure, then we would want to rend
 
 For more information [read this](https://gist.github.com/jcasimir/1210155).
 
-One other important thing to keep in mind is that redirect_to and render are not like a return statement. Any code you have after a render or redirect_to will still run.
+One other important thing to keep in mind is that redirect_to and render **are not like a return statement**. Any code you have after a render or redirect_to will still run.
