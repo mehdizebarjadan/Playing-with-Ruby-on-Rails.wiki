@@ -1,1 +1,93 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework) > [Controllers and Views](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views) > Controllers
+
+
+After the routes determine which controller and method should be run, it is up to the  **controller** to make sense of the request and produce the appropriate output. We have been making controller-like things in PHP with our process pages. In Rails, we will write most of our logic in our models, and use the controller for control flow.
+
+While it is also important for a controller to be associated with a model, that doesn't mean that a controller can't access many other models. For example, you have a site that has many pictures on it, and each picture can have many comments made about it. The ' Pictures' controller should be in charge of saving and grabbing the photos to be displayed. And when we display a picture, we are going to want to display the comments, so the 'Pictures' controller can fetch all of the comments it needs from the database for each picture it is displaying. Now, when someone wants to comment on a photo, the saving of this new comment should be handled by the 'Comments' controller.
+
+To create a new controller, make sure you have a terminal window open and you are in the Rails project directory.
+```
+rails generate controller [controller name here]
+```
+Example: rails generate controller Comments 
+
+This will generate an empty controller file. If you know what specific methods you want in the controller, you can enter them on the command line, and those methods will be automatically defined in the controller file that is generated. For example:
+```
+rails generate controller [controller name here] [list of methods separated by space]
+```
+Example: rails generate controller Comments index new edit
+
+Or simply...
+```
+rails g controller [controller name here] [list of methods separated by space]
+```
+Notice that the controller name is capitalized and plural, which is the convention for naming a controller. If everything goes well you should see something like the following:
+
+[![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/NewController.png)]()
+
+After `rails g controller Users` you see two other words: `new` and `index`. These are methods that are going to be in my Users controller.
+
+One of the issues people have with Rails is Rails can sometimes be magical. If you run the command above and go to your new Users controller you will see the following code:
+```
+class UsersController < ApplicationController
+ def new
+ end
+ def index
+ end
+end
+```
+Seemingly, this code does nothing, but if you start up our rails server and go to http://localhost:3000/users/new you will see the following:
+
+img
+
+So if the controller is responsible for picking which view to load, then how is this happening? Black magic? No, not quite! This is called rendering by default. This means that unless your method specifically renders or redirects to another method, the method will attempt to load a view by the same name of the method (e.g. going to http://localhost:3000/users/new routes to the Users controller to the new method which renders the new.html.erb in the users view folder; note that each controller has its own view folder). If you don't want to load the default view, then we have two options.
+
+render
+Option One: render.   
+Render is used to create a full response (HTML, CSS, JavaScript) back to the user. If you want to display a page, you can use render to do that. We can use render to load whichever view we want. To render a different view than the method's default, we simply have to specify which view to load, using either render "filename" or render "folder/filename" if it is in a different view folder.
+```
+class UsersController < ApplicationController
+  def index
+   #renders the index.html.erb view in the views/users folder
+  end
+  def main
+    render "home" #renders the home.html.erb view in the views/users folder
+  end
+  def list
+    render "products/all" #renders the all.html.erb view in the views/products folder
+  end
+end
+```
+### redirect_to
+Option Two: redirect_to.    
+redirect_to redirects the browser to another controller/method. This causes a browser redirect, so it actually makes the browser send another HTTP request; this will be important when we discuss passing variables around. redirect_to doesn't actually load any views; it is a way to invoke another controller/method to render a view for you.
+```
+class UsersController < ApplicationController
+  def index
+    #renders the index.html.erb view in the users view folder
+  end
+  def main
+    if signed_in?
+      redirect_to "/users/show" #we can route with /controller/method, 
+ #but note that this is considered a bad practice in Rails.
+ #We will learn how to route in Rails in the 'routes' section
+    else
+      redirect_to new_users_path #this is the proper way to route in Rails
+    end
+  end
+  def show
+  end
+  def new
+  end
+end
+```
+### redirect_to vs render
+when do I use render vs redirect_to?
+
+It is important to understand the type of information we want to pass around and what type of action has just happened. If a user just registered at your site and the information was successfully saved to your database, then you are going to want to do a redirect_to. Why? Because if you submit a form and then a new view is rendered, you only sent one HTTP request; if you were to refresh the page, it would ask you to resubmit the form data and could possibly save the user again in the database, resulting in duplicate entries. By using redirect_to, then when the user refreshes the page, he is simply redoing the redirect_to action and loading a fresh new page.
+
+On the other hand, if the registration was a failure, then we would want to render. If we render the view with an error message and then the user refreshes the page after this render, the page would still have the error message; but remember, it has already failed registration, so it won't save the user's information to the database. Rendering also allows us to store the errors in an @instance_variable to display on our view page.
+
+For more information [read this](https://gist.github.com/jcasimir/1210155).
+
+One other important thing to keep in mind is that redirect_to and render are not like a return statement. Any code you have after a render or redirect_to will still run.
