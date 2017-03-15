@@ -18,8 +18,9 @@ Credit due to [this](http://stackoverflow.com/questions/8054165/using-put-method
 
 ## Delete Method - Using the DELETE Method
 Another key RESTful tool that is much harder to make from scratch ( ie, without scaffolds) is sending a DELETE HTTP request. If you're using Rails 4 (this sometimes works for Rails 3), you can make this happen by using a link that resembles the following. In this example, we are using blogs as our resource:
-
+```
 <a href= "blogs/<%= blog.id %>" data-method='delete'>delete this blog!</a>
+```
 Notice that we embed some Ruby code in our href attribute. You could just hard code a number in there like "blogs/5" but we normally use a tool like this from within an iterator loop (like .each, for instance). This works because of a JavaScript file included in the scaffolding code, which automatically looks for data-method in the anchor tag and submits a post with the _method parameter set to delete, like in the form above.
 
 If this doesn't work for you, consult this [article](http://stackoverflow.com/questions/4606860/rails-3-link-to-to-destroy-not-working?rq=1).
