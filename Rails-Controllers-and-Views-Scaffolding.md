@@ -55,7 +55,7 @@ def user_params
   params.require(:user).permit(:first_name, :last_name, :email, :age)
 end
 ```
-This method requires that the params has a :userobject and it will permit the fields first_name, last_name, email, and age. Once those items are permitted it returns the params with only the objects we required/permitted, this is for safety. Imagine if you had a field in your database that allowed someone to be an admin. A malicious user could alter the HTML form on your page and set user[admin] = true and if we just used params instead of verifying the params with user_params that malicious user could become an admin or possibly worse! We will always use a private function to determine which parameters we will allow to pass to our model. After we have made a new user based on the parameters we permitted we have:
+This method requires that the params has a :userobject and it will permit the fields first_name, last_name, email, and age. Once those items are permitted it returns the params with only the objects we required/permitted, this is for safety. Imagine if you had a field in your database that allowed someone to be an admin. A malicious user could alter the HTML form on your page and set user[admin] = true and if we just used params instead of verifying the params with user_params that malicious user could become an admin or possibly worse! **We will always use a private function to determine which parameters we will allow to pass to our model**. After we have made a new user based on the parameters we permitted we have:
 ```
 respond_to do |format|
   if @user.save
@@ -69,7 +69,7 @@ end
 ```
 Now, this may look intimidating at first but there are simply two different things happening here. The first is it is responding to the format that the request was in, was this an AJAX or just a regular HTTP request? If it was AJAX the format.json will take over otherwise the format.html will. This allows us to serve users who are not using JavaScript and can't make an AJAX call, but we won't normally worry about this, just assume that they will be using JavaScript. Next we have the if statement in which we try to save the @user. If it is successful we redirect to @user(this will be covered shortly) with a notice that we created successfully. If this fails, it will return a false and send us to the else where we render the action new. Now in the scaffolded form on the new.html.erb it will check to see if there are any errors attached to the @user and display them there. The only reason it should fail is if the information the user submitted doesn't pass your validations.
 
-The next two functions represent our update in CRUD:
+The next two functions represent our **update** in CRUD:
 ```
 def edit
 end
