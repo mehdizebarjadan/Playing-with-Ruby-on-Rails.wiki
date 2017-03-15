@@ -10,7 +10,8 @@
 * [Form Helpers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Form-Helpers)
 * [Helpers](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Helpers)
 * [Scaffolding](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Scaffolding)      
-* [Form / Hash Table / Security](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Form-HashTable-Security)     
+* [Form / Hash Table / Security](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Form-HashTable-Security)        
+* [Patch / Delete](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Patch-Delete)
 * [Practices](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views-Practices)
 
 [ [+] ]()[**Test Driven Development (TDD)**]()    
