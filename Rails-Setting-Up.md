@@ -8,5 +8,4 @@
 
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Models) [**Models**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Models)   
 [ [+] ](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views) [**Controllers and Views**](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-Controllers-and-Views)   
-[ [+] ]()[**Test Driven Development (TDD)**]()    
-_**process:** write the tests, make it pass, refactor, and repeat._   
+
