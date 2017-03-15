@@ -1,6 +1,6 @@
 [🔙](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails) 
 
-![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/practicing-rails.png)
+![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/ruby_banner.jpg)
 
 ## Welcome to Ruby on Rails
 
