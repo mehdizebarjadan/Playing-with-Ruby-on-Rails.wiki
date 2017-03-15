@@ -4,12 +4,13 @@
 
 Creating a resourceful route will also expose a number of helpers to the controllers and views in your application. In the case of resources :photos:
 
-photos_path returns /photos
-new_photo_path returns /photos/new
-edit_photo_path(:id) returns /photos/:id/edit
-for instance,edit_photo_path(10) returns /photos/10/edit
-photo_path(:id) returns /photos/:id
-for instance, photo_path(10) returns /photos/10
+* photos_path returns /photos
+* new_photo_path returns /photos/new
+* edit_photo_path(:id) returns /photos/:id/edit
+  * for instance,edit_photo_path(10) returns /photos/10/edit
+* photo_path(:id) returns /photos/:id
+  * for instance, photo_path(10) returns /photos/10
+
 You can see which helpers are available through your routes by typing in the terminal.
 ```
 rake routes
