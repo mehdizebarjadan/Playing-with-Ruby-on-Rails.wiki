@@ -73,7 +73,8 @@ All these tools/gems are super useful if you use it for exactly what they are bu
 Make sure that you add simple_form in the Gem file as well.
 
 ### Advantages of using Form Helpers (important)
-When using a form helper, it automatically adds a hidden attribute in the form called authenticity_token. This is used by Rails to prevent cross-site request forgery (please make sure you read the top response in http://stackoverflow.com/questions/941594/understanding-the-rails-authenticity-token). This is an important concept to understand. Even without using the form helpers, you can add the authenticity token manually and you'll get to practice this in one of the assignments.
+When using a form helper, it automatically adds a hidden attribute in the form called authenticity_token.   
+This is used by Rails to prevent cross-site request forgery (please make sure you read the top response in http://stackoverflow.com/questions/941594/understanding-the-rails-authenticity-token). This is an important concept to understand. Even without using the form helpers, you can add the authenticity token manually and you'll get to practice this in one of the assignments.
 When building a form with a lot of fields, using the 'simple_form' gem could save you lots of time!
 
 ### Disadvantages of using Form Helpers (important)
