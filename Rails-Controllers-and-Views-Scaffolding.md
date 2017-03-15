@@ -6,9 +6,10 @@ One of Rails great features is the ability to get a project up and going quickly
 
 rails g scaffold User first_name:string last_name:string email:string age:integer
 We generate scaffolds just like we would a model because scaffold is going to create a model, a controller and some views. Just like when we create a normal model we still need to rake db:migrate after, though. There isn't anything special in the model, but let's take a look at the controller it generates piece by piece.
-
+```
 class UsersController < ApplicationController
   before_action :set_user, only: [:show, :edit, :update, :destroy]
+```
 First is this before_action which will run the method set_user before the show, edit, update or destroy method is called.
 ```
 def set_user
