@@ -55,10 +55,10 @@ We can then create a new layout file that may look like below.
 ```
 
 ## Helpful Notes
-Use stylesheet_link_tag to include necessary CSS files you need for that particular layout.
-Use javascript_include_tag to include necessary javascript files you need for that particular layout.
-Include csrf_meta_tags for cross-site request forgery protection.
-You'll note that in Rails, when you create a new controller, it automatically creates a separate javascript file and a stylesheet file for each controller (e.g. /app/assets/javascripts/comments.js.coffee and /app/assets/stylesheets/comments.css.scss). By default the view file accesses the default layout file which is /views/layouts/application.html.erb. By default application.html.erb layout file accesses application.js and application.css which includes ALL JavaScript files and ALL CSS files that are available in the app/assets/javascripts and app/assets/stylesheets folder. This is fine for a small application but if you only need specific javascript files or stylesheet files for different controllers, it's recommended that you create a new layout file and only call the necessary JavaScript files and CSS files for that particular layout. In the assignment section, you'll get to practice the use of layout files.
+1. Use stylesheet_link_tag to include necessary CSS files you need for that particular layout.
+1. Use javascript_include_tag to include necessary javascript files you need for that particular layout.
+1. Include csrf_meta_tags for cross-site request forgery protection.
+1. You'll note that in Rails, when you create a new controller, it automatically creates a separate javascript file and a stylesheet file for each controller (e.g. /app/assets/javascripts/comments.js.coffee and /app/assets/stylesheets/comments.css.scss). By default the view file accesses the default layout file which is /views/layouts/application.html.erb. By default application.html.erb layout file accesses application.js and application.css which includes ALL JavaScript files and ALL CSS files that are available in the app/assets/javascripts and app/assets/stylesheets folder. This is fine for a small application but if you only need specific javascript files or stylesheet files for different controllers, it's recommended that you create a new layout file and only call the necessary JavaScript files and CSS files for that particular layout. In the assignment section, you'll get to practice the use of layout files.
 Why bother with a new layout?
 You may be wondering why we even have to bother about creating a layout. This is a valid question and if your application is very simple you probably won't need any new layout file, but you can probably just use the application layout (the one that's automatically created when you start a new rails project).
 
