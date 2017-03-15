@@ -4,7 +4,7 @@
 Here are a few tips and tricks that you will definitely want to use when you are making your own RESTful resources and form stuff without form helpers or simple_form. These are not workarounds as much as they are the insight into how Rails does some of its magic as well as why it bothers to do it. After doing some of these things by hand, hopefully, you will start to realize just how much Rails does for you in the background, so be grateful!
 
 ### RESTful Forms - Using the PATCH Method
-Ruby on Rails is a powerful development tool, which can be used to churn out polished products quite quickly. The trade off for such rapid development is that to get the speed, you must use the built-in tool Rails provides. This is especially true with the Rails form helpers. Using RESTful architecture and the form helpers, Rails forms are a breeze and can work seamlessly with your models. However, for some of our assignments, we ask you to build these HTML forms from scratch, so we should probably offer you a hand ourselves...Right?
+Ruby on Rails is a powerful development tool, which can be used to churn out polished products quite quickly. The trade off for such rapid development is that to get the speed, you must use the built-in tool Rails provides. This is especially true with the Rails form helpers. Using RESTful architecture and the form helpers, Rails forms are a breeze and can work seamlessly with your models. 
 
 If you don't know how to make your form for the edit/update routes using the correct HTTP method, fear not. By adding a hidden element to your form containing the following code:
 ```
