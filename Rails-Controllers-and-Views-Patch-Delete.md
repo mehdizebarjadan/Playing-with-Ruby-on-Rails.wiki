@@ -12,7 +12,7 @@ If you don't know how to make your form for the edit/update routes using the cor
     <input type="hidden"name="_method"value="patch">
 </form>
 ```
-You can achieve the correct result. What happens here is that most browsers (Chrome included), **will only allow GET and POST **requests to be sent. This code basically prepackages a **PATCH** request that can be unwrapped by a Rails server.
+You can achieve the correct result. What happens here is that most browsers (Chrome included), **will only allow GET and POST** requests to be sent. This code basically prepackages a **PATCH** request that can be unwrapped by a Rails server.
 
 Credit due to [this](http://stackoverflow.com/questions/8054165/using-put-method-in-html-form) Stackoverflow comment (the answer under the most popular one--a good example of why it pays to be vigilant when searching the web for answers!)
 
