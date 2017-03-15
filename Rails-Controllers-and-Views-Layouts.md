@@ -68,4 +68,4 @@ Let's say that your application gets quite complicated and your view file has se
 Also, let's say that one controller only needs access to 3 CSS files and 5 JavaScript files whereas another controller needs 10 completely different CSS and JavaScript files. Instead of loading all the CSS and the JavaScript files for all the controllers, by using a different layout (where each layout only retrieves the CSS/JS files it needs), you can make your web application run a little bit smoother as well. Also, we'll later introduce about 'Asset Pipeline' which minifies the CSS/JS files for you and combines them into a single file (one for the CSS and one for the js file). This is also possible because of the concept of a layout. This concept also appears when you study other MVC frameworks like .NET MVC.
 
 ### References
-* [Structuring Layouts](http://guides.rubyonrails.org/layouts_and_rendering.html#structuring-layouts)
+* [3 Structuring Layouts](http://guides.rubyonrails.org/layouts_and_rendering.html#structuring-layouts)
