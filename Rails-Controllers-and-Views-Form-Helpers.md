@@ -73,11 +73,11 @@ All these tools/gems are super useful if you use it for exactly what they are bu
 Make sure that you add simple_form in the Gem file as well.
 
 ### Advantages of using Form Helpers (important)
-When using a form helper, it automatically adds a hidden attribute in the form called authenticity_token.   
+1. When using a form helper, it automatically adds a hidden attribute in the form called authenticity_token.   
 This is used by Rails to prevent cross-site request forgery (please make sure you read the top response in http://stackoverflow.com/questions/941594/understanding-the-rails-authenticity-token). This is an important concept to understand. Even without using the form helpers, you can add the authenticity token manually and you'll get to practice this in one of the assignments.
-When building a form with a lot of fields, using the 'simple_form' gem could save you lots of time!
+1. When building a form with a lot of fields, using the 'simple_form' gem could save you lots of time!
 
 ### Disadvantages of using Form Helpers (important)
-Developers may spend too much time studying these methods and get stuck too often trying to find the exact method that would produce the desired HTML output. As developers often have to work in multiple languages/frameworks, getting too comfortable with one framework's form helpers may also get them confused when jumping on to another framework who would most likely have very different syntaxes for its own form helpers.
-These form helpers are great for building simple HTML strings. Whenever you have to customize the form more than what these gems are naturally built for, it normally takes way more time to customize the HTML form using these helper methods than if you were to simply write the HTML out on the view file.
-For someone who is just learning to code, it may make the developer too reliant on the form helpers without truly understanding what these form helpers are doing behind the scene.
+1. Developers may spend too much time studying these methods and get stuck too often trying to find the exact method that would produce the desired HTML output. As developers often have to work in multiple languages/frameworks, getting too comfortable with one framework's form helpers may also get them confused when jumping on to another framework who would most likely have very different syntaxes for its own form helpers.
+1. These form helpers are great for building simple HTML strings. Whenever you have to customize the form more than what these gems are naturally built for, it normally takes way more time to customize the HTML form using these helper methods than if you were to simply write the HTML out on the view file.
+1. For someone who is just learning to code, it may make the developer too reliant on the form helpers without truly understanding what these form helpers are doing behind the scene.
