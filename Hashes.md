@@ -2,7 +2,7 @@
 
 [ [+] ](https://ruby-doc.org/core-2.2.2/Hash.html) [Hash documentation](https://ruby-doc.org/core-2.2.2/Hash.html)
 ***
-###`delete(key)`    
+### `delete(key)`    
 _-> deletes and returns a value associated with the key_
 ```
 h = {:first_name => "Mehdi", :last_name => "Zebarjadan"} 
@@ -14,19 +14,19 @@ puts h.delete("a")                              #=> 100
 puts h.delete("z")                              #=> nil
 puts h.delete("z") { |el| "#{el} not found" }   #=> "z not found"
 ```
-###`.empty?`    
+### `.empty?`    
 _-> returns true if hash contains no key-value pairs_
 ```
 puts y = {}.empty?   #=> true
 ```
-###`.has_key?(key)`    
+### `.has_key?(key)`    
 _-> true or false_
 ```
 h = { "a" => 100, "b" => 200 }
 puts h.has_key?("a")   #=> true
 puts h.has_key?("z")   #=> false
 ```
-###`.has_value?(value)`    
+### `.has_value?(value)`    
 _-> true or false_
 ```
 h = { "a" => 100, "b" => 200 }
