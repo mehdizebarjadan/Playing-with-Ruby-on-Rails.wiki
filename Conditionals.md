@@ -30,7 +30,7 @@ end
 ```
 **If** statements let positive energy in, while **unless** statements let negative energy in.
 
-**nil**   
+## **nil**   
 We combine if and else statements with an expression that evaluates to true or false. In Ruby, only two things are false: nil and false. What does this mean? This means that an empty string returns true.
 
 **Positive energy**
@@ -43,7 +43,7 @@ if 0
   puts "I am positive"
 end
 ```
-**Negative energy**
+## **Negative energy**
 ```
 unless nil
   puts "I am negative"
@@ -53,7 +53,7 @@ unless false
   puts "I am negative"
 end
 ```
-**Inline Conditionals**   
+## **Inline Conditionals**   
 We can write an if/unless statement in one line:
 ```
 puts "I am positive" if "hello"
