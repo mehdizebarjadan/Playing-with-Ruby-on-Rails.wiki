@@ -31,7 +31,15 @@ In the routes.rb (in the config folder), you can specify different rules to dire
 ```
 resources :products
 ```
-This will allow all the 7 URL requests for /products to work and navigates different URL request to appropriate methods in the products controller. If you want to create non-RESTful routes, you can also do something like this:
+This will allow all the 7 URL requests for /products to work and navigates different URL request to appropriate methods in the products controller. in console type:
+```
+rake routes
+``` 
+the result would be:
+
+![](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/blob/master/images/RakeRoutes.png)
+
+If you want to create non-RESTful routes, you can also do something like this:
 ```
 get '/products/' => 'products#index'
 get '/products/:id' => 'products#show'
