@@ -16,13 +16,13 @@
  * **Functions**   
             1. create_table(name, options)   
             2. drop_table(name)   
-            3. rename_table :old_name, :new_name
+            3. rename_table :old_name, :new_name   
             4. add_column :table_name, :column_name, :type, options   
             5. rename_column :table_name, :column_name, :new_column_name  
             6. change_column :table_name, :column_name, :type, options   
             7. remove_column :table_name, :column_name  
-            8. add_index(table_name, column_name, index_type)   
-            9.remove_index(table_name, column_name)   
+            8. add_index :table_name, :column_name, index_type    
+            9.remove_index :table_name, :column_name   
             10. add_reference(table_name, referenced_model, index:true)   
 
  * **Different data types**   
