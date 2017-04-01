@@ -23,7 +23,7 @@
             7. remove_column :table_name, :column_name  
             8. add_index :table_name, :column_name, index_type    
             9.remove_index :table_name, :column_name   
-            10. add_reference(table_name, referenced_model, index:true)   
+            10. add_reference :table_name, :referenced_model, index:true   
 
  * **Different data types**   
             1. string - for small data types (less than 256 characters)   
