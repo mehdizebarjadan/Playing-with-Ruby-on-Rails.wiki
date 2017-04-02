@@ -3,7 +3,7 @@
 ## Layouts
 We gave you the impression that when the controller loads the view, it just renders the view. What really happens is that the controller loads the view and passes the view to what's called the layout file. If your controller is called ProductsController it would initially look for a layout file called products.html.erb (in the views/layout folder). If this file doesn't exist, then it loads application.html.erb.
 
-Now imagine that in your view file, you had several buckets of information such as one to hold the jquery information that would be executed as soon as the document is ready, one that has the HTML information for the left column (say your website is a two column layout), HTML information for the right column, one that you wanted to be inserted between the <head> (e.g. unique title tag, unique JavaScript or CSS file you wanted to include, etc). 
+Now imagine that in your view file, you had several buckets of information such as one to hold the jquery information that would be executed as soon as the document is ready, one that has the HTML information for the left column (say your website is a two column layout), HTML information for the right column, one that you wanted to be inserted between the <head>    (e.g. unique title tag, unique JavaScript or CSS file you wanted to include, etc). 
 
 In this case, let's re-organize our view files to look like below:
 
