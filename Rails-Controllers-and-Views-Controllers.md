@@ -58,6 +58,18 @@ class UsersController < ApplicationController
   end
 end
 ```
+eg.
+```
+  # render js: "alert('Hello Rails');" didn't work!!!
+    # render :text => 'test in browser'
+    # :flash => { :success => "Your message was closed." }
+    # puts "\n\n\n\n", @var.lastName.inspect , "\n\n\n\n"
+    # render :text => 'test in browser'
+    # render :plain => 'Plain test in browser'
+    # render plain: "Plain test in browser"
+    # render html: "<strong>hehe Not Found</strong>".html_safe
+    # render body: "raw"
+```
 ### `redirect_to`
 Option Two: redirect_to.    
 redirect_to redirects the browser to another controller/method. This causes a browser redirect, so it actually makes the browser send another HTTP request; this will be important when we discuss passing variables around. redirect_to doesn't actually load any views; it is a way to invoke another controller/method to render a view for you.
