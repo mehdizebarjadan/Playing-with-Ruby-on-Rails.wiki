@@ -60,7 +60,7 @@ end
 ```
 eg.
 ```
-  # render js: "alert('Hello Rails');" didn't work!!!
+    # render js: "alert('Hello Rails');" didn't work!!!
     # render :text => 'test in browser'
     # :flash => { :success => "Your message was closed." }
     # puts "\n\n\n\n", @var.lastName.inspect , "\n\n\n\n"
@@ -69,6 +69,8 @@ eg.
     # render plain: "Plain test in browser"
     # render html: "<strong>hehe Not Found</strong>".html_safe
     # render body: "raw"
+    # render formats: :xml
+    # render formats: [:json, :xml]
 ```
 ### `redirect_to`
 Option Two: redirect_to.    
