@@ -20,11 +20,13 @@ This is a requirement if we want to deploy something on Heroku. Heroku is a host
 
 If there are other issues starting your Postgres server refer to this: How to start Postgres Sever Mac (http://stackoverflow.com/questions/7975556/how-to-start-postgresql-server-on-mac-os-x)
 
->>> Continue:
+Continue:
 
-# We can create a new Rails application using Postgres and also skip the generation of the default testing framework with the following command:
+We can create a new Rails application using Postgres and also skip the generation of the default testing framework with the following command:
+```
 rails new seeks --database=postgresql --skip-test-unit
-# Let's add BCrypt, Rspec, Capybara, and Database Cleaner to our application:
+```
+Let's add BCrypt, Rspec, Capybara, and Database Cleaner to our application:
 
 ## Gemfile
 ```
