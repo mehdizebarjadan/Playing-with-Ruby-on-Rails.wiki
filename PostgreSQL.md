@@ -68,7 +68,7 @@ rails g rspec:install
 ```
 Let's install our database cleaner in the rails_helper.rb which will be included in all of our tests.
 
-spec/rails_helper.rb
+**spec/rails_helper.rb**
 ```
 # ...
 RSpec.configure do |config|
