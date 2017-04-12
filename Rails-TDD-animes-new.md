@@ -26,7 +26,7 @@ run the test:
 rspec spec
 ```
 you'll get an error
-...
+...   
 **app/controller/animes_controller.rb**
 ```
 class AnimesController < ApplicationControlller
