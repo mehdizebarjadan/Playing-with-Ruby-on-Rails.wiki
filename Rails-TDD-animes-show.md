@@ -4,7 +4,7 @@
 ```
 require 'rails_helper'
 
-RSpec.describe 'creating anime' do
+RSpec.describe 'show anime' do
   it 'displays information about anime' do
     anime = Anime.create(name: "Naruto")
 
