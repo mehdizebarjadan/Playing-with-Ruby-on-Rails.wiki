@@ -53,3 +53,63 @@ make the controller
 class AnimesController < ApplicationControlller
 end
 ```
+run the test:
+```
+rspec spec
+```
+you'll get an error
+make the index method
+**app/controller/animes_controller.rb**
+```
+class AnimesController < ApplicationControlller
+  def index
+  
+  end
+end
+```
+run the test:
+```
+rspec spec
+```
+you'll get missing template error
+**app/views/animes/index.html.erb**
+```
+<h1>Hello</h1>
+```
+run the test:
+```
+rspec spec
+```
+you'll get an error
+**app/views/animes/index.html.erb**
+```
+<h1>naruto</h1>
+```
+run the test:
+```
+rspec spec
+```
+you'll get an error
+**app/views/animes/index.html.erb**
+```
+<h1>naruto</h1>
+<h1>bleach</h1>
+```
+and our test is passing. 
+and there is a model spec that we have not implement it yet. the generator to create the Model, it automatically create a test for us. we delete that later.
+we made the test pass but not in a right way, we hard coded these names in there
+
+**app/controller/animes_controller.rb**
+```
+class AnimesController < ApplicationControlller
+  def index
+    @animes = Anime.all
+  end
+end
+```
+**app/views/animes/index.html.erb**
+```
+<% @animes.each do |a| %>
+  <p><%= a.name %></p>
+<% end %>
+```
