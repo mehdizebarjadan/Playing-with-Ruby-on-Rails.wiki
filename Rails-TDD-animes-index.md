@@ -8,7 +8,7 @@ whenever using capybara for test you want to put it in a folder name **features*
 require 'rails_helper'
 
 RSpec.describe 'listing animes' do
-  it '' do
+  it 'displays list of existing animes' do
     anime1 = Anime.create(name: "naruto")
     anime1 = Anime.create(name: "bleach")
 
