@@ -21,7 +21,7 @@ you'll get an error
 ...   
 **config/routes.rb**
 ```
-get 'animes/:id/edit' => 'animes#'
+get 'animes/:id/edit' => 'animes#edit'
 ```
 run the test:
 ```
