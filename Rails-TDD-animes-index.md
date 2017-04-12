@@ -25,7 +25,7 @@ run the test:
 rspec spec
 ```
 you'll get an error
-
+...   
 make the model 
 ```
 rails g model Anime name:string
@@ -36,7 +36,7 @@ run the test:
 rspec spec
 ```
 you'll get an error
-
+...   
 go to **config/routes.rb**
 ```
 get 'animes' => 'animes#index'
@@ -46,7 +46,7 @@ run the test:
 rspec spec
 ```
 you'll get an error
-
+...    
 make the controller   
 **app/controller/animes_controller.rb**
 ```
@@ -58,6 +58,7 @@ run the test:
 rspec spec
 ```
 you'll get an error
+...   
 make the index method
 **app/controller/animes_controller.rb**
 ```
@@ -72,6 +73,7 @@ run the test:
 rspec spec
 ```
 you'll get missing template error
+....   
 **app/views/animes/index.html.erb**
 ```
 <h1>Hello</h1>
@@ -81,6 +83,7 @@ run the test:
 rspec spec
 ```
 you'll get an error
+...   
 **app/views/animes/index.html.erb**
 ```
 <h1>naruto</h1>
@@ -90,6 +93,7 @@ run the test:
 rspec spec
 ```
 you'll get an error
+...   
 **app/views/animes/index.html.erb**
 ```
 <h1>naruto</h1>
