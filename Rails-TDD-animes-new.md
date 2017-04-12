@@ -1,6 +1,6 @@
 ###  [Home](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki)   > [Rails](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-framework) > [TDD](https://github.com/mehdizebarjadan/Playing-with-Ruby-on-Rails/wiki/Rails-TDD) > animes#new
 
-**spec/features/new_animes_spec.rb**
+**spec/features/new_anime_spec.rb**
 ```
 require 'rails_helper'
 
