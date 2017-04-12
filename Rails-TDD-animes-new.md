@@ -45,7 +45,7 @@ rspec spec
 ```
 you'll get an error    
 ...   
-app/views/animes/new.html.erb
+**app/views/animes/new.html.erb**
 ```
 Hello
 ```
@@ -55,7 +55,7 @@ rspec spec
 ```
 you'll get an error    
 ...   
-app/views/animes/new.html.erb
+**app/views/animes/new.html.erb**
 ```
 <form action="/animes" method="post">
   <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
