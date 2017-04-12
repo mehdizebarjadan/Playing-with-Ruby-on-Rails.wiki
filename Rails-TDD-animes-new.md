@@ -11,3 +11,31 @@ RSpec.describe 'new anime page' do
   end
 end
 ```
+run the test:
+```
+rspec spec
+```
+you'll get an error   
+...    
+**config/routes.rb**
+```
+get 'animes/new' => 'animes#new'
+```
+run the test:
+```
+rspec spec
+```
+you'll get an error
+...
+**app/controller/animes_controller.rb**
+```
+class AnimesController < ApplicationControlller
+  def index
+    @animes = Anime.all
+  end
+
+  def new
+
+  end
+end
+```
