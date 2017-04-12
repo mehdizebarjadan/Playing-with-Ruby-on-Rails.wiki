@@ -25,7 +25,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get an error
+you'll get an error    
 ...   
 **app/controller/animes_controller.rb**
 ```
@@ -38,4 +38,29 @@ class AnimesController < ApplicationControlller
 
   end
 end
+```
+run the test:   
+```   
+rspec spec
+```
+you'll get an error    
+...   
+app/views/animes/new.html.erb
+```
+Hello
+```
+run the test:   
+```   
+rspec spec
+```
+you'll get an error    
+...   
+app/views/animes/new.html.erb
+```
+<form action="/animes" method="post">
+  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+  <label for="name">Name</label>
+  <input id="name" name="name" type="text">
+  <input type="submit" value="Create Anime">
+</form>
 ```
