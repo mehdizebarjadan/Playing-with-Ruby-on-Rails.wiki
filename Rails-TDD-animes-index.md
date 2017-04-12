@@ -24,7 +24,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get an error
+you'll get an error   
 ...   
 make the model 
 ```
@@ -35,7 +35,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get an error
+you'll get an error   
 ...   
 go to **config/routes.rb**
 ```
@@ -45,7 +45,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get an error
+you'll get an error   
 ...    
 make the controller   
 **app/controller/animes_controller.rb**
@@ -57,7 +57,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get an error
+you'll get an error   
 ...   
 make the index method
 **app/controller/animes_controller.rb**
@@ -72,7 +72,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get missing template error
+you'll get missing template error   
 ....   
 **app/views/animes/index.html.erb**
 ```
@@ -82,7 +82,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get an error
+you'll get an error   
 ...   
 **app/views/animes/index.html.erb**
 ```
@@ -92,7 +92,7 @@ run the test:
 ```
 rspec spec
 ```
-you'll get an error
+you'll get an error    
 ...   
 **app/views/animes/index.html.erb**
 ```
