@@ -6,11 +6,11 @@
 **Comment** :
 
 use sharp/number_sign/pound/hash(#)
-```
+```ruby
 # comment
 ```
 for long comment
-```
+```ruby
 =begin
  long comment
  another comment
@@ -21,7 +21,7 @@ for long comment
 **irb** :
 
 is a place where we get instant feedback from the Ruby interpreter. open up irb by typing 'irb' in console.
-```
+```ruby
 irb(main):019:0> def hi(name = "World")
 irb(main):020:1> puts "Hello #{name.capitalize}!"
 irb(main):021:1> end
@@ -35,7 +35,7 @@ Hello World!
 ```
 ***
 **Welcome to the World of Objects** 
-```
+```ruby
 3.times { puts "Hi" }  # => Hi Hi Hi
 24.class               # => Fixnum
 true.class             # => TrueClass
